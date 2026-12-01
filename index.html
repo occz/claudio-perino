@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claudio Perino — Functional Analyst &amp; Product Owner</title>
-<meta name="description" content="Personal portfolio of Claudio Perino: Functional Analyst &amp; Product Owner bridging business and IT for B2B ERP and SaaS products, with 7 years of supply chain domain expertise.">
+<title>Claudio Perino — Product Builder &amp; Business Analyst</title>
+<meta name="description" content="Personal portfolio of Claudio Perino: Product Builder &amp; Business Analyst bridging business and IT for B2B ERP and SaaS products, with 7 years of supply chain domain expertise.">
 <link rel="canonical" href="https://claudioperino.com/">
-<meta property="og:title" content="Claudio Perino — Functional Analyst &amp; Product Owner">
-<meta property="og:description" content="Functional Analyst &amp; Product Owner turning real business needs into working ERP and SaaS software, with 7 years of supply chain domain expertise.">
+<meta property="og:title" content="Claudio Perino — Product Builder &amp; Business Analyst">
+<meta property="og:description" content="Product Builder &amp; Business Analyst turning real business needs into working ERP and SaaS software, with 7 years of supply chain domain expertise.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://claudioperino.com/">
 <meta property="og:image" content="https://claudioperino.com/assets/clawron-erp.jpg">
@@ -58,8 +58,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 .nav::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:100%;background:#E8662F;transform:scaleX(0);transform-origin:left;transition:transform .25s}
 .nav:hover::after{transform:scaleX(1)}
 
-.logo svg{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
-.logo:hover svg{transform:rotate(-8deg) scale(1.06)}
+.logo svg{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.logo svg rect{transition:stroke .25s}
+.logo:hover svg{transform:translateY(-1px) scale(1.05)}
+.logo:hover svg rect{stroke:#E8662F}
+
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#1A1A1A;border:1px solid #2E2E2E;border-radius:999px;padding:3px}
+.lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#8E8B86;padding:6px 10px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
+.lang-btn:hover{color:#ECEAE4}
+.lang-btn.active{background:#E8662F;color:#121212}
 
 .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .d1{animation-delay:.08s}
@@ -106,8 +113,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 @media (max-width: 640px){
   .wrap{padding-left:20px;padding-right:20px}
   .sec{padding-top:52px;padding-bottom:52px}
-  .header-inner{padding-top:16px !important;padding-bottom:16px !important;gap:14px 20px !important}
-  .header-nav{gap:10px 18px !important;font-size:14px !important}
+  .header-inner{padding-top:16px !important;padding-bottom:16px !important;gap:14px 16px !important}
+  .header-nav{gap:10px 16px !important;font-size:14px !important}
   .hero-sec{padding-top:56px !important;padding-bottom:52px !important}
   .hero-grid{grid-template-columns:1fr;margin-top:44px}
   .work-featured-body{padding:24px;flex-basis:100%}
@@ -135,24 +142,29 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <body>
 
 <header style="border-bottom: 1px solid #2A2A2A">
-<div class="wrap header-inner" style="padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
+<div class="wrap header-inner" style="padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between">
 <a class="logo notranslate" translate="no" href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ECEAE4">
-<svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
-<rect width="40" height="40" rx="10" fill="#222222"></rect>
-<path d="M18.5 14.5A6 6 0 1 0 18.5 25.5" stroke="#E8662F" stroke-width="3" stroke-linecap="round" fill="none"></path>
-<path d="M23 26V14h4.5a3.5 3.5 0 0 1 0 7H23" stroke="#ECEAE4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="1" y="1" width="38" height="38" rx="10" fill="#181818" stroke="#323232" stroke-width="1.5"></rect>
+<path d="M17.8 15.7A5.8 5.8 0 1 0 17.8 24.3" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" fill="none"></path>
+<path d="M20.6 25.8V14.2h3.6a3.2 3.2 0 0 1 0 6.4h-3.6" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+<circle cx="31.2" cy="25.4" r="2.1" fill="#E8662F"></circle>
 </svg>
 <span style="display: flex; flex-direction: column; line-height: 1.08">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">Claudio Perino</span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8E8B86">PRODUCT &amp; FUNCTIONAL ANALYSIS</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8E8B86">PRODUCT &amp; BUSINESS ANALYSIS</span>
 </span>
 </a>
-<nav class="header-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; font-size: 15px; font-weight: 500">
-<a class="nav" href="#work">Work</a>
-<a class="nav" href="#case-study">Case study</a>
-<a class="nav" href="#experience">Experience</a>
-<a class="nav" href="#about">About</a>
-<a class="btn btn-light" href="#contact" style="padding: 9px 18px; font-size: 14px">Contact</a>
+<nav class="header-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; font-size: 15px; font-weight: 500">
+<a class="nav" href="#work" data-i18n="nav_work">Work</a>
+<a class="nav" href="#case-study" data-i18n="nav_case">Case study</a>
+<a class="nav" href="#experience" data-i18n="nav_exp">Experience</a>
+<a class="nav" href="#about" data-i18n="nav_about">About</a>
+<a class="btn btn-light" href="#contact" data-i18n="nav_contact" style="padding: 9px 18px; font-size: 14px">Contact</a>
+<div class="lang-switch notranslate" translate="no" role="group" aria-label="Language">
+<button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+<button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+</div>
 </nav>
 </div>
 </header>
@@ -160,75 +172,75 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <main>
 
 <section id="top" data-track="g" class="wrap hero-sec" style="padding-top: 88px; padding-bottom: 68px; background: radial-gradient(460px circle at var(--gx, 75%) var(--gy, 22%), rgba(232,102,47,0.12), transparent 65%)">
-<p class="eyebrow rise">FUNCTIONAL ANALYST &amp; PRODUCT OWNER<span class="blink">_</span></p>
+<p class="eyebrow rise"><span translate="no" class="notranslate">PRODUCT BUILDER &amp; BUSINESS ANALYST</span><span class="blink">_</span></p>
 <h1 class="rise d1" style="margin: 18px 0 0; max-width: 920px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 74px); line-height: 1.03; letter-spacing: -0.035em"><span translate="no" class="notranslate">Claudio Perino</span></h1>
-<p class="rise d2" style="margin: 18px 0 0; max-width: 780px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(22px, 3vw, 34px); line-height: 1.22; letter-spacing: -0.02em; color: #ECEAE4">I turn real business needs into software that works.</p>
-<p class="rise d2" style="margin: 20px 0 0; max-width: 650px; font-size: 18px; line-height: 1.65; color: #A8A5A0">I bridge business and IT for B2B ERP and SaaS products — from problem discovery, AS-IS/TO-BE mapping, and user stories to UAT and iterative delivery. Seven years inside supply chain operations is my subject-matter edge, so every spec starts from how the operation actually runs.</p>
+<p class="rise d2" data-i18n="hero_sub" style="margin: 18px 0 0; max-width: 780px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(22px, 3vw, 34px); line-height: 1.22; letter-spacing: -0.02em; color: #ECEAE4">I turn real business needs into software that works.</p>
+<p class="rise d2" data-i18n="hero_lead" style="margin: 20px 0 0; max-width: 650px; font-size: 18px; line-height: 1.65; color: #A8A5A0">I bridge business and IT for B2B ERP and SaaS products — from problem discovery, AS-IS/TO-BE mapping, and user stories to UAT and iterative delivery. Seven years inside supply chain operations is my subject-matter edge, so every spec starts from how the operation actually runs.</p>
 <div class="rise d3" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px">
-<a class="btn btn-primary" href="#work">See my work ↓</a>
-<a class="btn btn-ghost" href="/cv.pdf" download>Download CV</a>
+<a class="btn btn-primary" href="#work" data-i18n="hero_cta_work">See my work ↓</a>
+<a class="btn btn-ghost" href="/cv.pdf" download data-i18n="hero_cta_cv">Download CV</a>
 </div>
 <div class="hero-grid rise d4">
 <a class="tile" href="#experience">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">7 yrs</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">Bridging business and IT at <span translate="no" class="notranslate">COPSA S.A.</span></span>
+<span data-i18n="stat_1_val" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">7 yrs</span>
+<span data-i18n-html="stat_1_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">Bridging business and IT at <span translate="no" class="notranslate">COPSA S.A.</span></span>
 </a>
 <a class="tile" href="#experience">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">−80%</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">Processing time per document via an ERP module I specified</span>
+<span data-i18n="stat_2_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">Processing time per document via an ERP module I specified</span>
 </a>
 <a class="tile" href="#experience">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">100%</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">OTIF with a custom MRP model I built for 200+ SKUs</span>
+<span data-i18n="stat_3_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">OTIF with a custom MRP model I built for 200+ SKUs</span>
 </a>
 <a class="tile" href="#work">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">3</span>
-<span style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">ERP products I designed and built end-to-end</span>
+<span data-i18n="stat_4_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">ERP products I designed and built end-to-end</span>
 </a>
 </div>
 </section>
 
 <section id="work" class="wrap sec">
-<p class="eyebrow">01 · SELECTED WORK</p>
-<h2 class="h2">Products I designed and built from domain specs to working software.</h2>
-<p class="lead">Business software, ERP simulators, and practice tools shaped by real operational workflows — owning discovery, functional design, architecture decisions, and validation.</p>
+<p class="eyebrow" data-i18n="work_eyebrow">01 · SELECTED WORK</p>
+<h2 class="h2" data-i18n="work_h2">Products I designed and built from domain specs to working software.</h2>
+<p class="lead" data-i18n="work_lead">Business software, ERP simulators, and practice tools shaped by real operational workflows — owning discovery, functional design, architecture decisions, and validation.</p>
 
 <article class="card work-featured" data-track="m">
 <div class="work-featured-body">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<span class="badge badge-orange">FLAGSHIP · IN DEVELOPMENT</span>
+<span class="badge badge-orange" data-i18n="clawron_b1">FLAGSHIP · IN DEVELOPMENT</span>
 <span class="badge badge-muted">MULTI-TENANT SAAS</span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 4px">
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 3vw, 34px); letter-spacing: -0.02em"><span translate="no" class="notranslate">Clawron ERP</span></h3>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Founder, Product Owner &amp; Functional Analyst</p>
+<p data-i18n="clawron_role" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Founder, Product Builder &amp; Business Analyst</p>
 </div>
-<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #A8A5A0">I am designing and building a multi-tenant, API-first cloud ERP with a simple core and optional modules each company switches on as it grows. Its AI reads supplier invoices and delivery notes into validated data, always with mandatory human review.</p>
+<p data-i18n="clawron_desc" style="margin: 0; font-size: 16px; line-height: 1.65; color: #A8A5A0">I am designing and building a multi-tenant, API-first cloud ERP with a simple core and optional modules each company switches on as it grows. Its AI reads supplier invoices and delivery notes into validated data, always with mandatory human review.</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
-<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Lot-level FEFO/FIFO inventory</li>
-<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Purchasing</li>
-<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">AI document capture</li>
-<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Sales &amp; delivery notes</li>
-<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Production &amp; MRP</li>
+<li class="chip" data-i18n="c_mod_1" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Lot-level FEFO/FIFO inventory</li>
+<li class="chip" data-i18n="c_mod_2" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Purchasing</li>
+<li class="chip" data-i18n="c_mod_3" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">AI document capture</li>
+<li class="chip" data-i18n="c_mod_4" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Sales &amp; delivery notes</li>
+<li class="chip" data-i18n="c_mod_5" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Production &amp; MRP</li>
 <li><button type="button" class="chip" id="mods-toggle" aria-controls="mods" aria-expanded="false" style="font: inherit; font-size: 13px; cursor: pointer; background: transparent; color: #F0753A; border: 1px dashed #F0753A; padding: 6px 10px; border-radius: 8px">+ 10 optional modules</button></li>
 </ul>
 <ul id="mods" hidden style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Double-entry accounting</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Multi-currency &amp; revaluation</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Inflation adjustment (AR)</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Bank reconciliation</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Budget vs. actual</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Invoicing &amp; 3-way match</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Treasury &amp; receipts</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Costing</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Logistics &amp; load planning</li>
-<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Inventory planning &amp; ABC</li>
+<li class="chip" data-i18n="c_opt_1" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Double-entry accounting</li>
+<li class="chip" data-i18n="c_opt_2" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Multi-currency &amp; revaluation</li>
+<li class="chip" data-i18n="c_opt_3" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Inflation adjustment (AR)</li>
+<li class="chip" data-i18n="c_opt_4" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Bank reconciliation</li>
+<li class="chip" data-i18n="c_opt_5" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Budget vs. actual</li>
+<li class="chip" data-i18n="c_opt_6" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Invoicing &amp; 3-way match</li>
+<li class="chip" data-i18n="c_opt_7" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Treasury &amp; receipts</li>
+<li class="chip" data-i18n="c_opt_8" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Costing</li>
+<li class="chip" data-i18n="c_opt_9" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Logistics &amp; load planning</li>
+<li class="chip" data-i18n="c_opt_10" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Inventory planning &amp; ABC</li>
 </ul>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.65; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · <span translate="no" class="notranslate">React · TypeScript · Supabase (PostgreSQL + RLS) · Edge Functions · OpenAPI · pgTAP · Cloudflare Pages</span></p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.65; color: #8E8B86"><span style="color: #F0753A" data-i18n="built_with">BUILT WITH</span> · <span translate="no" class="notranslate">React · TypeScript · Supabase (PostgreSQL + RLS) · Edge Functions · OpenAPI · pgTAP · Cloudflare Pages</span></p>
 <div style="margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
-<a class="btn btn-light" href="https://clawron-erp.pages.dev" target="_blank" rel="noopener noreferrer">See live preview →</a>
-<a class="btn btn-ghost" href="https://clawron-web.pages.dev" target="_blank" rel="noopener noreferrer" style="padding: 11px 18px; font-size: 14px"><span translate="no" class="notranslate">Clawron</span> site →</a>
-<a class="nav" href="#case-study" style="font-size: 14px; font-weight: 600; color: #F0753A; margin-left: 4px">Read case study ↓</a>
+<a class="btn btn-light" href="https://clawron-erp.pages.dev" target="_blank" rel="noopener noreferrer" data-i18n="clawron_cta_preview">See live preview →</a>
+<a class="btn btn-ghost" href="https://clawron-web.pages.dev" target="_blank" rel="noopener noreferrer" data-i18n-html="clawron_cta_site" style="padding: 11px 18px; font-size: 14px"><span translate="no" class="notranslate">Clawron</span> site →</a>
+<a class="nav" href="#case-study" data-i18n="clawron_cta_case" style="font-size: 14px; font-weight: 600; color: #F0753A; margin-left: 4px">Read case study ↓</a>
 </div>
 </div>
 <div class="work-featured-media">
@@ -242,14 +254,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <img class="work-card-img" loading="lazy" src="assets/soe.jpg" alt="SOE dashboard showing cash, receivables, payables and pending deliveries">
 <div class="work-card-body">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<span class="badge badge-green">LIVE · OFFLINE-FIRST</span>
-<span class="badge badge-muted">9 MODULES</span>
+<span class="badge badge-green" data-i18n="soe_b1">LIVE · OFFLINE-FIRST</span>
+<span class="badge badge-muted" data-i18n="soe_b2">9 MODULES</span>
 </div>
 <h3 style="margin: 2px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em"><span translate="no" class="notranslate">SOE — Simple Offline ERP</span></h3>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Product Designer &amp; Builder</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built a 9-module offline ERP for manufacturers with multilevel BOM MRP, multi-warehouse inventory, WIP control, and lot traceability. Data never leaves the device, and it became the functional basis for <span translate="no" class="notranslate">Clawron ERP</span>.</p>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · Single HTML file · Windows app · Offline-first</p>
-<a class="btn btn-ghost" href="https://soe-erp.pages.dev" target="_blank" rel="noopener noreferrer" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Try <span translate="no" class="notranslate">SOE</span> →</a>
+<p data-i18n="soe_role" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Product Builder &amp; Designer</p>
+<p data-i18n-html="soe_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built a 9-module offline ERP for manufacturers with multilevel BOM MRP, multi-warehouse inventory, WIP control, and lot traceability. Data never leaves the device, and it became the functional basis for <span translate="no" class="notranslate">Clawron ERP</span>.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A" data-i18n="built_with">BUILT WITH</span> · <span data-i18n="soe_stack">Single HTML file · Windows app · Offline-first</span></p>
+<a class="btn btn-ghost" href="https://soe-erp.pages.dev" target="_blank" rel="noopener noreferrer" data-i18n-html="soe_cta" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Try <span translate="no" class="notranslate">SOE</span> →</a>
 </div>
 </article>
 
@@ -257,14 +269,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <img class="work-card-img" loading="lazy" src="assets/fast-kpi-home.jpg" alt="Fast KPI home: turn your spreadsheets into dashboards instantly">
 <div class="work-card-body">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<span class="badge badge-green">LIVE · ANALYTICS</span>
-<span class="badge badge-muted">7 MODULES</span>
+<span class="badge badge-green" data-i18n="fkpi_b1">LIVE · ANALYTICS</span>
+<span class="badge badge-muted" data-i18n="fkpi_b2">7 MODULES</span>
 </div>
 <h3 style="margin: 2px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em"><span translate="no" class="notranslate">Fast KPI</span></h3>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Product Designer &amp; Builder</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built express analytics for small businesses: paste columns straight from a spreadsheet to generate dashboards for deliveries (OTIF &amp; fill rate), sales, production, collections, suppliers, maintenance, and HR.</p>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · Copy &amp; paste input · OTIF matrix · Excel &amp; PDF export</p>
-<a class="btn btn-ghost" href="https://fast-kpi.vercel.app" target="_blank" rel="noopener noreferrer" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Open <span translate="no" class="notranslate">Fast KPI</span> →</a>
+<p data-i18n="fkpi_role" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Product Builder &amp; Designer</p>
+<p data-i18n="fkpi_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built express analytics for small businesses: paste columns straight from a spreadsheet to generate dashboards for deliveries (OTIF &amp; fill rate), sales, production, collections, suppliers, maintenance, and HR.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A" data-i18n="built_with">BUILT WITH</span> · <span data-i18n="fkpi_stack">Copy &amp; paste input · OTIF matrix · Excel &amp; PDF export</span></p>
+<a class="btn btn-ghost" href="https://fast-kpi.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n-html="fkpi_cta" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Open <span translate="no" class="notranslate">Fast KPI</span> →</a>
 </div>
 </article>
 
@@ -272,15 +284,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <img class="work-card-img" loading="lazy" src="assets/consultant-lab.jpg" alt="ERP Consultant Lab accounting home with KPIs and AP/AR aging">
 <div class="work-card-body">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<span class="badge badge-green">LIVE · PRACTICE LAB</span>
-<span class="badge badge-muted">MULTI-SUBSIDIARY</span>
+<span class="badge badge-green" data-i18n="lab_b1">LIVE · PRACTICE LAB</span>
+<span class="badge badge-muted" data-i18n="lab_b2">MULTI-SUBSIDIARY</span>
 </div>
 <h3 style="margin: 2px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em"><span translate="no" class="notranslate">ERP Consultant Lab</span></h3>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Functional Designer &amp; Builder</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built a multi-subsidiary, multi-currency (ARS/USD) ERP simulator for practicing functional consulting: double-entry accounting, P2P with 3-way match and landed cost, O2C with credit hold, WIP, multi-level MRP, WMS, roles, and segregation of duties.</p>
-<p style="margin: 0; font-size: 12px; line-height: 1.5; color: #8E8B86">Educational simulator inspired by <span translate="no" class="notranslate">NetSuite</span> workflows. Not affiliated with <span translate="no" class="notranslate">Oracle</span>.</p>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · <span translate="no" class="notranslate">Cloudflare Workers</span> · Automated tests</p>
-<a class="btn btn-ghost" href="https://erp-consultant-lab.sandbox-simulator.workers.dev" target="_blank" rel="noopener noreferrer" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Open the lab →</a>
+<p data-i18n="lab_role" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Business Analyst &amp; Builder</p>
+<p data-i18n="lab_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built a multi-subsidiary, multi-currency (ARS/USD) ERP simulator for practicing functional consulting: double-entry accounting, P2P with 3-way match and landed cost, O2C with credit hold, WIP, multi-level MRP, WMS, roles, and segregation of duties.</p>
+<p data-i18n-html="lab_disc" style="margin: 0; font-size: 12px; line-height: 1.5; color: #8E8B86">Educational simulator inspired by <span translate="no" class="notranslate">NetSuite</span> workflows. Not affiliated with <span translate="no" class="notranslate">Oracle</span>.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A" data-i18n="built_with">BUILT WITH</span> · <span data-i18n-html="lab_stack"><span translate="no" class="notranslate">Cloudflare Workers</span> · Automated tests</span></p>
+<a class="btn btn-ghost" href="https://erp-consultant-lab.sandbox-simulator.workers.dev" target="_blank" rel="noopener noreferrer" data-i18n="lab_cta" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Open the lab →</a>
 </div>
 </article>
 
@@ -288,14 +300,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <img class="work-card-img" loading="lazy" src="assets/sql-masters.jpg" alt="SQL Masters problem screen with query editor and ELO rating" style="object-position: center top">
 <div class="work-card-body">
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
-<span class="badge badge-green">LIVE · TRAINING</span>
-<span class="badge badge-muted">3,251 PROBLEMS · ELO</span>
+<span class="badge badge-green" data-i18n="sql_b1">LIVE · TRAINING</span>
+<span class="badge badge-muted" data-i18n="sql_b2">3,251 PROBLEMS · ELO</span>
 </div>
 <h3 style="margin: 2px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em"><span translate="no" class="notranslate">SQL Masters</span></h3>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Product Designer &amp; Builder</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built an adaptive SQL trainer inspired by chess tactics platforms: both you and each of the 3,251 problems carry an ELO rating across real-world databases, adjusting difficulty as you solve.</p>
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · Interactive SQL editor · Adaptive ELO rating · <span translate="no" class="notranslate">Cloudflare Pages</span></p>
-<a class="btn btn-ghost" href="https://sql-masters.pages.dev" target="_blank" rel="noopener noreferrer" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Start training →</a>
+<p data-i18n="sql_role" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">ROLE · Product Builder &amp; Designer</p>
+<p data-i18n="sql_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">I built an adaptive SQL trainer inspired by chess tactics platforms: both you and each of the 3,251 problems carry an ELO rating across real-world databases, adjusting difficulty as you solve.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A" data-i18n="built_with">BUILT WITH</span> · <span data-i18n-html="sql_stack">Interactive SQL editor · Adaptive ELO rating · <span translate="no" class="notranslate">Cloudflare Pages</span></span></p>
+<a class="btn btn-ghost" href="https://sql-masters.pages.dev" target="_blank" rel="noopener noreferrer" data-i18n="sql_cta" style="margin-top: auto; align-self: flex-start; padding: 11px 18px; font-size: 14px">Start training →</a>
 </div>
 </article>
 
@@ -303,96 +315,96 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 </section>
 
 <section id="case-study" class="wrap sec">
-<p class="eyebrow">02 · CASE STUDY</p>
-<h2 class="h2">How I design and build <span translate="no" class="notranslate">Clawron ERP</span>.</h2>
-<p class="lead">A deep dive into the product problem, architectural trade-offs, agentic workflow, and verification discipline behind my flagship project.</p>
+<p class="eyebrow" data-i18n="case_eyebrow">02 · CASE STUDY</p>
+<h2 class="h2" data-i18n-html="case_h2">How I design and build <span translate="no" class="notranslate">Clawron ERP</span>.</h2>
+<p class="lead" data-i18n="case_lead">A deep dive into the product problem, architectural trade-offs, agentic workflow, and verification discipline behind my flagship project.</p>
 
 <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; background: #1A1A1A; border: 1px solid rgba(232,102,47,0.4); border-left: 4px solid #E8662F; border-radius: 14px; padding: 16px 22px">
-<span class="badge badge-orange">HONEST STATUS</span>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D8D5CF"><strong style="color: #ECEAE4">In development, no users yet.</strong> Every metric below reflects the live codebase and automated test suite — not inflated customer claims.</p>
+<span class="badge badge-orange" data-i18n="status_badge">HONEST STATUS</span>
+<p data-i18n-html="status_text" style="margin: 0; font-size: 15px; line-height: 1.55; color: #D8D5CF"><strong style="color: #ECEAE4">In development, no users yet.</strong> Every metric below reflects the live codebase and automated test suite — not inflated customer claims.</p>
 </div>
 
 <div class="case-split">
 <article class="card" data-track="m" style="padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">THE PROBLEM</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">Built from the friction I lived inside plant operations</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">Small and mid-size companies are caught between brittle spreadsheets and heavy ERPs designed for enterprise rollouts. After seven years running purchasing, inventory, production, and logistics workflows inside an industrial operation, I saw where systems fail: complex screens users bypass, manual invoice re-typing, and weak data rules that let stock and accounting drift apart.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">I first validated the core operational model offline with <span translate="no" class="notranslate">SOE</span>, then designed <span translate="no" class="notranslate">Clawron ERP</span> as a multi-tenant SaaS structured on proven enterprise ERP patterns and a phased <span translate="no" class="notranslate">CPIM</span>-grounded roadmap.</p>
+<span data-i18n="prob_tag" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">THE PROBLEM</span>
+<h3 data-i18n="prob_h3" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">Built from the friction I lived inside plant operations</h3>
+<p data-i18n="prob_p1" style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">Small and mid-size companies are caught between brittle spreadsheets and heavy ERPs designed for enterprise rollouts. After seven years running purchasing, inventory, production, and logistics workflows inside an industrial operation, I saw where systems fail: complex screens users bypass, manual invoice re-typing, and weak data rules that let stock and accounting drift apart.</p>
+<p data-i18n-html="prob_p2" style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">I first validated the core operational model offline with <span translate="no" class="notranslate">SOE</span>, then designed <span translate="no" class="notranslate">Clawron ERP</span> as a multi-tenant SaaS structured on proven enterprise ERP patterns and a phased <span translate="no" class="notranslate">CPIM</span>-grounded roadmap.</p>
 </article>
 
 <article class="card" data-track="m" style="padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">HOW I BUILD WITH AI AGENTS</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">Agents write code; I own the specs, architecture, and every merge</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">I direct AI coding agents (<span translate="no" class="notranslate">Claude Code</span>) with product and engineering discipline rather than prompting blindly. Before any feature is coded, I write the functional specification, acceptance criteria, and architecture decision record (ADR). Every design and every pull request goes through my review and approval before merging to trunk.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">Delivery is spec-driven and incremental: trunk-based development with continuous integration, evolutionary database migrations, and automated tests on every release.</p>
+<span data-i18n="ai_tag" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F0753A">HOW I BUILD WITH AI AGENTS</span>
+<h3 data-i18n="ai_h3" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">Agents write code; I own the specs, architecture, and every merge</h3>
+<p data-i18n-html="ai_p1" style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">I direct AI coding agents (<span translate="no" class="notranslate">Claude Code</span>) with product and engineering discipline rather than prompting blindly. Before any feature is coded, I write the functional specification, acceptance criteria, and architecture decision record (ADR). Every design and every pull request goes through my review and approval before merging to trunk.</p>
+<p data-i18n="ai_p2" style="margin: 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">Delivery is spec-driven and incremental: trunk-based development with continuous integration, evolutionary database migrations, and automated tests on every release.</p>
 </article>
 </div>
 
 <div style="margin-top: 40px">
-<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">KEY PRODUCT &amp; ARCHITECTURE DECISIONS</p>
+<p data-i18n="dec_eyebrow" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">KEY PRODUCT &amp; ARCHITECTURE DECISIONS</p>
 <div class="decisions-grid">
 
 <article class="card" data-track="m" style="padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">01 · MODULAR SCOPE</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Simple core, switchable modules</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">Companies start with a focused operational core and switch on optional modules (accounting, multi-currency, 3-way match, costing, logistics) only when their operation needs them.</p>
+<span data-i18n="d1_tag" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">01 · MODULAR SCOPE</span>
+<h3 data-i18n="d1_h3" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Simple core, switchable modules</h3>
+<p data-i18n="d1_p" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">Companies start with a focused operational core and switch on optional modules (accounting, multi-currency, 3-way match, costing, logistics) only when their operation needs them.</p>
 </article>
 
 <article class="card" data-track="m" style="padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">02 · ISOLATION</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Multi-tenant with <span translate="no" class="notranslate">RLS</span></h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">Tenant isolation is enforced directly in <span translate="no" class="notranslate">PostgreSQL</span> via Row-Level Security policies and verified by automated tenant-isolation tests, instead of relying only on app queries.</p>
+<span data-i18n="d2_tag" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">02 · ISOLATION</span>
+<h3 data-i18n-html="d2_h3" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Multi-tenant with <span translate="no" class="notranslate">RLS</span></h3>
+<p data-i18n-html="d2_p" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">Tenant isolation is enforced directly in <span translate="no" class="notranslate">PostgreSQL</span> via Row-Level Security policies and verified by automated tenant-isolation tests, instead of relying only on app queries.</p>
 </article>
 
 <article class="card" data-track="m" style="padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">03 · INTEGRITY</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Database-centric business logic</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">A thick database inside a modular monolith: append-only stock and accounting ledgers, lot FEFO/FIFO rules, and concurrency guards live in <span translate="no" class="notranslate">PostgreSQL</span> so no surface can corrupt state.</p>
+<span data-i18n="d3_tag" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">03 · INTEGRITY</span>
+<h3 data-i18n="d3_h3" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Database-centric business logic</h3>
+<p data-i18n-html="d3_p" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">A thick database inside a modular monolith: append-only stock and accounting ledgers, lot FEFO/FIFO rules, and concurrency guards live in <span translate="no" class="notranslate">PostgreSQL</span> so no surface can corrupt state.</p>
 </article>
 
 <article class="card" data-track="m" style="padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">04 · CONTRACTS</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">API-first with <span translate="no" class="notranslate">OpenAPI</span></h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">Versioned <span translate="no" class="notranslate">OpenAPI</span> contracts define every capability upfront, decoupling the frontend from backend rules and enabling automated API contract testing across releases.</p>
+<span data-i18n="d4_tag" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">04 · CONTRACTS</span>
+<h3 data-i18n-html="d4_h3" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">API-first with <span translate="no" class="notranslate">OpenAPI</span></h3>
+<p data-i18n-html="d4_p" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">Versioned <span translate="no" class="notranslate">OpenAPI</span> contracts define every capability upfront, decoupling the frontend from backend rules and enabling automated API contract testing across releases.</p>
 </article>
 
 <article class="card" data-track="m" style="padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">05 · HUMAN-IN-THE-LOOP AI</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">AI ingestion with mandatory human review</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">PDF and Excel invoices and delivery notes become structured, schema-validated JSON with SKU matching, per-company usage caps, documented failure modes, and tracked cost per document — never posted without human sign-off.</p>
+<span data-i18n="d5_tag" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">05 · HUMAN-IN-THE-LOOP AI</span>
+<h3 data-i18n="d5_h3" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">AI ingestion with mandatory human review</h3>
+<p data-i18n="d5_p" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">PDF and Excel invoices and delivery notes become structured, schema-validated JSON with SKU matching, per-company usage caps, documented failure modes, and tracked cost per document — never posted without human sign-off.</p>
 </article>
 
 </div>
 </div>
 
 <div style="margin-top: 36px">
-<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">QUALITY &amp; VERIFICATION</p>
+<p data-i18n="qual_eyebrow" style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">QUALITY &amp; VERIFICATION</p>
 <div class="metrics-4">
 <div style="background: #1A1A1A; padding: 24px">
 <span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #F0753A">3,806</span>
-<span style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0"><span translate="no" class="notranslate">pgTAP</span> database test assertions</span>
+<span data-i18n-html="q1_lbl" style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0"><span translate="no" class="notranslate">pgTAP</span> database test assertions</span>
 </div>
 <div style="background: #1A1A1A; padding: 24px">
 <span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #ECEAE4">49</span>
-<span style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0">documented architecture &amp; product decisions</span>
+<span data-i18n="q2_lbl" style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0">documented architecture &amp; product decisions</span>
 </div>
 <div style="background: #1A1A1A; padding: 24px">
 <span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #ECEAE4">86</span>
-<span style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0">live database migrations</span>
+<span data-i18n="q3_lbl" style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0">live database migrations</span>
 </div>
 <div style="background: #1A1A1A; padding: 24px">
 <span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #ECEAE4">100+</span>
-<span style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0">reviewed &amp; merged pull requests</span>
+<span data-i18n="q4_lbl" style="display: block; margin-top: 4px; font-size: 13px; color: #A8A5A0">reviewed &amp; merged pull requests</span>
 </div>
 </div>
-<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.6; color: #8E8B86">Backed by API contract tests, edge-function tests, concurrency scenarios, tenant-isolation checks, and a golden-dataset regression suite for AI document parsing.</p>
+<p data-i18n="qual_note" style="margin: 14px 0 0; font-size: 14px; line-height: 1.6; color: #8E8B86">Backed by API contract tests, edge-function tests, concurrency scenarios, tenant-isolation checks, and a golden-dataset regression suite for AI document parsing.</p>
 </div>
 </section>
 
 <section id="experience" class="wrap sec">
-<p class="eyebrow">03 · EXPERIENCE</p>
-<h2 class="h2">Seven years turning operational pain points into ERP specs and internal products.</h2>
-<p class="lead">My background combines functional analysis, ERP key-user ownership, and real plant operations — letting me translate directly between stakeholders and engineering.</p>
+<p class="eyebrow" data-i18n="exp_eyebrow">03 · EXPERIENCE</p>
+<h2 class="h2" data-i18n="exp_h2">Seven years turning operational pain points into ERP specs and internal products.</h2>
+<p class="lead" data-i18n="exp_lead">My background combines business analysis, ERP key-user ownership, and real plant operations — letting me translate directly between stakeholders and engineering.</p>
 
 <div class="timeline">
 
@@ -401,79 +413,79 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between">
 <div>
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em"><span translate="no" class="notranslate">COPSA S.A.</span></h3>
-<p style="margin: 4px 0 0; font-size: 16px; font-weight: 500; color: #F0753A">Supply Chain &amp; Functional Analyst · ERP Key User</p>
+<p data-i18n="copsa_role" style="margin: 4px 0 0; font-size: 16px; font-weight: 500; color: #F0753A">Supply Chain &amp; Functional Analyst · ERP Key User</p>
 </div>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #242424; padding: 5px 12px; border-radius: 999px">Oct 2019 – Sep 2026</span>
+<span data-i18n="copsa_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #242424; padding: 5px 12px; border-radius: 999px">Oct 2019 – Sep 2026</span>
 </div>
 <ul style="margin: 22px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.65; color: #C9C6C0">
-<li><strong style="color: #ECEAE4">ERP automation module (−80% processing time):</strong> Led discovery, AS-IS/TO-BE process mapping, user stories with acceptance criteria, UAT, and rollout training for a legal/tax ERP automation module — cutting document processing time from 5 to 1 minute (~26 working days saved per year).</li>
-<li><strong style="color: #ECEAE4">Product co-design &amp; UAT:</strong> Partnered with the Product Lead on requirements discovery for a raw-material delivery logistics module, designing test scenarios and executing UAT (including edge cases) before go-live.</li>
-<li><strong style="color: #ECEAE4">Custom MRP model (100% OTIF):</strong> Designed and implemented an MRP model from scratch for a 200+ SKU multinational B2B account, achieving 100% OTIF and structuring the workflow for ERP migration.</li>
-<li><strong style="color: #ECEAE4">Data integrity &amp; operational tools:</strong> Built an automated density-based inventory ledger and validation tool that caught early deviations (~0.5% purchasing, &gt;1% loading) and prevented ~700 liters/month in losses, plus warehouse control apps and <span translate="no" class="notranslate">Power BI</span> dashboards for management.</li>
+<li data-i18n-html="copsa_b1"><strong style="color: #ECEAE4">ERP automation module (−80% processing time):</strong> Led discovery, AS-IS/TO-BE process mapping, user stories with acceptance criteria, UAT, and rollout training for a legal/tax ERP automation module — cutting document processing time from 5 to 1 minute (~26 working days saved per year).</li>
+<li data-i18n-html="copsa_b2"><strong style="color: #ECEAE4">Product co-design &amp; UAT:</strong> Partnered with the Product Lead on requirements discovery for a raw-material delivery logistics module, designing test scenarios and executing UAT (including edge cases) before go-live.</li>
+<li data-i18n-html="copsa_b3"><strong style="color: #ECEAE4">Custom MRP model (100% OTIF):</strong> Designed and implemented an MRP model from scratch for a 200+ SKU multinational B2B account, achieving 100% OTIF and structuring the workflow for ERP migration.</li>
+<li data-i18n-html="copsa_b4"><strong style="color: #ECEAE4">Data integrity &amp; operational tools:</strong> Built an automated density-based inventory ledger and validation tool that caught early deviations (~0.5% purchasing, &gt;1% loading) and prevented ~700 liters/month in losses, plus warehouse control apps and <span translate="no" class="notranslate">Power BI</span> dashboards for management.</li>
 </ul>
-<p style="margin: 18px 0 0; padding-top: 16px; border-top: 1px solid #2A2A2A; font-size: 14px; line-height: 1.6; color: #8E8B86"><strong style="color: #A8A5A0">Domain depth:</strong> Managed purchasing, a production and packaging warehouse (~15,000 finished-goods units), 2M+ liters/month of bulk dispatches, and 3PL carrier integration; covered Logistics and Planning management on an interim basis (15+ people).</p>
+<p data-i18n-html="copsa_domain" style="margin: 18px 0 0; padding-top: 16px; border-top: 1px solid #2A2A2A; font-size: 14px; line-height: 1.6; color: #8E8B86"><strong style="color: #A8A5A0">Domain depth:</strong> Managed purchasing, a production and packaging warehouse (~15,000 finished-goods units), 2M+ liters/month of bulk dispatches, and 3PL carrier integration; covered Logistics and Planning management on an interim basis (15+ people).</p>
 </article>
 
 <article class="card timeline-item timeline-card" data-track="m" style="padding: 30px 36px; overflow: visible">
 <span class="timeline-dot muted" aria-hidden="true"></span>
 <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between">
 <div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">Computer Science &amp; Mathematics Teacher</h3>
-<p style="margin: 4px 0 0; font-size: 15px; font-weight: 500; color: #A8A5A0"><span translate="no" class="notranslate">Plan FinEs</span> / Secondary School</p>
+<h3 data-i18n="teach_role" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">Computer Science &amp; Mathematics Teacher</h3>
+<p data-i18n-html="teach_org" style="margin: 4px 0 0; font-size: 15px; font-weight: 500; color: #A8A5A0"><span translate="no" class="notranslate">Plan FinEs</span> / Secondary School</p>
 </div>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #242424; padding: 5px 12px; border-radius: 999px">Mar 2013 – Dec 2019</span>
+<span data-i18n="teach_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #242424; padding: 5px 12px; border-radius: 999px">Mar 2013 – Dec 2019</span>
 </div>
-<p style="margin: 16px 0 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">Six years teaching Computer Science and Mathematics — sharpening how I break down complex logic, write clear specifications, and align non-technical stakeholders during discovery and user rollouts.</p>
+<p data-i18n="teach_desc" style="margin: 16px 0 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">Six years teaching Computer Science and Mathematics — sharpening how I break down complex logic, write clear specifications, and align non-technical stakeholders during discovery and user rollouts.</p>
 </article>
 
 </div>
 </section>
 
 <section id="about" class="wrap sec">
-<p class="eyebrow">04 · ABOUT, SKILLS &amp; EDUCATION</p>
+<p class="eyebrow" data-i18n="about_eyebrow">04 · ABOUT, SKILLS &amp; EDUCATION</p>
 <div class="about-box" style="margin-top: 24px">
 <div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
-<div class="notranslate" translate="no" style="flex: none; width: 96px; height: 96px; border-radius: 20px; background: #121212; border: 1px solid #2A2A2A; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 36px; color: #E8662F">CP</div>
+<div class="notranslate" translate="no" style="flex: none; width: 96px; height: 96px; border-radius: 20px; background: #141414; border: 1px solid #303030; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.04em; color: #ECEAE4">CP<span style="color: #E8662F">.</span></div>
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.025em">A functional analyst who knows both the operation and the spec.</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #A8A5A0">I work in the space where business reality meets software design. Supply chain is my subject-matter specialty — not the role I am chasing, but the edge I bring to Functional Analyst, Product Owner, and B2B ERP/SaaS teams. I speak fluently with operations leaders, map processes without losing edge cases, write testable user stories, and direct AI coding agents to ship verified software.</p>
+<h2 data-i18n="about_h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.025em">A product builder and business analyst who knows both the operation and the spec.</h2>
+<p data-i18n="about_p" style="margin: 0; font-size: 16px; line-height: 1.65; color: #A8A5A0">I work in the space where business reality meets software design. Supply chain is my subject-matter specialty — not the role I am chasing, but the edge I bring to Product Builder, Business Analyst, Product Owner, and B2B ERP/SaaS teams. I speak fluently with operations leaders, map processes without losing edge cases, write testable user stories, and direct AI coding agents to ship verified software.</p>
 </div>
 </div>
 
 <div style="border-top: 1px solid #2A2A2A; padding-top: 24px">
-<p style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">CORE SKILLS</p>
+<p data-i18n="skills_eyebrow" style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">CORE SKILLS</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px">
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Discovery &amp; gap analysis</li>
+<li class="chip" data-i18n="sk_1" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Discovery &amp; gap analysis</li>
 <li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">BPMN</span></li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">User stories &amp; <span translate="no" class="notranslate">Gherkin</span></li>
+<li class="chip" data-i18n-html="sk_3" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">User stories &amp; <span translate="no" class="notranslate">Gherkin</span></li>
 <li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">UAT</span></li>
 <li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">ERP: <span translate="no" class="notranslate">SAP S/4HANA / Tango / Nodum</span></li>
 <li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">SQL</span> &amp; <span translate="no" class="notranslate">REST APIs</span></li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Supply chain (<span translate="no" class="notranslate">CPIM</span>)</li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Agentic development</li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">English B2</li>
+<li class="chip" data-i18n-html="sk_7" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Supply chain (<span translate="no" class="notranslate">CPIM</span>)</li>
+<li class="chip" data-i18n="sk_8" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Agentic development</li>
+<li class="chip" data-i18n="sk_9" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">English B2</li>
 </ul>
 </div>
 
 <div style="border-top: 1px solid #2A2A2A; padding-top: 24px">
-<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">EDUCATION &amp; TRAINING</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #C9C6C0">Systems Analyst · <span translate="no" class="notranslate">APICS CPIM</span> coursework completed · <span translate="no" class="notranslate">SAP Learning</span>: End-to-End Business Processes in <span translate="no" class="notranslate">SAP S/4HANA</span> · Scrum Fundamentals Certified (<span translate="no" class="notranslate">SCRUMstudy</span>) · <span translate="no" class="notranslate">Postman</span> API Testing learning path · Leadership diploma, <span translate="no" class="notranslate">UTN</span> (in progress)</p>
+<p data-i18n="edu_eyebrow" style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">EDUCATION &amp; TRAINING</p>
+<p data-i18n-html="edu_text" style="margin: 0; font-size: 15px; line-height: 1.7; color: #C9C6C0">Systems Analyst · <span translate="no" class="notranslate">APICS CPIM</span> coursework completed · <span translate="no" class="notranslate">SAP Learning</span>: End-to-End Business Processes in <span translate="no" class="notranslate">SAP S/4HANA</span> · Scrum Fundamentals Certified (<span translate="no" class="notranslate">SCRUMstudy</span>) · <span translate="no" class="notranslate">Postman</span> API Testing learning path · Leadership diploma, <span translate="no" class="notranslate">UTN</span> (in progress)</p>
 </div>
 </div>
 </section>
 
 <section id="side" class="wrap" style="padding-top: 24px; padding-bottom: 56px">
-<p class="eyebrow">05 · SIDE PROJECTS</p>
-<h2 style="margin: 10px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 32px); letter-spacing: -0.025em">Built for curiosity.</h2>
-<p style="margin: 10px 0 0; max-width: 580px; font-size: 15px; line-height: 1.6; color: #A8A5A0">Two browser games I built on the side to explore 3D rendering, real-time physics, and online multiplayer.</p>
+<p class="eyebrow" data-i18n="side_eyebrow">05 · SIDE PROJECTS</p>
+<h2 data-i18n="side_h2" style="margin: 10px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 32px); letter-spacing: -0.025em">Built for curiosity.</h2>
+<p data-i18n="side_lead" style="margin: 10px 0 0; max-width: 580px; font-size: 15px; line-height: 1.6; color: #A8A5A0">Two browser games I built on the side to explore 3D rendering, real-time physics, and online multiplayer.</p>
 <div class="side-grid">
 <article class="card" data-track="m" style="border-radius: 16px; display: flex; flex-direction: column">
 <img loading="lazy" src="assets/chrononaut-play.jpg" alt="The Chrononaut gameplay in the dinosaur era" style="width: 100%; height: 132px; object-fit: cover; display: block">
 <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
-<span class="badge badge-muted" style="align-self: flex-start">3D · BROWSER</span>
+<span class="badge badge-muted" data-i18n="chrono_b" style="align-self: flex-start">3D · BROWSER</span>
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px"><span translate="no" class="notranslate">The Chrononaut</span></h3>
-<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">An action-adventure through 15 eras, from 66 million years ago to 2240.</p>
-<a href="https://the-chrononaut.sandbox-simulator.workers.dev" target="_blank" rel="noopener noreferrer" style="margin-top: auto; padding-top: 4px; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
+<p data-i18n="chrono_desc" style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">An action-adventure through 15 eras, from 66 million years ago to 2240.</p>
+<a href="https://the-chrononaut.sandbox-simulator.workers.dev" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; padding-top: 4px; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
 </div>
 </article>
 <article class="card" data-track="m" style="border-radius: 16px; display: flex; flex-direction: column">
@@ -481,8 +493,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
 <span class="badge badge-muted" style="align-self: flex-start">1V1 · PHYSICS · PVP</span>
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px"><span translate="no" class="notranslate">StickTheGame</span></h3>
-<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.</p>
-<a href="https://stick-the-game.vercel.app/" target="_blank" rel="noopener noreferrer" style="margin-top: auto; padding-top: 4px; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
+<p data-i18n="stick_desc" style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.</p>
+<a href="https://stick-the-game.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; padding-top: 4px; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
 </div>
 </article>
 </div>
@@ -491,17 +503,17 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <section id="contact" class="wrap" style="padding-top: 28px; padding-bottom: 88px">
 <div class="contact-box">
 <div style="flex: 1 1 420px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.08; letter-spacing: -0.03em">Hiring for Product, Functional Analysis, or B2B ERP?</h2>
-<p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; color: #FFE9DD">Let’s talk. Send me an email directly or connect on <span translate="no" class="notranslate">LinkedIn</span>.</p>
+<h2 data-i18n="contact_h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.08; letter-spacing: -0.03em">Hiring for Product, Business Analysis, or B2B ERP?</h2>
+<p data-i18n-html="contact_p" style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; color: #FFE9DD">Let’s talk. Send me an email directly or connect on <span translate="no" class="notranslate">LinkedIn</span>.</p>
 </div>
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 100%">
 <div class="email-pill" style="background: #121212; border: 1px solid #3A3A3A">
 <span class="email-text"><span translate="no" class="notranslate">cjp1344@gmail.com</span></span>
-<button type="button" class="btn btn-light" data-copy="cjp1344@gmail.com" style="font: inherit; font-weight: 600; font-size: 14px; padding: 9px 16px">Copy</button>
+<button type="button" class="btn btn-light" data-copy="cjp1344@gmail.com" data-i18n="copy_btn" style="font: inherit; font-weight: 600; font-size: 14px; padding: 9px 16px">Copy</button>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
 <a class="btn" href="https://www.linkedin.com/in/claudio-perino" target="_blank" rel="noopener noreferrer" style="background: rgba(18,18,18,0.22); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.45); padding: 10px 18px; font-size: 14px"><span translate="no" class="notranslate">LinkedIn</span> →</a>
-<a href="mailto:cjp1344@gmail.com" style="color: #FFE9DD; font-size: 14px; font-weight: 600">or open your email app →</a>
+<a href="mailto:cjp1344@gmail.com" data-i18n="email_app" style="color: #FFE9DD; font-size: 14px; font-weight: 600">or open your email app →</a>
 </div>
 </div>
 </div>
@@ -511,17 +523,282 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 
 <footer style="border-top: 1px solid #2A2A2A">
 <div class="wrap" style="padding-top: 48px; padding-bottom: 8px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: flex-end; justify-content: space-between">
-<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.04em; color: #ECEAE4">Real needs to working software<span style="color: #E8662F">.</span></p>
-<a class="btn btn-ghost" href="#top" style="font-size: 14px; padding: 10px 18px">Back to top ↑</a>
+<p data-i18n-html="footer_tag" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.04em; color: #ECEAE4">Real needs to working software<span style="color: #E8662F">.</span></p>
+<a class="btn btn-ghost" href="#top" data-i18n="back_top" style="font-size: 14px; padding: 10px 18px">Back to top ↑</a>
 </div>
 <div class="wrap" style="padding-top: 26px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; font-size: 14px; color: #8E8B86">
-<span>© 2026 <span translate="no" class="notranslate">Claudio Perino</span> · Founder of <a href="https://clawron-web.pages.dev" target="_blank" rel="noopener noreferrer" translate="no" class="notranslate" style="color: #C9C6C0; text-decoration: underline; text-underline-offset: 3px">Clawron Technologies</a></span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">WORK · CASE STUDY · EXPERIENCE · ABOUT · CONTACT</span>
+<span data-i18n-html="footer_copy">© 2026 <span translate="no" class="notranslate">Claudio Perino</span> · Founder of <a href="https://clawron-web.pages.dev" target="_blank" rel="noopener noreferrer" translate="no" class="notranslate" style="color: #C9C6C0; text-decoration: underline; text-underline-offset: 3px">Clawron Technologies</a></span>
+<span data-i18n="footer_nav" style="font-family: 'JetBrains Mono', monospace; font-size: 12px">WORK · CASE STUDY · EXPERIENCE · ABOUT · CONTACT</span>
 </div>
 </footer>
 
 <script>
 (function(){
+  var T={
+    en:{
+      page_title:'Claudio Perino — Product Builder & Business Analyst',
+      nav_work:'Work',nav_case:'Case study',nav_exp:'Experience',nav_about:'About',nav_contact:'Contact',
+      hero_sub:'I turn real business needs into software that works.',
+      hero_lead:'I bridge business and IT for B2B ERP and SaaS products — from problem discovery, AS-IS/TO-BE mapping, and user stories to UAT and iterative delivery. Seven years inside supply chain operations is my subject-matter edge, so every spec starts from how the operation actually runs.',
+      hero_cta_work:'See my work ↓',hero_cta_cv:'Download CV',
+      stat_1_val:'7 yrs',
+      stat_1_lbl:'Bridging business and IT at <span translate="no" class="notranslate">COPSA S.A.</span>',
+      stat_2_lbl:'Processing time per document via an ERP module I specified',
+      stat_3_lbl:'OTIF with a custom MRP model I built for 200+ SKUs',
+      stat_4_lbl:'ERP products I designed and built end-to-end',
+      work_eyebrow:'01 · SELECTED WORK',
+      work_h2:'Products I designed and built from domain specs to working software.',
+      work_lead:'Business software, ERP simulators, and practice tools shaped by real operational workflows — owning discovery, functional design, architecture decisions, and validation.',
+      built_with:'BUILT WITH',
+      clawron_b1:'FLAGSHIP · IN DEVELOPMENT',
+      clawron_role:'ROLE · Founder, Product Builder & Business Analyst',
+      clawron_desc:'I am designing and building a multi-tenant, API-first cloud ERP with a simple core and optional modules each company switches on as it grows. Its AI reads supplier invoices and delivery notes into validated data, always with mandatory human review.',
+      c_mod_1:'Lot-level FEFO/FIFO inventory',c_mod_2:'Purchasing',c_mod_3:'AI document capture',c_mod_4:'Sales & delivery notes',c_mod_5:'Production & MRP',
+      mods_open:'+ 10 optional modules',mods_close:'\u2212 Hide optional modules',
+      c_opt_1:'Double-entry accounting',c_opt_2:'Multi-currency & revaluation',c_opt_3:'Inflation adjustment (AR)',c_opt_4:'Bank reconciliation',c_opt_5:'Budget vs. actual',c_opt_6:'Invoicing & 3-way match',c_opt_7:'Treasury & receipts',c_opt_8:'Costing',c_opt_9:'Logistics & load planning',c_opt_10:'Inventory planning & ABC',
+      clawron_cta_preview:'See live preview →',
+      clawron_cta_site:'<span translate="no" class="notranslate">Clawron</span> site →',
+      clawron_cta_case:'Read case study ↓',
+      soe_b1:'LIVE · OFFLINE-FIRST',soe_b2:'9 MODULES',
+      soe_role:'ROLE · Product Builder & Designer',
+      soe_desc:'I built a 9-module offline ERP for manufacturers with multilevel BOM MRP, multi-warehouse inventory, WIP control, and lot traceability. Data never leaves the device, and it became the functional basis for <span translate="no" class="notranslate">Clawron ERP</span>.',
+      soe_stack:'Single HTML file · Windows app · Offline-first',
+      soe_cta:'Try <span translate="no" class="notranslate">SOE</span> →',
+      fkpi_b1:'LIVE · ANALYTICS',fkpi_b2:'7 MODULES',
+      fkpi_role:'ROLE · Product Builder & Designer',
+      fkpi_desc:'I built express analytics for small businesses: paste columns straight from a spreadsheet to generate dashboards for deliveries (OTIF & fill rate), sales, production, collections, suppliers, maintenance, and HR.',
+      fkpi_stack:'Copy & paste input · OTIF matrix · Excel & PDF export',
+      fkpi_cta:'Open <span translate="no" class="notranslate">Fast KPI</span> →',
+      lab_b1:'LIVE · PRACTICE LAB',lab_b2:'MULTI-SUBSIDIARY',
+      lab_role:'ROLE · Business Analyst & Builder',
+      lab_desc:'I built a multi-subsidiary, multi-currency (ARS/USD) ERP simulator for practicing functional consulting: double-entry accounting, P2P with 3-way match and landed cost, O2C with credit hold, WIP, multi-level MRP, WMS, roles, and segregation of duties.',
+      lab_disc:'Educational simulator inspired by <span translate="no" class="notranslate">NetSuite</span> workflows. Not affiliated with <span translate="no" class="notranslate">Oracle</span>.',
+      lab_stack:'<span translate="no" class="notranslate">Cloudflare Workers</span> · Automated tests',
+      lab_cta:'Open the lab →',
+      sql_b1:'LIVE · TRAINING',sql_b2:'3,251 PROBLEMS · ELO',
+      sql_role:'ROLE · Product Builder & Designer',
+      sql_desc:'I built an adaptive SQL trainer inspired by chess tactics platforms: both you and each of the 3,251 problems carry an ELO rating across real-world databases, adjusting difficulty as you solve.',
+      sql_stack:'Interactive SQL editor · Adaptive ELO rating · <span translate="no" class="notranslate">Cloudflare Pages</span>',
+      sql_cta:'Start training →',
+      case_eyebrow:'02 · CASE STUDY',
+      case_h2:'How I design and build <span translate="no" class="notranslate">Clawron ERP</span>.',
+      case_lead:'A deep dive into the product problem, architectural trade-offs, agentic workflow, and verification discipline behind my flagship project.',
+      status_badge:'HONEST STATUS',
+      status_text:'<strong style="color: #ECEAE4">In development, no users yet.</strong> Every metric below reflects the live codebase and automated test suite — not inflated customer claims.',
+      prob_tag:'THE PROBLEM',
+      prob_h3:'Built from the friction I lived inside plant operations',
+      prob_p1:'Small and mid-size companies are caught between brittle spreadsheets and heavy ERPs designed for enterprise rollouts. After seven years running purchasing, inventory, production, and logistics workflows inside an industrial operation, I saw where systems fail: complex screens users bypass, manual invoice re-typing, and weak data rules that let stock and accounting drift apart.',
+      prob_p2:'I first validated the core operational model offline with <span translate="no" class="notranslate">SOE</span>, then designed <span translate="no" class="notranslate">Clawron ERP</span> as a multi-tenant SaaS structured on proven enterprise ERP patterns and a phased <span translate="no" class="notranslate">CPIM</span>-grounded roadmap.',
+      ai_tag:'HOW I BUILD WITH AI AGENTS',
+      ai_h3:'Agents write code; I own the specs, architecture, and every merge',
+      ai_p1:'I direct AI coding agents (<span translate="no" class="notranslate">Claude Code</span>) with product and engineering discipline rather than prompting blindly. Before any feature is coded, I write the functional specification, acceptance criteria, and architecture decision record (ADR). Every design and every pull request goes through my review and approval before merging to trunk.',
+      ai_p2:'Delivery is spec-driven and incremental: trunk-based development with continuous integration, evolutionary database migrations, and automated tests on every release.',
+      dec_eyebrow:'KEY PRODUCT & ARCHITECTURE DECISIONS',
+      d1_tag:'01 · MODULAR SCOPE',d1_h3:'Simple core, switchable modules',
+      d1_p:'Companies start with a focused operational core and switch on optional modules (accounting, multi-currency, 3-way match, costing, logistics) only when their operation needs them.',
+      d2_tag:'02 · ISOLATION',d2_h3:'Multi-tenant with <span translate="no" class="notranslate">RLS</span>',
+      d2_p:'Tenant isolation is enforced directly in <span translate="no" class="notranslate">PostgreSQL</span> via Row-Level Security policies and verified by automated tenant-isolation tests, instead of relying only on app queries.',
+      d3_tag:'03 · INTEGRITY',d3_h3:'Database-centric business logic',
+      d3_p:'A thick database inside a modular monolith: append-only stock and accounting ledgers, lot FEFO/FIFO rules, and concurrency guards live in <span translate="no" class="notranslate">PostgreSQL</span> so no surface can corrupt state.',
+      d4_tag:'04 · CONTRACTS',d4_h3:'API-first with <span translate="no" class="notranslate">OpenAPI</span>',
+      d4_p:'Versioned <span translate="no" class="notranslate">OpenAPI</span> contracts define every capability upfront, decoupling the frontend from backend rules and enabling automated API contract testing across releases.',
+      d5_tag:'05 · HUMAN-IN-THE-LOOP AI',d5_h3:'AI ingestion with mandatory human review',
+      d5_p:'PDF and Excel invoices and delivery notes become structured, schema-validated JSON with SKU matching, per-company usage caps, documented failure modes, and tracked cost per document — never posted without human sign-off.',
+      qual_eyebrow:'QUALITY & VERIFICATION',
+      q1_lbl:'<span translate="no" class="notranslate">pgTAP</span> database test assertions',
+      q2_lbl:'documented architecture & product decisions',
+      q3_lbl:'live database migrations',
+      q4_lbl:'reviewed & merged pull requests',
+      qual_note:'Backed by API contract tests, edge-function tests, concurrency scenarios, tenant-isolation checks, and a golden-dataset regression suite for AI document parsing.',
+      exp_eyebrow:'03 · EXPERIENCE',
+      exp_h2:'Seven years turning operational pain points into ERP specs and internal products.',
+      exp_lead:'My background combines business analysis, ERP key-user ownership, and real plant operations — letting me translate directly between stakeholders and engineering.',
+      copsa_role:'Supply Chain & Functional Analyst · ERP Key User',
+      copsa_dates:'Oct 2019 – Sep 2026',
+      copsa_b1:'<strong style="color: #ECEAE4">ERP automation module (−80% processing time):</strong> Led discovery, AS-IS/TO-BE process mapping, user stories with acceptance criteria, UAT, and rollout training for a legal/tax ERP automation module — cutting document processing time from 5 to 1 minute (~26 working days saved per year).',
+      copsa_b2:'<strong style="color: #ECEAE4">Product co-design &amp; UAT:</strong> Partnered with the Product Lead on requirements discovery for a raw-material delivery logistics module, designing test scenarios and executing UAT (including edge cases) before go-live.',
+      copsa_b3:'<strong style="color: #ECEAE4">Custom MRP model (100% OTIF):</strong> Designed and implemented an MRP model from scratch for a 200+ SKU multinational B2B account, achieving 100% OTIF and structuring the workflow for ERP migration.',
+      copsa_b4:'<strong style="color: #ECEAE4">Data integrity &amp; operational tools:</strong> Built an automated density-based inventory ledger and validation tool that caught early deviations (~0.5% purchasing, &gt;1% loading) and prevented ~700 liters/month in losses, plus warehouse control apps and <span translate="no" class="notranslate">Power BI</span> dashboards for management.',
+      copsa_domain:'<strong style="color: #A8A5A0">Domain depth:</strong> Managed purchasing, a production and packaging warehouse (~15,000 finished-goods units), 2M+ liters/month of bulk dispatches, and 3PL carrier integration; covered Logistics and Planning management on an interim basis (15+ people).',
+      teach_role:'Computer Science & Mathematics Teacher',
+      teach_org:'<span translate="no" class="notranslate">Plan FinEs</span> / Secondary School',
+      teach_dates:'Mar 2013 – Dec 2019',
+      teach_desc:'Six years teaching Computer Science and Mathematics — sharpening how I break down complex logic, write clear specifications, and align non-technical stakeholders during discovery and user rollouts.',
+      about_eyebrow:'04 · ABOUT, SKILLS & EDUCATION',
+      about_h2:'A product builder and business analyst who knows both the operation and the spec.',
+      about_p:'I work in the space where business reality meets software design. Supply chain is my subject-matter specialty — not the role I am chasing, but the edge I bring to Product Builder, Business Analyst, Product Owner, and B2B ERP/SaaS teams. I speak fluently with operations leaders, map processes without losing edge cases, write testable user stories, and direct AI coding agents to ship verified software.',
+      skills_eyebrow:'CORE SKILLS',
+      sk_1:'Discovery & gap analysis',sk_3:'User stories & <span translate="no" class="notranslate">Gherkin</span>',sk_7:'Supply chain (<span translate="no" class="notranslate">CPIM</span>)',sk_8:'Agentic development',sk_9:'English B2',
+      edu_eyebrow:'EDUCATION & TRAINING',
+      edu_text:'Systems Analyst · <span translate="no" class="notranslate">APICS CPIM</span> coursework completed · <span translate="no" class="notranslate">SAP Learning</span>: End-to-End Business Processes in <span translate="no" class="notranslate">SAP S/4HANA</span> · Scrum Fundamentals Certified (<span translate="no" class="notranslate">SCRUMstudy</span>) · <span translate="no" class="notranslate">Postman</span> API Testing learning path · Leadership diploma, <span translate="no" class="notranslate">UTN</span> (in progress)',
+      side_eyebrow:'05 · SIDE PROJECTS',side_h2:'Built for curiosity.',
+      side_lead:'Two browser games I built on the side to explore 3D rendering, real-time physics, and online multiplayer.',
+      chrono_b:'3D · BROWSER',
+      chrono_desc:'An action-adventure through 15 eras, from 66 million years ago to 2240.',
+      stick_desc:'A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.',
+      play_cta:'Play →',
+      contact_h2:'Hiring for Product, Business Analysis, or B2B ERP?',
+      contact_p:'Let’s talk. Send me an email directly or connect on <span translate="no" class="notranslate">LinkedIn</span>.',
+      copy_btn:'Copy',copied_btn:'Copied \u2713',
+      email_app:'or open your email app →',
+      footer_tag:'Real needs to working software<span style="color: #E8662F">.</span>',
+      back_top:'Back to top ↑',
+      footer_copy:'© 2026 <span translate="no" class="notranslate">Claudio Perino</span> · Founder of <a href="https://clawron-web.pages.dev" target="_blank" rel="noopener noreferrer" translate="no" class="notranslate" style="color: #C9C6C0; text-decoration: underline; text-underline-offset: 3px">Clawron Technologies</a>',
+      footer_nav:'WORK · CASE STUDY · EXPERIENCE · ABOUT · CONTACT'
+    },
+    es:{
+      page_title:'Claudio Perino — Product Builder & Business Analyst',
+      nav_work:'Proyectos',nav_case:'Caso de estudio',nav_exp:'Experiencia',nav_about:'Sobre mí',nav_contact:'Contacto',
+      hero_sub:'Llevo necesidades reales del negocio a software que funciona.',
+      hero_lead:'Uno negocio e IT en productos B2B de ERP y SaaS — desde el descubrimiento, mapeo AS-IS/TO-BE e historias de usuario hasta UAT y entrega iterativa. Siete años dentro de la operación de supply chain son mi ventaja de dominio para que cada especificación parta de cómo funciona realmente el negocio.',
+      hero_cta_work:'Ver proyectos ↓',hero_cta_cv:'Descargar CV',
+      stat_1_val:'7 años',
+      stat_1_lbl:'Uniendo negocio e IT en <span translate="no" class="notranslate">COPSA S.A.</span>',
+      stat_2_lbl:'Menos tiempo por documento con un módulo ERP que especifiqué',
+      stat_3_lbl:'OTIF con un modelo MRP propio para más de 200 SKUs',
+      stat_4_lbl:'Productos ERP que diseñé y construí de punta a punta',
+      work_eyebrow:'01 · PROYECTOS SELECCIONADOS',
+      work_h2:'Productos que diseñé y construí desde las reglas del negocio hasta software funcionando.',
+      work_lead:'Software de gestión, simuladores ERP y herramientas de práctica basadas en flujos operativos reales — liderando descubrimiento, diseño funcional, decisiones de arquitectura y validación.',
+      built_with:'CONSTRUIDO CON',
+      clawron_b1:'DESTACADO · EN DESARROLLO',
+      clawron_role:'ROL · Fundador, Product Builder & Business Analyst',
+      clawron_desc:'Diseño y construyo un ERP en la nube multi-tenant y API-first, con un núcleo simple y módulos opcionales que cada empresa enciende al crecer. Su IA lee facturas y remitos de proveedores a datos validados, siempre con revisión humana obligatoria.',
+      c_mod_1:'Inventario por lote FEFO/FIFO',c_mod_2:'Compras',c_mod_3:'Captura documental con IA',c_mod_4:'Ventas y remitos',c_mod_5:'Producción y MRP',
+      mods_open:'+ 10 módulos opcionales',mods_close:'\u2212 Ocultar módulos opcionales',
+      c_opt_1:'Contabilidad partida doble',c_opt_2:'Multimoneda y revaluación',c_opt_3:'Ajuste por inflación (AR)',c_opt_4:'Conciliación bancaria',c_opt_5:'Presupuesto vs. real',c_opt_6:'Facturación y 3-way match',c_opt_7:'Tesorería y cobranzas',c_opt_8:'Costeo',c_opt_9:'Logística y carga',c_opt_10:'Planificación de inventario y ABC',
+      clawron_cta_preview:'Ver vista previa →',
+      clawron_cta_site:'Sitio de <span translate="no" class="notranslate">Clawron</span> →',
+      clawron_cta_case:'Leer caso de estudio ↓',
+      soe_b1:'EN VIVO · OFFLINE-FIRST',soe_b2:'9 MÓDULOS',
+      soe_role:'ROL · Product Builder & Diseñador',
+      soe_desc:'Construí un ERP offline de 9 módulos para industrias con MRP multinivel, inventario multidepósito, control de WIP y trazabilidad por lote. Los datos nunca salen del equipo y sirvió como base funcional de <span translate="no" class="notranslate">Clawron ERP</span>.',
+      soe_stack:'Un solo HTML · App de Windows · Offline-first',
+      soe_cta:'Probar <span translate="no" class="notranslate">SOE</span> →',
+      fkpi_b1:'EN VIVO · ANALÍTICA',fkpi_b2:'7 MÓDULOS',
+      fkpi_role:'ROL · Product Builder & Diseñador',
+      fkpi_desc:'Construí analítica exprés para PyMEs: pegás columnas directo desde una planilla y obtenés tableros para entregas (OTIF y fill rate), ventas, producción, cobranzas, proveedores, mantenimiento y RRHH.',
+      fkpi_stack:'Copiar y pegar · Matriz OTIF · Exportación Excel y PDF',
+      fkpi_cta:'Abrir <span translate="no" class="notranslate">Fast KPI</span> →',
+      lab_b1:'EN VIVO · LABORATORIO',lab_b2:'MULTISUBSIDIARIA',
+      lab_role:'ROL · Business Analyst & Builder',
+      lab_desc:'Construí un simulador ERP multisubsidiaria y multimoneda (ARS/USD) para practicar consultoría funcional: contabilidad partida doble, P2P con 3-way match y landed cost, O2C con bloqueo crediticio, WIP, MRP multinivel, WMS, roles y segregación de funciones.',
+      lab_disc:'Simulador educativo inspirado en flujos de <span translate="no" class="notranslate">NetSuite</span>. Sin afiliación con <span translate="no" class="notranslate">Oracle</span>.',
+      lab_stack:'<span translate="no" class="notranslate">Cloudflare Workers</span> · Tests automatizados',
+      lab_cta:'Abrir laboratorio →',
+      sql_b1:'EN VIVO · ENTRENAMIENTO',sql_b2:'3.251 PROBLEMAS · ELO',
+      sql_role:'ROL · Product Builder & Diseñador',
+      sql_desc:'Construí un entrenador adaptativo de SQL al estilo de plataformas de táctica de ajedrez: tanto vos como cada uno de los 3.251 problemas tienen rating ELO sobre bases reales, ajustando la dificultad según tus respuestas.',
+      sql_stack:'Editor SQL interactivo · Rating ELO adaptativo · <span translate="no" class="notranslate">Cloudflare Pages</span>',
+      sql_cta:'Empezar a entrenar →',
+      case_eyebrow:'02 · CASO DE ESTUDIO',
+      case_h2:'Cómo diseño y construyo <span translate="no" class="notranslate">Clawron ERP</span>.',
+      case_lead:'El problema de producto, las decisiones de arquitectura, mi forma de trabajar con agentes de IA y la disciplina de pruebas detrás de mi proyecto principal.',
+      status_badge:'ESTADO HONESTO',
+      status_text:'<strong style="color: #ECEAE4">En desarrollo, sin usuarios todavía.</strong> Cada cifra debajo refleja el código real y la suite de pruebas automatizadas — sin métricas infladas.',
+      prob_tag:'EL PROBLEMA',
+      prob_h3:'Nacido de la fricción que viví dentro de la operación industrial',
+      prob_p1:'Las PyMEs quedan atrapadas entre planillas frágiles y ERPs pesados pensados para grandes corporaciones. Tras siete años gestionando compras, inventario, producción y logística en planta, vi dónde fallan los sistemas: pantallas complejas que el usuario esquiva, carga manual de facturas y reglas débiles que desincronizan stock y contabilidad.',
+      prob_p2:'Primero validé el modelo operativo offline con <span translate="no" class="notranslate">SOE</span> y luego diseñé <span translate="no" class="notranslate">Clawron ERP</span> como un SaaS multi-tenant apoyado en patrones probados de ERP y una hoja de ruta por fases basada en <span translate="no" class="notranslate">CPIM</span>.',
+      ai_tag:'CÓMO CONSTRUYO CON AGENTES DE IA',
+      ai_h3:'Los agentes escriben el código; yo soy dueño de las specs, la arquitectura y cada merge',
+      ai_p1:'Dirijo agentes de programación (<span translate="no" class="notranslate">Claude Code</span>) con disciplina de producto e ingeniería. Antes de programar cualquier funcionalidad redacto la especificación funcional, los criterios de aceptación y la decisión de arquitectura (ADR). Cada diseño y cada pull request pasa por mi revisión y aprobación antes de integrarse.',
+      ai_p2:'Trabajo de forma guiada por especificaciones e incremental: desarrollo sobre rama principal con integración continua, migraciones evolutivas de base de datos y pruebas automatizadas en cada entrega.',
+      dec_eyebrow:'DECISIONES CLAVE DE PRODUCTO Y ARQUITECTURA',
+      d1_tag:'01 · ALCANCE MODULAR',d1_h3:'Núcleo simple con módulos que se encienden',
+      d1_p:'Cada empresa arranca con un núcleo operativo limpio y activa módulos opcionales (contabilidad, multimoneda, 3-way match, costeo, logística) solo cuando su operación los necesita.',
+      d2_tag:'02 · AISLAMIENTO',d2_h3:'Multi-tenant con <span translate="no" class="notranslate">RLS</span>',
+      d2_p:'El aislamiento entre empresas se aplica directamente en <span translate="no" class="notranslate">PostgreSQL</span> con políticas Row-Level Security y se valida con tests automatizados, sin depender solo de filtros en la aplicación.',
+      d3_tag:'03 · INTEGRIDAD',d3_h3:'Lógica de negocio en la base de datos',
+      d3_p:'Base de datos robusta dentro de un monolito modular: libros de stock y contabilidad append-only, reglas FEFO/FIFO por lote y controles de concurrencia viven en <span translate="no" class="notranslate">PostgreSQL</span>.',
+      d4_tag:'04 · CONTRATOS',d4_h3:'API-first con <span translate="no" class="notranslate">OpenAPI</span>',
+      d4_p:'Contratos <span translate="no" class="notranslate">OpenAPI</span> versionados definen cada capacidad desde el inicio, desacoplando el frontend y habilitando pruebas automáticas de contrato entre versiones.',
+      d5_tag:'05 · IA CON REVISIÓN HUMANA',d5_h3:'Carga con IA y validación humana obligatoria',
+      d5_p:'Facturas y remitos en PDF o Excel pasan a JSON estructurado y validado contra esquema, con mapeo de SKUs, topes de uso por empresa, modos de fallo documentados y costo por documento — nunca se impactan sin aprobación humana.',
+      qual_eyebrow:'CALIDAD Y VERIFICACIÓN',
+      q1_lbl:'aserciones de prueba en base de datos (<span translate="no" class="notranslate">pgTAP</span>)',
+      q2_lbl:'decisiones de arquitectura y producto documentadas',
+      q3_lbl:'migraciones de base de datos aplicadas',
+      q4_lbl:'pull requests revisados y mergeados',
+      qual_note:'Respaldado por pruebas de contrato de API, tests de edge functions, escenarios de concurrencia, controles de aislamiento multi-tenant y una suite de regresión con dataset de referencia para la IA.',
+      exp_eyebrow:'03 · EXPERIENCIA',
+      exp_h2:'Siete años traduciendo problemas operativos en especificaciones ERP y productos internos.',
+      exp_lead:'Combino análisis de negocio, rol de Key User ERP y experiencia directa en planta — el puente natural entre el negocio y los equipos de ingeniería.',
+      copsa_role:'Analista de Supply Chain y Funcional · Key User ERP',
+      copsa_dates:'Oct 2019 – Sep 2026',
+      copsa_b1:'<strong style="color: #ECEAE4">Módulo de automatización ERP (−80% tiempo por documento):</strong> Lideré el relevamiento, mapeo de procesos AS-IS/TO-BE, historias de usuario con criterios de aceptación, UAT y capacitación de rollout para un módulo legal/impositivo — reduciendo el procesamiento de 5 a 1 minuto (~26 días laborales ahorrados al año).',
+      copsa_b2:'<strong style="color: #ECEAE4">Co-diseño de producto y UAT:</strong> Trabajé con la Líder de Producto en el descubrimiento y definición de requerimientos del módulo de logística de reparto de materia prima, diseñando escenarios de prueba y ejecutando UAT (incluidos casos límite) antes del pase a producción.',
+      copsa_b3:'<strong style="color: #ECEAE4">Modelo MRP propio (100% OTIF):</strong> Diseñé e implementé desde cero el modelo de MRP para una cuenta corporativa multinacional de +200 SKUs, alcanzando 100% OTIF y dejando el flujo estructurado para su migración al ERP.',
+      copsa_b4:'<strong style="color: #ECEAE4">Integridad de datos y herramientas internas:</strong> Desarrollé una herramienta de validación lógica y auditoría de inventario por densidad que detectó desvíos tempranos (~0,5% en compras y &gt;1% en carga) evitando ~700 litros/mes de mermas, además de apps de control de depósito y tableros en <span translate="no" class="notranslate">Power BI</span>.',
+      copsa_domain:'<strong style="color: #A8A5A0">Base de dominio:</strong> Gestioné compras, depósito de producción y envasado (~15.000 unidades de producto terminado), +2M litros/mes de despachos a granel e integración con operadores 3PL; cubrí interinamente jefaturas de Logística y Planificación (+15 personas).',
+      teach_role:'Docente de Informática y Matemáticas',
+      teach_org:'<span translate="no" class="notranslate">Plan FinEs</span> / Escuela Secundaria',
+      teach_dates:'Mar 2013 – Dic 2019',
+      teach_desc:'Seis años enseñando Informática y Matemáticas — fortaleciendo la capacidad de bajar sistemas complejos a explicaciones claras, redactar especificaciones precisas y alinear usuarios durante relevamientos y capacitaciones.',
+      about_eyebrow:'04 · SOBRE MÍ, HABILIDADES Y FORMACIÓN',
+      about_h2:'Un Product Builder y Business Analyst que conoce tanto la operación como la especificación.',
+      about_p:'Trabajo en la intersección entre el negocio real y el diseño de software. Supply chain es mi especialidad de dominio — no el puesto que busco, sino el diferencial que aporto a equipos de Producto, Análisis Funcional/de Negocio y ERP/SaaS B2B. Hablo el idioma de la operación, relevo procesos sin perder casos límite, escribo historias testeables y dirijo agentes de IA para entregar software verificado.',
+      skills_eyebrow:'HABILIDADES CLAVE',
+      sk_1:'Discovery y análisis de brechas',sk_3:'Historias de usuario y <span translate="no" class="notranslate">Gherkin</span>',sk_7:'Supply chain (<span translate="no" class="notranslate">CPIM</span>)',sk_8:'Desarrollo agéntico',sk_9:'Inglés B2',
+      edu_eyebrow:'FORMACIÓN',
+      edu_text:'Analista de Sistemas · Formación integral <span translate="no" class="notranslate">APICS CPIM</span> completada · <span translate="no" class="notranslate">SAP Learning</span>: End-to-End Business Processes in <span translate="no" class="notranslate">SAP S/4HANA</span> · Scrum Fundamentals Certified (<span translate="no" class="notranslate">SCRUMstudy</span>) · Ruta de aprendizaje <span translate="no" class="notranslate">Postman</span> API Testing · Diplomatura en Liderazgo, <span translate="no" class="notranslate">UTN</span> (en curso)',
+      side_eyebrow:'05 · PROYECTOS PARALELOS',side_h2:'Hechos por curiosidad.',
+      side_lead:'Dos juegos web que construí en paralelo para explorar gráficos 3D en el navegador, física en tiempo real y multijugador online.',
+      chrono_b:'3D · NAVEGADOR',
+      chrono_desc:'Una aventura de acción a través de 15 eras, desde hace 66 millones de años hasta el 2240.',
+      stick_desc:'Un duelo de física con ligas, 80 rivales de IA, rating ELO y PvP online.',
+      play_cta:'Jugar →',
+      contact_h2:'¿Buscás un perfil de Producto, Business Analysis o ERP B2B?',
+      contact_p:'Hablemos. Escribime directo por email o conectemos en <span translate="no" class="notranslate">LinkedIn</span>.',
+      copy_btn:'Copiar',copied_btn:'Copiado \u2713',
+      email_app:'o abrí tu app de correo →',
+      footer_tag:'Necesidades reales a software que funciona<span style="color: #E8662F">.</span>',
+      back_top:'Volver arriba ↑',
+      footer_copy:'© 2026 <span translate="no" class="notranslate">Claudio Perino</span> · Fundador de <a href="https://clawron-web.pages.dev" target="_blank" rel="noopener noreferrer" translate="no" class="notranslate" style="color: #C9C6C0; text-decoration: underline; text-underline-offset: 3px">Clawron Technologies</a>',
+      footer_nav:'PROYECTOS · CASO DE ESTUDIO · EXPERIENCIA · SOBRE MÍ · CONTACTO'
+    }
+  };
+
+  var curLang='en';
+  var t=document.getElementById('mods-toggle'),m=document.getElementById('mods');
+
+  function updateModsBtn(){
+    if(!t||!m)return;
+    var open=!m.hasAttribute('hidden');
+    t.textContent=open?T[curLang].mods_close:T[curLang].mods_open;
+  }
+
+  function applyLang(lang){
+    curLang=(lang==='es')?'es':'en';
+    var dict=T[curLang];
+    document.documentElement.lang=curLang;
+    document.title=dict.page_title;
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k=el.getAttribute('data-i18n');
+      if(dict[k]!==undefined)el.textContent=dict[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      var k=el.getAttribute('data-i18n-html');
+      if(dict[k]!==undefined)el.innerHTML=dict[k];
+    });
+    updateModsBtn();
+    document.querySelectorAll('.lang-btn').forEach(function(btn){
+      var active=btn.getAttribute('data-lang')===curLang;
+      btn.classList.toggle('active',active);
+      btn.setAttribute('aria-pressed',active?'true':'false');
+    });
+    try{localStorage.setItem('cp_lang',curLang);}catch(e){}
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){applyLang(btn.getAttribute('data-lang'));});
+  });
+
+  try{
+    var saved=localStorage.getItem('cp_lang');
+    if(saved==='es'||saved==='en')applyLang(saved);
+  }catch(e){}
+
   function track(el,x,y){
     el.addEventListener('mousemove',function(e){
       var r=el.getBoundingClientRect();
@@ -531,10 +808,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   }
   document.querySelectorAll('[data-track="g"]').forEach(function(el){track(el,'--gx','--gy');});
   document.querySelectorAll('[data-track="m"]').forEach(function(el){track(el,'--mx','--my');});
+
   document.querySelectorAll('[data-copy]').forEach(function(b){
     b.addEventListener('click',function(){
       var txt=b.getAttribute('data-copy');
-      var done=function(){b.textContent='Copied \u2713';setTimeout(function(){b.textContent='Copy';},1800);};
+      var done=function(){
+        b.textContent=T[curLang].copied_btn;
+        setTimeout(function(){b.textContent=T[curLang].copy_btn;},1800);
+      };
       if(navigator.clipboard&&navigator.clipboard.writeText){
         navigator.clipboard.writeText(txt).then(done,function(){fallbackCopy(txt,done);});
       }else{
@@ -549,13 +830,13 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
     try{document.execCommand('copy');done();}catch(e){}
     document.body.removeChild(ta);
   }
-  var t=document.getElementById('mods-toggle'),m=document.getElementById('mods');
+
   if(t&&m){
     t.addEventListener('click',function(){
       var open=m.hasAttribute('hidden');
       if(open){m.removeAttribute('hidden');}else{m.setAttribute('hidden','');}
       t.setAttribute('aria-expanded',open?'true':'false');
-      t.textContent=open?'\u2212 Hide optional modules':'+ 10 optional modules';
+      updateModsBtn();
     });
   }
 })();

@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clawron Technologies — Built from the inside</title>
+<meta name="description" content="Clawron Technologies is an independent software studio founded by Claudio Perino: ERP and operations software built from the inside, plus training labs and analytics tools.">
+<meta property="og:title" content="Clawron Technologies — Built from the inside">
+<meta property="og:description" content="Clawron Technologies is an independent software studio founded by Claudio Perino: ERP and operations software built from the inside, plus training labs and analytics tools.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://clawron-web.pages.dev/">
+<meta property="og:image" content="https://clawron-web.pages.dev/assets/clawron-erp.jpg">
+<meta name="theme-color" content="#121212">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#121212}
+a{color:#ECEAE4}a:hover{color:#F0753A}
+.card{position:relative;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.card::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(232,102,47,.10),transparent 65%)}
+.card:hover{transform:translateY(-6px);border-color:rgba(232,102,47,.45) !important;box-shadow:0 28px 60px -28px rgba(232,102,47,.45)}
+.card:hover::before{opacity:1}
+.card img{transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-origin:left top}.card:hover img{transform:scale(1.04)}
+.btn{transition:transform .2s,box-shadow .2s,border-color .2s}.btn:hover{transform:translateY(-2px);border-color:#E8662F !important;box-shadow:0 12px 28px -12px rgba(232,102,47,.7)}
+.tile{position:relative;transition:background-color .25s}.tile:hover{background:#202020 !important}
+.tile::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:#E8662F;transition:width .4s}.tile:hover::before{width:100%}
+.chip{transition:border-color .2s,color .2s}.chip:hover{border-color:#E8662F !important;color:#F0753A}
+.nav{position:relative}.nav::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:100%;background:#E8662F;transform:scaleX(0);transform-origin:left;transition:transform .25s}.nav:hover::after{transform:scaleX(1)}
+.logo svg{transition:transform .4s cubic-bezier(.2,.7,.2,1)}.logo:hover svg{transform:rotate(-10deg) scale(1.08)}
+.zoom{transition:transform .5s,filter .5s}.zoom:hover{transform:scale(1.02);filter:brightness(1.12)}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>html{scroll-behavior:smooth}[hidden]{display:none !important}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #ECEAE4; background: #121212; width: 100%">
+
+<header style="border-bottom: 1px solid #2A2A2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
+<a class="logo notranslate" translate="no" href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ECEAE4">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#222222"></rect><path d="M13 29 L19 11 M19 29 L25 11 M25 29 L30 15" stroke="#E8662F" stroke-width="3.2" stroke-linecap="round" fill="none"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.05">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 21px; letter-spacing: -0.02em">Clawron</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.18em; color: #8E8B86">TECHNOLOGIES</span>
+</span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; font-size: 15px; font-weight: 500">
+<a class="nav" href="#business" style="text-decoration: none">Business</a>
+<a class="nav" href="#learning" style="text-decoration: none">Learning</a>
+<a class="nav" href="#approach" style="text-decoration: none">Approach</a>
+<a class="nav" href="#founder" style="text-decoration: none">Founder</a>
+<a class="nav" href="#side" style="text-decoration: none">Side projects</a>
+<a class="btn" href="#contact" style="text-decoration: none; background: #ECEAE4; color: #121212; padding: 11px 18px; border-radius: 999px">Get in touch</a>
+</nav>
+</div>
+</header>
+
+<section id="top" data-track="g" style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 72px; background: radial-gradient(440px circle at var(--gx, 75%) var(--gy, 22%), rgba(232,102,47,0.12), transparent 65%)">
+<p style="margin: 0 0 24px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #F0753A" class="rise">INDEPENDENT SOFTWARE STUDIO<span class="blink">_</span></p>
+<h1 class="rise d1" style="margin: 0; max-width: 900px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; letter-spacing: -0.035em">Software that runs businesses and teaches the skills behind them.</h1>
+<p class="rise d2" style="margin: 28px 0 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #A8A5A0">ERP and operations software built from the inside: designed by a functional analyst who spent seven years inside the operations it automates, bridging business and IT. The same rigor goes into everything else we make, from training labs to analytics tools.</p>
+<div class="rise d3" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px">
+<a class="btn" href="#business" style="text-decoration: none; background: #E8662F; color: #121212; font-weight: 600; padding: 15px 24px; border-radius: 999px">Explore the products</a>
+<a class="btn" href="#founder" style="text-decoration: none; border: 1px solid #3A3A3A; font-weight: 600; padding: 14px 24px; border-radius: 999px">Meet the founder</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; margin-top: 72px; background: #2A2A2A; border: 1px solid #2A2A2A; border-radius: 16px; overflow: hidden">
+<a class="tile" href="#business" style="text-decoration: none; background: #1A1A1A; padding: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">01 · BUSINESS</span>
+<span style="display: block; margin-top: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">ERP systems</span>
+<span style="display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; color: #A8A5A0">ERP and KPI analytics</span>
+</a>
+<a class="tile" href="#learning" style="text-decoration: none; background: #1A1A1A; padding: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">02 · LEARNING</span>
+<span style="display: block; margin-top: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Practice labs</span>
+<span style="display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; color: #A8A5A0">ERP consulting and SQL training</span>
+</a>
+<a class="tile" href="#side" style="text-decoration: none; background: #1A1A1A; padding: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">03 · SIDE PROJECTS &amp; EXPERIMENTS</span>
+<span style="display: block; margin-top: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">Games &amp; apps</span>
+<span style="display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; color: #A8A5A0">3D, physics duels and Android prototypes</span>
+</a>
+</div>
+</section>
+
+<section id="business" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #F0753A">01 · BUSINESS</p>
+<h2 style="margin: 12px 0 0; max-width: 760px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.03em">ERP for the way small and mid-size companies actually work.</h2>
+<article class="card" data-track="m" style="margin-top: 40px; background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 380px; padding: 40px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #2B1A12; color: #F29A6B; padding: 5px 10px; border-radius: 999px">FLAGSHIP · IN DEVELOPMENT</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #242424; color: #C9C6C0; padding: 5px 10px; border-radius: 999px">MULTI-TENANT SAAS</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.02em"><span translate="no" class="notranslate">Clawron ERP</span></h3>
+<p translate="no" class="notranslate" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 18px; color: #F0753A">Get a grip on your operation.</p>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A8A5A0">A multi-tenant, API-first cloud ERP with a simple core and optional modules each company switches on. Its AI reads supplier invoices and delivery notes into validated data, always with human review.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Lot-level FEFO/FIFO inventory</li>
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Purchasing</li>
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">AI document capture</li>
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Sales &amp; delivery notes</li>
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Production &amp; MRP</li>
+<li><button type="button" class="chip" id="mods-toggle" aria-controls="mods" aria-expanded="false" style="font: inherit; font-size: 13px; cursor: pointer; background: transparent; color: #F0753A; border: 1px dashed #F0753A; padding: 6px 10px; border-radius: 8px">+ 10 optional modules</button></li>
+</ul>
+<ul id="mods" hidden style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Double-entry accounting</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Multi-currency &amp; revaluation</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Inflation adjustment (AR)</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Bank reconciliation</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Budget vs. actual</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Invoicing &amp; 3-way match</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Treasury &amp; receipts</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Costing</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Logistics &amp; load planning</li>
+<li class="chip" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Inventory planning &amp; ABC</li>
+</ul>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #2A2A2A; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden">
+<div style="background: #1A1A1A; padding: 12px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">3,806</span><span style="font-size: 12px; color: #A8A5A0">DB test assertions</span></div>
+<div style="background: #1A1A1A; padding: 12px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">49</span><span style="font-size: 12px; color: #A8A5A0">design decisions</span></div>
+<div style="background: #1A1A1A; padding: 12px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">86</span><span style="font-size: 12px; color: #A8A5A0">live migrations</span></div>
+<div style="background: #1A1A1A; padding: 12px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 20px">100+</span><span style="font-size: 12px; color: #A8A5A0">merged PRs</span></div>
+</div>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · React · TypeScript · Supabase (PostgreSQL + RLS) · Edge Functions · OpenAPI · pgTAP · Cloudflare Pages</p>
+<a class="btn" href="https://clawron-erp.pages.dev" style="margin-top: auto; align-self: flex-start; text-decoration: none; background: #ECEAE4; color: #121212; font-weight: 600; padding: 13px 20px; border-radius: 999px">See the preview →</a>
+</div>
+<div style="flex: 1.4 1 480px; min-width: 0; background: #1E1E1E; padding: 32px 0 0 32px; display: flex">
+<img loading="lazy" src="assets/clawron-erp.jpg" alt="Clawron ERP home screen with first-steps checklist and module sidebar" style="width: 100%; min-height: 360px; object-fit: cover; object-position: left top; border-radius: 12px 0 0 0; border: 1px solid #2E2E2E; display: block">
+</div>
+</article>
+<article class="card" data-track="m" style="margin-top: 24px; background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 380px; padding: 40px; display: flex; flex-direction: column; gap: 16px">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #13261B; color: #7FD3A0; padding: 5px 10px; border-radius: 999px">LIVE · OFFLINE-FIRST</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.02em"><span translate="no" class="notranslate">SOE — Simple Offline ERP</span></h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A8A5A0">A 9-module ERP for manufacturers that works fully offline, shipped as a single HTML file and a Windows app: multilevel BOM MRP, multi-warehouse inventory, WIP control and lot traceability. Data never leaves the device. It became the functional basis for <span translate="no" class="notranslate">Clawron ERP</span>.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · Single HTML file · Windows app · offline-first</p>
+<a class="btn" href="https://soe-erp.pages.dev" style="margin-top: auto; align-self: flex-start; text-decoration: none; border: 1px solid #3A3A3A; font-weight: 600; padding: 12px 20px; border-radius: 999px">Try <span translate="no" class="notranslate">SOE</span> →</a>
+</div>
+<div style="flex: 1.4 1 480px; min-width: 0; background: #1E1E1E; padding: 32px 0 0 32px; display: flex">
+<img loading="lazy" src="assets/soe.jpg" alt="SOE dashboard showing cash, receivables, payables and pending deliveries" style="width: 100%; height: 360px; object-fit: cover; object-position: left top; border-radius: 12px 0 0 0; border: 1px solid #2E2E2E; display: block">
+</div>
+</article>
+<article class="card" data-track="m" style="margin-top: 24px; background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 380px; padding: 40px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #13261B; color: #7FD3A0; padding: 5px 10px; border-radius: 999px">LIVE · ANALYTICS</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #242424; color: #C9C6C0; padding: 5px 10px; border-radius: 999px">7 MODULES</span>
+</div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.02em"><span translate="no" class="notranslate">Fast KPI</span></h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #A8A5A0">Express analytics for small businesses. Paste a few columns straight from a spreadsheet and get a ready-made dashboard: OTIF and fill rate for deliveries, plus sales, production, collections, suppliers, maintenance and HR. Export to Excel or a PDF report.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Copy &amp; paste input</li>
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">OTIF matrix</li>
+<li class="chip" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Excel &amp; PDF export</li>
+</ul>
+<a class="btn" href="https://fast-kpi.vercel.app" style="margin-top: auto; align-self: flex-start; text-decoration: none; border: 1px solid #3A3A3A; font-weight: 600; padding: 12px 20px; border-radius: 999px">Open <span translate="no" class="notranslate">Fast KPI</span> →</a>
+</div>
+<div style="flex: 1.4 1 480px; min-width: 0; background: #1E1E1E; padding: 32px 0 0 32px; display: flex">
+<img loading="lazy" src="assets/fast-kpi-home.jpg" alt="Fast KPI home: turn your spreadsheets into dashboards instantly" style="width: 100%; height: 380px; object-fit: cover; object-position: left top; border-radius: 12px 0 0 0; border: 1px solid #2E2E2E; display: block">
+</div>
+</article>
+</section>
+
+<section id="learning" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #F0753A">02 · LEARNING</p>
+<h2 style="margin: 12px 0 0; max-width: 760px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.03em">Learn by doing, inside realistic systems.</h2>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px">
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<img loading="lazy" src="assets/consultant-lab.jpg" alt="ERP Consultant Lab accounting home with KPIs and AP/AR aging" style="width: 100%; height: 280px; object-fit: cover; object-position: left top; display: block; border-bottom: 1px solid #2A2A2A">
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.02em"><span translate="no" class="notranslate">ERP Consultant Lab</span></h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A8A5A0">A multi-subsidiary, multi-currency (ARS/USD) ERP simulator for practicing functional consulting: double-entry accounting, procure-to-pay with 3-way match and landed cost, order-to-cash with credit hold, manufacturing WIP, multi-level MRP and WMS, plus customization tools, roles and segregation of duties.</p>
+<p style="margin: 0; font-size: 12px; line-height: 1.5; color: #8E8B86">Educational simulator inspired by NetSuite workflows. Not affiliated with Oracle.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #8E8B86"><span style="color: #F0753A">BUILT WITH</span> · Cloudflare Workers · automated tests</p>
+<a class="btn" href="https://erp-consultant-lab.sandbox-simulator.workers.dev" style="margin-top: auto; align-self: flex-start; text-decoration: none; border: 1px solid #3A3A3A; font-weight: 600; padding: 12px 20px; border-radius: 999px">Open the lab →</a>
+</div>
+</article>
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<img loading="lazy" src="assets/sql-masters.jpg" alt="SQL Masters problem screen with query editor and ELO rating" style="width: 100%; height: 280px; object-fit: cover; object-position: center top; display: block; border-bottom: 1px solid #2A2A2A">
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 14px; flex-grow: 1">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: -0.02em"><span translate="no" class="notranslate">SQL Masters</span></h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A8A5A0">Adaptive SQL training in the spirit of chess tactics trainers. Every problem has its own ELO, and so do you: solve and your rating climbs, fail and it drops. 3,251 problems across real-world databases.</p>
+<div style="display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0">
+<span><strong style="font-size: 22px; color: #ECEAE4">3,251</strong> problems</span>
+<span><strong style="font-size: 22px; color: #ECEAE4">ELO</strong> rating</span>
+</div>
+<a class="btn" href="https://sql-masters.pages.dev" style="margin-top: auto; align-self: flex-start; text-decoration: none; border: 1px solid #3A3A3A; font-weight: 600; padding: 12px 20px; border-radius: 999px">Start training →</a>
+</div>
+</article>
+</div>
+</section>
+
+<section id="approach" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #F0753A">HOW WE BUILD</p>
+<h2 style="margin: 12px 0 0; max-width: 760px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -0.03em">AI-native, with a human on every decision.</h2>
+<div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F0753A">01</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">Agents write, people decide</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A8A5A0">AI coding agents (Claude Code) write the code. Specifications, architecture decisions and acceptance criteria stay human, and every design and every merge is reviewed and approved.</p>
+</article>
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F0753A">02</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">Spec-driven and iterative</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A8A5A0">Spec-driven, incremental delivery on a trunk with continuous integration, evolutionary database design and automated tests on every release. Processes follow proven enterprise ERP patterns instead of being invented from scratch.</p>
+</article>
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F0753A">03</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px">Architecture that holds</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #A8A5A0">Multi-tenant SaaS with row-level security, business rules enforced in the database, append-only stock and accounting ledgers, and versioned OpenAPI contracts, all in a modular monolith.</p>
+</article>
+</div>
+</section>
+
+<section id="founder" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<div style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 24px; padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: none; width: 160px; height: 160px; border-radius: 24px; background: #0A0A0A; border: 1px solid #2A2A2A; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 56px; color: #E8662F">CP</div>
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #F0753A">FOUNDER · PRODUCT OWNER &amp; FUNCTIONAL ANALYST</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -0.03em"><span translate="no" class="notranslate">Claudio Perino</span></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #A8A5A0">Functional analyst and product builder who sits between the business and IT. For seven years at <span translate="no" class="notranslate">COPSA S.A.</span> he turned real operational needs into working solutions: discovery, AS-IS/TO-BE process mapping, user stories with acceptance criteria and UAT for ERP modules, plus his own MRP model and data-validation tools. Supply chain is his subject-matter edge, so every product starts from how the operation really works. Today he designs <span translate="no" class="notranslate">Clawron ERP</span> and builds it with AI coding agents, owning the specs, the architecture and every merge.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 8px">
+<div style="border: 1px solid #2A2A2A; border-radius: 12px; padding: 16px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A">7 yrs</span><span style="font-size: 13px; line-height: 1.4; color: #A8A5A0">turning business needs into product</span></div>
+<div style="border: 1px solid #2A2A2A; border-radius: 12px; padding: 16px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A">−80%</span><span style="font-size: 13px; line-height: 1.4; color: #A8A5A0">document processing time with an ERP module he specified</span></div>
+<div style="border: 1px solid #2A2A2A; border-radius: 12px; padding: 16px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A">100%</span><span style="font-size: 13px; line-height: 1.4; color: #A8A5A0">OTIF with an MRP model he designed from scratch</span></div>
+<div style="border: 1px solid #2A2A2A; border-radius: 12px; padding: 16px"><span style="display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A">3</span><span style="font-size: 13px; line-height: 1.4; color: #A8A5A0">ERP products designed and built</span></div>
+</div>
+<ul style="margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px">
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">Discovery &amp; gap analysis</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">BPMN AS-IS / TO-BE</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">User stories &amp; Gherkin</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">UAT</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">ERP: SAP S/4HANA, Tango, Nodum</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">SQL &amp; REST APIs</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">Supply chain (CPIM)</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">Agentic development</li>
+<li class="chip" style="background: #242424; padding: 8px 12px; border-radius: 8px">English B2</li>
+</ul>
+<p style="margin: 4px 0 0; font-size: 14px; line-height: 1.6; color: #8E8B86">Systems Analyst · APICS CPIM coursework completed · SAP Learning: End-to-End Business Processes in SAP S/4HANA · Scrum Fundamentals Certified (SCRUMstudy) · Postman API Testing learning path · Leadership diploma, UTN (in progress)</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; font-weight: 600">
+<a class="btn" href="https://www.linkedin.com/in/claudio-perino" style="text-decoration: none; border: 1px solid #3A3A3A; padding: 11px 18px; border-radius: 999px">LinkedIn →</a>
+<div style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; background: transparent; border: 1px solid #3A3A3A; border-radius: 999px; padding: 6px 6px 6px 20px">
+<span style="user-select: all; -webkit-user-select: all; cursor: text; font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #ECEAE4"><span translate="no" class="notranslate">cjp1344@gmail.com</span></span>
+<button type="button" class="btn" data-copy="cjp1344@gmail.com" style="font: inherit; font-weight: 600; font-size: 14px; cursor: pointer; background: #ECEAE4; color: #121212; border: 1px solid #ECEAE4; padding: 9px 16px; border-radius: 999px">Copy</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="side" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #F0753A">03 · SIDE PROJECTS &amp; EXPERIMENTS</p>
+<h2 style="margin: 12px 0 0; max-width: 760px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 36px); line-height: 1.1; letter-spacing: -0.03em">Built for curiosity.</h2>
+<p style="margin: 12px 0 0; max-width: 640px; font-size: 16px; line-height: 1.6; color: #A8A5A0">Games and app prototypes that stretch different skills: 3D in the browser, real-time physics, online multiplayer and mobile.</p>
+<div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img loading="lazy" src="assets/chrononaut-play.jpg" alt="The Chrononaut gameplay in the dinosaur era" style="width: 100%; height: 140px; object-fit: cover; display: block">
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 11px; background: #242424; color: #C9C6C0; padding: 4px 8px; border-radius: 999px">3D · BROWSER</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px"><span translate="no" class="notranslate">The Chrononaut</span></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">An action-adventure through 15 eras, from 66 million years ago to 2240.</p>
+<a href="https://the-chrononaut.sandbox-simulator.workers.dev" style="margin-top: auto; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
+</div>
+</article>
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<img loading="lazy" src="assets/stick-leagues.jpg" alt="StickTheGame league standings" style="width: 100%; height: 140px; object-fit: cover; object-position: center top; display: block">
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 11px; background: #242424; color: #C9C6C0; padding: 4px 8px; border-radius: 999px">1V1 · PHYSICS · PVP</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px"><span translate="no" class="notranslate">StickTheGame</span></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">A stick-physics duel with leagues, 80 AI rivals, ELO ratings and online PvP.</p>
+<a href="https://stick-the-game.vercel.app/" style="margin-top: auto; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
+</div>
+</article>
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 140px; background: #1F3A2E; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9BE3B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20c3-1 4-5 7-6s5 2 8-1 2-7 3-9"></path><circle cx="21" cy="4" r="1.5"></circle><circle cx="3" cy="20" r="1.5"></circle></svg></div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 11px; background: #242424; color: #C9C6C0; padding: 4px 8px; border-radius: 999px">ANDROID · FITNESS</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px"><span translate="no" class="notranslate">TheHunterPath</span></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">A running app that turns every route into a hunt.</p>
+<span style="margin-top: auto; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">PROTOTYPE · COMING SOON</span>
+</div>
+</article>
+<article class="card" data-track="m" style="background: #1A1A1A; border: 1px solid #2A2A2A; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
+<div style="height: 140px; background: #2E2547; display: flex; align-items: center; justify-content: center"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#C9B8FF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><circle cx="12" cy="12" r="6.5" opacity="0.7"></circle><circle cx="12" cy="12" r="10" opacity="0.4"></circle></svg></div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 11px; background: #242424; color: #C9C6C0; padding: 4px 8px; border-radius: 999px">ANDROID · SOCIAL</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px"><span translate="no" class="notranslate">SquareAura</span></h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">Anonymous colors that add up to a live read of a room&#8217;s mood.</p>
+<span style="margin-top: auto; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8E8B86">PROTOTYPE · COMING SOON</span>
+</div>
+</article>
+</div>
+</section>
+
+<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 96px">
+<div style="background: #C2410C; color: #FFFFFF; border-radius: 24px; padding: 56px 48px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 480px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.08; letter-spacing: -0.03em">Have a project, or want to pilot <span translate="no" class="notranslate">Clawron ERP</span>?</h2>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #FFE9DD">Write directly to the founder.</p>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<div style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; background: #121212; border: 1px solid #3A3A3A; border-radius: 999px; padding: 6px 6px 6px 20px">
+<span style="user-select: all; -webkit-user-select: all; cursor: text; font-family: 'JetBrains Mono', monospace; font-size: 17px; color: #ECEAE4"><span translate="no" class="notranslate">cjp1344@gmail.com</span></span>
+<button type="button" class="btn" data-copy="cjp1344@gmail.com" style="font: inherit; font-weight: 600; font-size: 14px; cursor: pointer; background: #ECEAE4; color: #121212; border: 1px solid #ECEAE4; padding: 9px 16px; border-radius: 999px">Copy</button>
+</div>
+<a href="mailto:cjp1344@gmail.com" style="color: #FFE9DD; font-size: 14px; font-weight: 600">or open your email app →</a>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #2A2A2A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px 8px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: flex-end; justify-content: space-between">
+<p translate="no" class="notranslate" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 80px); line-height: 1; letter-spacing: -0.04em; color: #ECEAE4">Built from the inside<span style="color: #E8662F">.</span></p>
+<a class="btn" href="#top" style="text-decoration: none; border: 1px solid #3A3A3A; font-weight: 600; font-size: 14px; padding: 10px 18px; border-radius: 999px">Back to top ↑</a>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; font-size: 14px; color: #8E8B86">
+<span>© 2026 <span translate="no" class="notranslate">Clawron Technologies</span>. Founded by <span translate="no" class="notranslate">Claudio Perino</span>.</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">BUSINESS · LEARNING · SIDE PROJECTS</span>
+</div>
+</footer>
+
+</div>
+<script>
+(function(){
+  function track(el,x,y){el.addEventListener('mousemove',function(e){var r=el.getBoundingClientRect();el.style.setProperty(x,Math.round(e.clientX-r.left)+'px');el.style.setProperty(y,Math.round(e.clientY-r.top)+'px');});}
+  document.querySelectorAll('[data-track="g"]').forEach(function(el){track(el,'--gx','--gy');});
+  document.querySelectorAll('[data-track="m"]').forEach(function(el){track(el,'--mx','--my');});
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
+    var done=function(){b.textContent='Copied \u2713';setTimeout(function(){b.textContent='Copy';},1800);};
+    if(navigator.clipboard){navigator.clipboard.writeText(b.getAttribute('data-copy')).then(done,function(){});}
+  });});
+  var t=document.getElementById('mods-toggle'),m=document.getElementById('mods');
+  if(t&&m){t.addEventListener('click',function(){var open=m.hasAttribute('hidden');if(open){m.removeAttribute('hidden');}else{m.setAttribute('hidden','');}
+    t.setAttribute('aria-expanded',open?'true':'false');t.textContent=open?'\u2212 Hide optional modules':'+ 10 optional modules';});}
+})();
+</script>
+</body>
+</html>

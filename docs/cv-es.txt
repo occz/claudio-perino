@@ -1,0 +1,48 @@
+PERFIL PROFESIONAL
+Analista Funcional con 7 años llevando necesidades reales a producto: descubrimiento, relevamiento AS-IS/TO-BE,
+historias de usuario con criterios de aceptación, UAT y entrega iterativa de valor, alineando a Operaciones, IT y
+proveedores. Resultados: 80% menos de tiempo de procesamiento documental con un módulo ERP y 100% OTIF con un
+modelo MRP propio.
+Mi diferencial es ser Subject Matter Expert en Supply Chain, con formación integral en APICS CPIM y experiencia directa
+en planta, incluida la cobertura de jefaturas con más de 15 personas a cargo. Conozco la operación desde adentro y
+tengo capacidad para desarrollar software a medida, lo que me convierte en un nexo natural entre el negocio e IT. Hoy
+diseño Clawron ERP, un SaaS multi-tenant y API-first con carga de documentos por inteligencia artificial.
+PROYECTO DE PRODUCTO
+Clawron ERP (proyecto propio) | Product Owner & Analista Funcional Nov 2026 – Actualidad
+Diseño de producto: ERP SaaS multi-tenant y API-first de 9 módulos (inventario por lote, compras, ventas,
+producción/MRP, costos, logística y finanzas) con carga de documentos por IA y validación humana obligatoria; 41
+decisiones documentadas y hoja de ruta por fases basada en CPIM.
+Calidad y validación: criterios de aceptación y suite automatizada con +2.000 aserciones de base de datos, 93 tests
+de contrato de API y 28 escenarios de concurrencia; contrato API versionado (OpenAPI).
+Prototipo preliminar: SOE (ERP offline de 9 módulos, base funcional de Clawron): soe-erp.pages.dev
+EXPERIENCIA PROFESIONAL
+COPSA S.A. | Analista de Supply Chain y Funcional (Key User ERP) Oct 2019 – Sept 2026
+Análisis de negocio: lideré el relevamiento, el mapeo de procesos (AS-IS/TO-BE) y la especificación funcional
+mediante Historias de Usuario para un módulo de automatización legal/impositiva en el ERP. Reduje 80% el tiempo de
+procesamiento logístico por documento (de 5 a 1 min), equivalente a ~26 días laborales al año, y aseguré la
+continuidad del flujo en horarios críticos.
+Co-diseño y testing: colaboré con la Líder de Producto en el descubrimiento y la definición de requerimientos del
+módulo de Logística de reparto de MP; diseñé escenarios de prueba y ejecuté UAT, incluidos casos límite, antes de la
+puesta en producción.
+Modelado MRP: diseñé e implementé desde cero el modelo de MRP para clientes corporativos (B2B); estandaricé
++200 SKUs y alcancé 100% OTIF, con un proceso estructurado para su posterior migración al ERP.
+Integridad de datos: desarrollé una herramienta de validación lógica y auditoría analítica de inventario por densidad,
+integrada al flujo operativo; automaticé la detección temprana de desvíos (~0,5% en compras y >1% en excedentes de
+carga), evitando diferencias de stock acumuladas.
+Gestión de stakeholders: coordiné la integración operativa con proveedores logísticos externos (3PL) y cubrí
+interinamente jefaturas de Logística y Planificación (15+ personas), con visión End-to-End para alinear negocio e IT.
+Docente de Informática y Matemáticas | Plan FinEs / Escuela Secundaria Mar 2013 – Dic 2019
+EDUCACIÓN Y DESARROLLO PROFESIONAL
+Analista de Sistemas | ISFDyT N.o 44 (egresado · mejor promedio de la división: 8,61)
+APICS CPIM | formación integral completada (9 módulos: S&OP, MPS, MRP, CRP, entre otros); examen de certificación
+pendiente
+Diplomatura en Liderazgo y Competencias Directivas | UTN (en curso)
+CERTIFICACIONES
+SAP S/4HANA: End-to-End Business Processes & Inventory Management | SAP Learning Hub
+Scrum Fundamentals Certified (SFCTM) | SCRUMstudy · SQL Basic Certification | HackerRank · API Testing Path
+(v12) | Postman
+CONOCIMIENTOS Y HERRAMIENTAS
+Metodología y análisis: Problem Discovery, Gap Analysis, BPMN (AS-IS / TO-BE), Data Mapping & Business Rules,
+User Stories, Acceptance Criteria & Gherkin.
+Sistemas y tecnología: ERPs (SAP S/4HANA, Tango, Nodum), SQL, API REST (Postman, Swagger UI/OpenAPI),
+Power BI, Excel, Lucidchart, Bizagi, Jira, Sitrack, IA generativa aplicada a procesos. Idiomas: Inglés B2.

@@ -1,0 +1,69 @@
+SUMMARY
+AI-native product builder with 7 years of hands-on experience in supply chain operations and ERP systems. I
+take products from problem discovery to working software by directing AI coding agents with engineering
+discipline: spec-driven development, iterative delivery, automated tests on every release, and human review
+of every design and merge.
+I have designed and built three ERP products with AI, including a published offline ERP and a multi-tenant
+SaaS with AI document ingestion. My edge is domain depth: I spent years running the purchasing, inventory,
+warehouse and logistics processes these products automate, with APICS CPIM training in operations
+planning.
+HOW I BUILD
+Methodology: iterative and incremental development (IID); spec-driven development (SDD); trunk-based
+development with continuous integration; evolutionary database design; tests on every delivery, close to
+TDD.
+Agentic development, human in the loop: AI agents (Claude Code) write the code; I own the
+specifications, architecture decisions and acceptance criteria, and I approve every design and every merge.
+Architecture: multi-tenant SaaS with row-level security (RLS); database-centric business logic (thick
+database); API-first with versioned OpenAPI contracts; modular monolith.
+PRODUCTS
+Clawron ERP · Founder & Product Owner Nov 2026 – Present
+Multi-tenant, API-first SaaS ERP with 9 modules: lot-level FEFO/FIFO inventory, purchasing, sales,
+production/MRP, costing, logistics and finance.
+AI feature: invoice and delivery-note ingestion (PDF and Excel to validated JSON) with structured outputs,
+schema validation, SKU matching, mandatory human review and per-company usage caps; documented
+failure modes and cost per document.
+Product and quality: 41 architecture and product decisions (ADRs), phased roadmap with acceptance
+criteria per phase, 2,000+ database assertions (pgTAP) including tenant isolation, 93 API contract tests, 57
+edge-function tests, 28 concurrency scenarios and a golden-dataset regression suite. In development, no
+users yet.
+ERP Consultant Lab · Builder Nov 2026 – Present
+Multi-subsidiary, multi-currency (ARS/USD) ERP simulator inspired by Oracle NetSuite, built as a hands-on
+practice environment for functional consulting: double-entry accounting engine, procure-to-pay with 3-way
+match and landed cost, order-to-cash with credit hold, FEFO and RMA, manufacturing WIP, multi-level
+MRP and WMS.
+Customization tools inspired by SuiteCloud, role management and segregation of duties (SoD), validated
+with automated tests. Live demo: erp-consultant-lab.sandbox-simulator.workers.dev (independent project,
+not affiliated with Oracle).
+SOE – Simple Offline ERP · Builder Published
+9-module offline ERP for manufacturers, distributed as a single HTML file and a Windows app, with multilevel BOM MRP, multi-warehouse inventory, WIP control and lot traceability. Functional basis for Clawron.
+Demo: soe-erp.pages.dev
+PROFESSIONAL EXPERIENCE
+COPSA S.A. · Supply Chain & Functional Analyst (ERP Key User) Oct 2019 – Sep 2026
+Product discovery and delivery: mapped AS-IS/TO-BE processes, wrote user stories with acceptance
+criteria and ran user acceptance testing for an ERP automation module, then trained users through rollout.
+Cut processing time per document by 80% (5 to 1 min), about 26 working days a year.
+Working with product teams: defined requirements with the Product Lead for a raw-material delivery
+logistics module and ran UAT, including edge cases, before go-live.
+Internal tools: built the planning and control tools the operation ran on: an MRP model that reached 100%
+OTIF for a 200+ SKU multinational account, an automated inventory ledger that prevented ~700
+liters/month of losses, warehouse control apps, and Power BI dashboards for management.
+Operations ownership: managed purchasing, a production and packaging warehouse (~15,000 finishedgoods units plus packaging), 2M+ liters/month of bulk dispatches and 3PL carriers; covered Logistics and
+Planning management on an interim basis, leading 15+ people.
+Plan FinEs / Secondary School · Computer Science & Mathematics Teacher Mar 2013 – Dec 2019
+EDUCATION
+Bachelor's Degree in Digital Technologies (degree-completion program) · Universidad de la Ciudad de
+Buenos Aires — starting 2027, expected graduation July 2028.
+Systems Analyst (higher technical degree) · ISFDyT No. 44 — top GPA in class (8.61/10).
+APICS CPIM · coursework completed (9 modules); certification exam pending.
+SKILLS & CERTIFICATIONS
+Product: discovery, user stories, acceptance criteria and Gherkin, ADRs, roadmapping, UAT, Scrum and
+Kanban, Jira.
+AI: agentic development with Claude Code, LLM structured outputs, schema validation, human-in-the-loop
+design, prompt engineering.
+Technical (AI-built, reviewed and tested by me): PostgreSQL, Supabase, SQL, REST APIs,
+OpenAPI/Swagger, Postman, pgTAP, React, TypeScript, Git, Cloudflare.
+Domain: ERP (procure-to-pay, order-to-cash, inventory, WMS, manufacturing, MRP), supply chain
+planning, logistics.
+Certifications: SQL Basic (HackerRank) · API Testing (Postman) · Scrum Fundamentals (SCRUMstudy) ·
+SAP S/4HANA Business Processes.
+Languages: Spanish (native), English (B2)

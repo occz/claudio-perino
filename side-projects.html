@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Side projects — Claudio Perino</title>
+<meta name="description" content="Browser game side projects built by Claudio Perino: The Chrononaut and StickTheGame.">
+<link rel="canonical" href="https://claudioperino.com/side-projects.html">
+<meta name="theme-color" content="#121212">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#121212;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:#ECEAE4}
+a:hover{color:#F0753A}
+a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding-left:32px;padding-right:32px;width:100%}
+.eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#F0753A;text-transform:uppercase}
+.card{position:relative;background:#1A1A1A;border:1px solid #2A2A2A;border-radius:20px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.card::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(232,102,47,.10),transparent 65%)}
+.card:hover{transform:translateY(-6px);border-color:rgba(232,102,47,.45) !important;box-shadow:0 28px 60px -28px rgba(232,102,47,.45)}
+.card:hover::before{opacity:1}
+.card img{transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-origin:center top}
+.card:hover img{transform:scale(1.04)}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;border-radius:999px;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s}
+.btn:hover{transform:translateY(-2px);border-color:#E8662F !important;box-shadow:0 12px 28px -12px rgba(232,102,47,.7)}
+.btn-ghost{background:transparent;color:#ECEAE4;border:1px solid #3A3A3A;padding:10px 18px;font-size:14px}
+.logo svg{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.logo svg rect{transition:stroke .25s}
+.logo:hover svg{transform:translateY(-1px) scale(1.05)}
+.logo:hover svg rect{stroke:#E8662F}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#1A1A1A;border:1px solid #2E2E2E;border-radius:999px;padding:3px}
+.lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#8E8B86;padding:6px 10px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
+.lang-btn:hover{color:#ECEAE4}
+.lang-btn.active{background:#E8662F;color:#121212}
+.badge{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-block;background:#242424;color:#C9C6C0}
+.side-grid{margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}
+.d2{animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width: 640px){
+  .wrap{padding-left:20px;padding-right:20px}
+  .side-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+
+<header style="border-bottom: 1px solid #2A2A2A">
+<div class="wrap" style="padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between">
+<a class="logo notranslate" translate="no" href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ECEAE4">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="1" y="1" width="38" height="38" rx="10" fill="#181818" stroke="#323232" stroke-width="1.5"></rect>
+<path d="M17.8 15.7A5.8 5.8 0 1 0 17.8 24.3" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" fill="none"></path>
+<path d="M20.6 25.8V14.2h3.6a3.2 3.2 0 0 1 0 6.4h-3.6" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+<circle cx="31.2" cy="25.4" r="2.1" fill="#E8662F"></circle>
+</svg>
+<span style="display: flex; flex-direction: column; line-height: 1.08">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">Claudio Perino</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8E8B86">PRODUCT &amp; BUSINESS ANALYSIS</span>
+</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<a class="btn btn-ghost" href="index.html" data-i18n="back_home">← Back to portfolio</a>
+<div class="lang-switch notranslate" translate="no" role="group" aria-label="Language">
+<button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+<button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+</div>
+</div>
+</div>
+</header>
+
+<main class="wrap" style="padding-top: 64px; padding-bottom: 84px; flex: 1">
+<p class="eyebrow rise" data-i18n="eyebrow">SIDE PROJECTS</p>
+<h1 class="rise d1" data-i18n="h1" style="margin: 14px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 52px); line-height: 1.06; letter-spacing: -0.03em">Built for curiosity.</h1>
+<p class="rise d1" data-i18n="lead" style="margin: 16px 0 0; max-width: 620px; font-size: 17px; line-height: 1.65; color: #A8A5A0">Outside of B2B ERP and product work, I built two browser games on the side to explore 3D rendering, real-time physics, and online multiplayer.</p>
+
+<div class="side-grid rise d2">
+<article class="card" data-track="m" style="display: flex; flex-direction: column">
+<img loading="lazy" src="assets/chrononaut-play.jpg" alt="The Chrononaut gameplay in the dinosaur era" style="width: 100%; height: 220px; object-fit: cover; display: block; border-bottom: 1px solid #2A2A2A">
+<div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<span class="badge" data-i18n="chrono_b" style="align-self: flex-start">3D · BROWSER</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px"><span translate="no" class="notranslate">The Chrononaut</span></h2>
+<p data-i18n="chrono_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">An action-adventure through 15 eras, from 66 million years ago to 2240.</p>
+<a class="btn btn-ghost" href="https://the-chrononaut.sandbox-simulator.workers.dev" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; align-self: flex-start">Play →</a>
+</div>
+</article>
+
+<article class="card" data-track="m" style="display: flex; flex-direction: column">
+<img loading="lazy" src="assets/stick-leagues.jpg" alt="StickTheGame league standings" style="width: 100%; height: 220px; object-fit: cover; object-position: center top; display: block; border-bottom: 1px solid #2A2A2A">
+<div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
+<span class="badge" style="align-self: flex-start">1V1 · PHYSICS · PVP</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px"><span translate="no" class="notranslate">StickTheGame</span></h2>
+<p data-i18n="stick_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.</p>
+<a class="btn btn-ghost" href="https://stick-the-game.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; align-self: flex-start">Play →</a>
+</div>
+</article>
+</div>
+</main>
+
+<footer style="border-top: 1px solid #2A2A2A">
+<div class="wrap" style="padding-top: 24px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; font-size: 14px; color: #8E8B86">
+<span>© 2026 <span translate="no" class="notranslate">Claudio Perino</span></span>
+<a href="index.html" data-i18n="back_home" style="color: #A8A5A0; text-decoration: underline; text-underline-offset: 3px">← Back to portfolio</a>
+</div>
+</footer>
+
+<script>
+(function(){
+  var T={
+    en:{
+      page_title:'Side projects — Claudio Perino',
+      back_home:'← Back to portfolio',
+      eyebrow:'SIDE PROJECTS',
+      h1:'Built for curiosity.',
+      lead:'Outside of B2B ERP and product work, I built two browser games on the side to explore 3D rendering, real-time physics, and online multiplayer.',
+      chrono_b:'3D · BROWSER',
+      chrono_desc:'An action-adventure through 15 eras, from 66 million years ago to 2240.',
+      stick_desc:'A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.',
+      play_cta:'Play →'
+    },
+    es:{
+      page_title:'Proyectos paralelos — Claudio Perino',
+      back_home:'← Volver al portfolio',
+      eyebrow:'PROYECTOS PARALELOS',
+      h1:'Hechos por curiosidad.',
+      lead:'Fuera de mi trabajo en ERP B2B y producto, construí dos juegos web en paralelo para explorar gráficos 3D en el navegador, física en tiempo real y multijugador online.',
+      chrono_b:'3D · NAVEGADOR',
+      chrono_desc:'Una aventura de acción a través de 15 eras, desde hace 66 millones de años hasta el 2240.',
+      stick_desc:'Un duelo de física con ligas, 80 rivales de IA, rating ELO y PvP online.',
+      play_cta:'Jugar →'
+    }
+  };
+  function applyLang(lang){
+    var l=(lang==='es')?'es':'en',d=T[l];
+    document.documentElement.lang=l;
+    document.title=d.page_title;
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k=el.getAttribute('data-i18n');
+      if(d[k]!==undefined)el.textContent=d[k];
+    });
+    document.querySelectorAll('.lang-btn').forEach(function(btn){
+      var active=btn.getAttribute('data-lang')===l;
+      btn.classList.toggle('active',active);
+      btn.setAttribute('aria-pressed',active?'true':'false');
+    });
+    try{localStorage.setItem('cp_lang',l);}catch(e){}
+  }
+  document.querySelectorAll('.lang-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){applyLang(btn.getAttribute('data-lang'));});
+  });
+  try{
+    var saved=localStorage.getItem('cp_lang');
+    if(saved==='es'||saved==='en')applyLang(saved);
+  }catch(e){}
+  document.querySelectorAll('[data-track="m"]').forEach(function(el){
+    el.addEventListener('mousemove',function(e){
+      var r=el.getBoundingClientRect();
+      el.style.setProperty('--mx',Math.round(e.clientX-r.left)+'px');
+      el.style.setProperty('--my',Math.round(e.clientY-r.top)+'px');
+    });
+  });
+})();
+</script>
+</body>
+</html>

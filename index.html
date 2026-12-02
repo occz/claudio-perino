@@ -98,7 +98,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 .timeline-item{position:relative}
 .timeline-dot{position:absolute;left:-28px;top:28px;width:16px;height:16px;border-radius:999px;background:#121212;border:3px solid #E8662F}
 .timeline-dot.muted{border-color:#55524D}
-.side-grid{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:780px}
 .email-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;border-radius:999px;padding:6px 6px 6px 20px;max-width:100%}
 .email-text{user-select:all;-webkit-user-select:all;cursor:text;font-family:'JetBrains Mono',monospace;font-size:15px;color:#ECEAE4;word-break:break-all}
 .contact-box{background:#C2410C;color:#FFFFFF;border-radius:24px;padding:52px 48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
@@ -123,7 +122,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   .work-card-body{padding:22px 20px 24px}
   .work-card-img{height:200px}
   .decisions-grid{grid-template-columns:1fr}
-  .side-grid{grid-template-columns:1fr}
   .timeline{padding-left:22px}
   .timeline-dot{left:-22px;width:14px;height:14px}
   .timeline-card{padding:24px 20px !important}
@@ -472,32 +470,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 </div>
 </section>
 
-<section id="side" class="wrap" style="padding-top: 24px; padding-bottom: 56px">
-<p class="eyebrow" data-i18n="side_eyebrow">05 · SIDE PROJECTS</p>
-<h2 data-i18n="side_h2" style="margin: 10px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 32px); letter-spacing: -0.025em">Built for curiosity.</h2>
-<p data-i18n="side_lead" style="margin: 10px 0 0; max-width: 580px; font-size: 15px; line-height: 1.6; color: #A8A5A0">Two browser games I built on the side to explore 3D rendering, real-time physics, and online multiplayer.</p>
-<div class="side-grid">
-<article class="card" data-track="m" style="border-radius: 16px; display: flex; flex-direction: column">
-<img loading="lazy" src="assets/chrononaut-play.jpg" alt="The Chrononaut gameplay in the dinosaur era" style="width: 100%; height: 132px; object-fit: cover; display: block">
-<div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
-<span class="badge badge-muted" data-i18n="chrono_b" style="align-self: flex-start">3D · BROWSER</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px"><span translate="no" class="notranslate">The Chrononaut</span></h3>
-<p data-i18n="chrono_desc" style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">An action-adventure through 15 eras, from 66 million years ago to 2240.</p>
-<a href="https://the-chrononaut.sandbox-simulator.workers.dev" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; padding-top: 4px; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
-</div>
-</article>
-<article class="card" data-track="m" style="border-radius: 16px; display: flex; flex-direction: column">
-<img loading="lazy" src="assets/stick-leagues.jpg" alt="StickTheGame league standings" style="width: 100%; height: 132px; object-fit: cover; object-position: center top; display: block">
-<div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1">
-<span class="badge badge-muted" style="align-self: flex-start">1V1 · PHYSICS · PVP</span>
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px"><span translate="no" class="notranslate">StickTheGame</span></h3>
-<p data-i18n="stick_desc" style="margin: 0; font-size: 14px; line-height: 1.55; color: #A8A5A0">A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.</p>
-<a href="https://stick-the-game.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; padding-top: 4px; font-weight: 600; font-size: 14px; color: #F0753A; text-decoration: none">Play →</a>
-</div>
-</article>
-</div>
-</section>
-
 <section id="contact" class="wrap" style="padding-top: 28px; padding-bottom: 88px">
 <div class="contact-box">
 <div style="flex: 1 1 420px">
@@ -525,7 +497,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <a class="btn btn-ghost" href="#top" data-i18n="back_top" style="font-size: 14px; padding: 10px 18px">Back to top ↑</a>
 </div>
 <div class="wrap" style="padding-top: 26px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; font-size: 14px; color: #8E8B86">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center">
 <span data-i18n-html="footer_copy">© 2026 <span translate="no" class="notranslate">Claudio Perino</span></span>
+<span style="color: #3A3A3A" aria-hidden="true">·</span>
+<a href="side-projects.html" data-i18n="footer_side" style="color: #8E8B86; text-decoration: underline; text-underline-offset: 3px">Side projects (games) →</a>
+</div>
 <span data-i18n="footer_nav" style="font-family: 'JetBrains Mono', monospace; font-size: 12px">WORK · CASE STUDY · EXPERIENCE · ABOUT · CONTACT</span>
 </div>
 </footer>
@@ -628,12 +604,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
       sk_1:'Discovery & gap analysis',sk_3:'User stories & <span translate="no" class="notranslate">Gherkin</span>',sk_7:'Supply chain (<span translate="no" class="notranslate">CPIM</span>)',sk_8:'Agentic development',sk_9:'English B2',
       edu_eyebrow:'EDUCATION & TRAINING',
       edu_text:'Systems Analyst · <span translate="no" class="notranslate">APICS CPIM</span> coursework completed · <span translate="no" class="notranslate">SAP Learning</span>: End-to-End Business Processes in <span translate="no" class="notranslate">SAP S/4HANA</span> · Scrum Fundamentals Certified (<span translate="no" class="notranslate">SCRUMstudy</span>) · <span translate="no" class="notranslate">Postman</span> API Testing learning path · Leadership diploma, <span translate="no" class="notranslate">UTN</span> (in progress)',
-      side_eyebrow:'05 · SIDE PROJECTS',side_h2:'Built for curiosity.',
-      side_lead:'Two browser games I built on the side to explore 3D rendering, real-time physics, and online multiplayer.',
-      chrono_b:'3D · BROWSER',
-      chrono_desc:'An action-adventure through 15 eras, from 66 million years ago to 2240.',
-      stick_desc:'A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.',
-      play_cta:'Play →',
       contact_h2:'Hiring for Product, Business Analysis, or B2B ERP?',
       contact_p:'Let’s talk. Send me an email directly or connect on <span translate="no" class="notranslate">LinkedIn</span>.',
       copy_btn:'Copy',copied_btn:'Copied \u2713',
@@ -641,6 +611,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
       footer_tag:'Real needs to working software<span style="color: #E8662F">.</span>',
       back_top:'Back to top ↑',
       footer_copy:'© 2026 <span translate="no" class="notranslate">Claudio Perino</span>',
+      footer_side:'Side projects (games) →',
       footer_nav:'WORK · CASE STUDY · EXPERIENCE · ABOUT · CONTACT'
     },
     es:{
@@ -738,12 +709,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
       sk_1:'Discovery y análisis de brechas',sk_3:'Historias de usuario y <span translate="no" class="notranslate">Gherkin</span>',sk_7:'Supply chain (<span translate="no" class="notranslate">CPIM</span>)',sk_8:'Desarrollo agéntico',sk_9:'Inglés B2',
       edu_eyebrow:'FORMACIÓN',
       edu_text:'Analista de Sistemas · Formación integral <span translate="no" class="notranslate">APICS CPIM</span> completada · <span translate="no" class="notranslate">SAP Learning</span>: End-to-End Business Processes in <span translate="no" class="notranslate">SAP S/4HANA</span> · Scrum Fundamentals Certified (<span translate="no" class="notranslate">SCRUMstudy</span>) · Ruta de aprendizaje <span translate="no" class="notranslate">Postman</span> API Testing · Diplomatura en Liderazgo, <span translate="no" class="notranslate">UTN</span> (en curso)',
-      side_eyebrow:'05 · PROYECTOS PARALELOS',side_h2:'Hechos por curiosidad.',
-      side_lead:'Dos juegos web que construí en paralelo para explorar gráficos 3D en el navegador, física en tiempo real y multijugador online.',
-      chrono_b:'3D · NAVEGADOR',
-      chrono_desc:'Una aventura de acción a través de 15 eras, desde hace 66 millones de años hasta el 2240.',
-      stick_desc:'Un duelo de física con ligas, 80 rivales de IA, rating ELO y PvP online.',
-      play_cta:'Jugar →',
       contact_h2:'¿Buscás un perfil de Producto, Business Analysis o ERP B2B?',
       contact_p:'Hablemos. Escribime directo por email o conectemos en <span translate="no" class="notranslate">LinkedIn</span>.',
       copy_btn:'Copiar',copied_btn:'Copiado \u2713',
@@ -751,6 +716,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
       footer_tag:'Necesidades reales a software que funciona<span style="color: #E8662F">.</span>',
       back_top:'Volver arriba ↑',
       footer_copy:'© 2026 <span translate="no" class="notranslate">Claudio Perino</span>',
+      footer_side:'Proyectos paralelos (juegos) →',
       footer_nav:'PROYECTOS · CASO DE ESTUDIO · EXPERIENCIA · SOBRE MÍ · CONTACTO'
     }
   };

@@ -82,6 +82,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 .badge-green{background:#13261B;color:#7FD3A0}
 .badge-muted{background:#242424;color:#C9C6C0}
 
+.hero-grid-3{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+.tile-skill:hover{background:#1A1A1A !important}.tile-skill::before{display:none}
 .hero-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:64px;background:#2A2A2A;border:1px solid #2A2A2A;border-radius:16px;overflow:hidden}
 .work-featured{margin-top:40px;display:flex;flex-wrap:wrap}
 .work-featured-body{flex:1 1 380px;padding:40px;display:flex;flex-direction:column;gap:16px;min-width:0}
@@ -142,7 +144,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   .header-inner{padding-top:16px !important;padding-bottom:16px !important;gap:14px 16px !important}
   .header-nav{gap:10px 16px !important;font-size:14px !important}
   .hero-sec{padding-top:56px !important;padding-bottom:52px !important}
-  .hero-grid{grid-template-columns:1fr;margin-top:44px}
+  .hero-grid,.hero-grid-3{grid-template-columns:1fr !important;margin-top:44px}
   .work-featured-body{padding:24px;flex-basis:100%}
   .work-featured-media{padding:20px 0 0 20px;flex-basis:100%}
   .work-featured-media img{min-height:220px}
@@ -207,23 +209,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <a class="btn btn-primary" href="#experience" data-i18n="hero_cta_exp">See my experience ↓</a>
 <a class="btn btn-ghost" href="#case-study" data-i18n="hero_cta_case">Read the case study</a>
 </div>
-<div class="hero-grid rise d4">
-<a class="tile" href="#experience">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">−80%</span>
-<span data-i18n="stat_2_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">Processing time per transaction with an ERP module I specified</span>
-</a>
-<a class="tile" href="#experience">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">100%</span>
-<span data-i18n="stat_3_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">OTIF with a material planning model I designed for 200+ SKUs</span>
-</a>
-<a class="tile" href="#experience">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">3–4M</span>
-<span data-i18n="stat_4_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">kg/L a month settled with a transport ERP module I specified</span>
-</a>
-<a class="tile" href="#work">
-<span data-i18n="stat_1_val" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 28px; color: #F0753A; display: block">5</span>
-<span data-i18n="stat_1_lbl" style="display: block; margin-top: 6px; font-size: 13px; line-height: 1.45; color: #A8A5A0">Products I own as Product Owner, 4 of them live</span>
-</a>
+<div class="hero-grid hero-grid-3 rise d4">
+<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #F0753A; display: block">Business Analysis</span><span data-i18n="focus_1" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">AS-IS/TO-BE mapping, business rules, ERP integrations and UAT.</span></div>
+<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #F0753A; display: block">Product Ownership</span><span data-i18n="focus_2" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">Discovery, phased roadmaps, user stories and value-based prioritization.</span></div>
+<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #F0753A; display: block">AI Product Builder</span><span data-i18n="focus_3" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">Working prototypes, AI automation (human-in-the-loop) and early validation before building.</span></div>
 </div>
 </section>
 
@@ -618,11 +607,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   "hero_lead": "5 years in functional analysis · B2B SaaS, ERP & Supply Chain",
   "hero_cta_exp": "See my experience ↓",
   "hero_cta_case": "Read the case study",
-  "stat_2_lbl": "Processing time per transaction with an ERP module I specified",
-  "stat_3_lbl": "OTIF with a material planning model I designed for 200+ SKUs",
-  "stat_4_lbl": "kg/L a month settled with a transport ERP module I specified",
-  "stat_1_val": "5",
-  "stat_1_lbl": "Products I own as Product Owner, 4 of them live",
+  "focus_1": "AS-IS/TO-BE mapping, business rules, ERP integrations and UAT.",
+  "focus_2": "Discovery, phased roadmaps, user stories and value-based prioritization.",
+  "focus_3": "Working prototypes, AI automation (human-in-the-loop) and early validation before building.",
   "exp_eyebrow": "01 · EXPERIENCE",
   "exp_h2": "My path combines hands-on experience in operations, functional analysis and product management.",
   "exp_lead": "I know processes from the inside and bring them into technology: I design ERP solutions, define business rules and turn operational needs into products and tools that work.",
@@ -780,11 +767,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   "hero_lead": "5 años en análisis funcional · SaaS B2B, ERP y Supply Chain",
   "hero_cta_exp": "Ver mi experiencia ↓",
   "hero_cta_case": "Leer el caso de estudio",
-  "stat_2_lbl": "Menos tiempo por transacción con un módulo ERP que especifiqué",
-  "stat_3_lbl": "OTIF con un modelo de planificación de materiales que diseñé para más de 200 SKUs",
-  "stat_4_lbl": "kg/L por mes liquidados con un módulo ERP de transporte que especifiqué",
-  "stat_1_val": "5",
-  "stat_1_lbl": "Productos propios como Product Owner, 4 de ellos en vivo",
+  "focus_1": "Relevamiento AS-IS/TO-BE, reglas de negocio, integraciones ERP y UAT.",
+  "focus_2": "Discovery, roadmaps por fases, historias de usuario y priorización por valor.",
+  "focus_3": "Prototipos funcionales, automatización con IA (human-in-the-loop) y validación temprana antes de construir.",
   "exp_eyebrow": "01 · EXPERIENCIA",
   "exp_h2": "Mi recorrido combina experiencia directa en operaciones, análisis funcional y gestión de producto.",
   "exp_lead": "Conozco los procesos desde adentro y los llevo al terreno tecnológico: diseño soluciones ERP, defino reglas de negocio y convierto necesidades operativas en productos y herramientas que funcionan.",

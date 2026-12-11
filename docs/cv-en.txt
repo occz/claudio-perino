@@ -35,7 +35,7 @@ Customization tools inspired by SuiteCloud, role management and segregation of d
 with automated tests. Live demo: erp-consultant-lab.sandbox-simulator.workers.dev (independent project,
 not affiliated with Oracle).
 SOE – Simple Offline ERP · Builder Published
-9-module offline ERP for manufacturers, distributed as a single HTML file and a Windows app, with multilevel BOM MRP, multi-warehouse inventory, WIP control and lot traceability. Functional basis for Clawron.
+13-module offline ERP for manufacturers, distributed as a single HTML file and a Windows app, with multilevel BOM MRP, multi-warehouse inventory, WIP control and lot traceability. Functional basis for Clawron.
 Demo: soe-erp.pages.dev
 PROFESSIONAL EXPERIENCE
 COPSA S.A. · Supply Chain & Functional Analyst (ERP Key User) Oct 2019 – Sep 2026

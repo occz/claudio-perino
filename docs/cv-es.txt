@@ -14,7 +14,7 @@ producción/MRP, costos, logística y finanzas) con carga de documentos por IA y
 decisiones documentadas y hoja de ruta por fases basada en CPIM.
 Calidad y validación: criterios de aceptación y suite automatizada con +2.000 aserciones de base de datos, 93 tests
 de contrato de API y 28 escenarios de concurrencia; contrato API versionado (OpenAPI).
-Prototipo preliminar: SOE (ERP offline de 9 módulos, base funcional de Clawron): soe-erp.pages.dev
+Prototipo preliminar: SOE (ERP offline de 13 módulos, base funcional de Clawron): soe-erp.pages.dev
 EXPERIENCIA PROFESIONAL
 COPSA S.A. | Analista de Supply Chain y Funcional (Key User ERP) Oct 2019 – Sept 2026
 Análisis de negocio: lideré el relevamiento, el mapeo de procesos (AS-IS/TO-BE) y la especificación funcional

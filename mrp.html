@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study: a custom MRP for outsourced manufacturing · Claudio Perino</title>
+<meta name="description" content="Case study by Claudio Perino: a custom MRP model for outsourced manufacturing for a Tier-1 oil and gas client. Stock reconciliation, BPMN AS-IS and TO-BE, model logic and business rules.">
+<link rel="canonical" href="https://claudioperino.com/mrp.html">
+<meta property="og:title" content="Case study: a custom MRP for outsourced manufacturing">
+<meta property="og:url" content="https://claudioperino.com/mrp.html">
+<meta property="og:description" content="From recurring stock-outs to 100% OTIF: a planning model that exploded each monthly order into exact input requirements.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#121212">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#121212;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:#ECEAE4} a:hover{color:#F0753A}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #F0753A;outline-offset:3px}
+code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;padding:1px 6px;border-radius:5px;color:#E8E5DF}
+.wrap{max-width:1120px;margin:0 auto;padding-left:32px;padding-right:32px;width:100%}
+.sec{padding-top:56px;padding-bottom:40px;border-top:1px solid #222}
+.eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#F0753A;text-transform:uppercase}
+.h2{margin:12px 0 0;max-width:820px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(26px,3.4vw,40px);line-height:1.1;letter-spacing:-.025em}
+.h3{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:21px;letter-spacing:-.015em}
+.lead{margin:14px 0 0;max-width:760px;font-size:16px;line-height:1.65;color:#A8A5A0}
+.card{position:relative;background:#1A1A1A;border:1px solid #2A2A2A;border-radius:18px;transition:border-color .3s,transform .3s}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(232,102,47,.08),transparent 65%)}
+.card:hover{border-color:rgba(232,102,47,.4)} .card:hover::before{opacity:1}
+.pad{padding:26px 28px}
+.intro{margin:10px 0 0;font-size:15px;line-height:1.6;color:#C9C6C0}
+.list{margin:14px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:9px;font-size:14.5px;line-height:1.6;color:#A8A5A0}
+.list b{color:#ECEAE4;font-weight:600}
+.how-grid{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.feat-grid{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.flabel{margin:16px 0 4px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#8E8B86}
+.flabel.ok{color:#4CC38A}
+.ftext{margin:0;font-size:14.5px;line-height:1.6;color:#C9C6C0} .ftext.muted{color:#8E8B86}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;border-radius:999px;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s;font-size:14px;padding:11px 18px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px -12px rgba(232,102,47,.7)}
+.btn-primary{background:#E8662F;color:#121212;border:1px solid #E8662F} .btn-primary:hover{color:#121212}
+.btn-ghost{background:transparent;color:#ECEAE4;border:1px solid #3A3A3A} .btn-ghost:hover{border-color:#E8662F}
+.btn-light{background:#ECEAE4;color:#121212;border:1px solid #ECEAE4} .btn-light:hover{color:#121212}
+.badge{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-block;background:#242424;color:#C9C6C0;white-space:nowrap}
+.badge-orange{background:rgba(232,102,47,.15);color:#F0753A}
+.status{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;background:#1A1A1A;border:1px solid rgba(232,102,47,.4);border-left:4px solid #E8662F;border-radius:14px;padding:16px 22px;max-width:900px}
+.metrics{margin-top:22px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#2A2A2A;border:1px solid #2A2A2A;border-radius:16px;overflow:hidden}
+.metrics>div{background:#1A1A1A;padding:20px 20px}
+.mv{display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;color:#F0753A}
+.ml{display:block;margin-top:4px;font-size:13px;line-height:1.45;color:#A8A5A0}
+.legend{margin-top:20px;display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:#A8A5A0}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.dgroup{margin-top:14px;background:#1A1A1A;border:1px solid #2A2A2A;border-radius:14px;overflow:hidden}
+.dgroup summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;padding:16px 22px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}
+.dgroup summary::-webkit-details-marker{display:none}
+.dgroup summary::after{content:"+";color:#F0753A;font-family:'JetBrains Mono',monospace;margin-left:8px}
+.dgroup[open] summary::after{content:"−"}
+.rng{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:12px;color:#8E8B86;font-weight:500;align-self:center}
+.dlist{list-style:none;margin:0;padding:0 22px 12px}
+.dlist li{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid #242424;font-size:14.5px;line-height:1.55;color:#C9C6C0}
+.dn{font-family:'JetBrains Mono',monospace;font-size:12px;color:#F0753A}
+.ds{font-family:'JetBrains Mono',monospace;font-size:11px;padding:3px 9px;border:1px solid;border-radius:999px;white-space:nowrap}
+.contact-box{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#C2501F,#E8662F);border-radius:22px;padding:34px 38px}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#1A1A1A;border:1px solid #2E2E2E;border-radius:999px;padding:3px}
+.lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#8E8B86;padding:6px 10px;border-radius:999px;cursor:pointer}
+.lang-btn.active{background:#E8662F;color:#121212}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both} .d1{animation-delay:.08s} .d2{animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.how-grid,.feat-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.wrap{padding-left:20px;padding-right:20px}.dlist li{grid-template-columns:34px 1fr}.ds{grid-column:2;justify-self:start}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}html{scroll-behavior:auto}}
+.h1{margin:14px 0 0;max-width:900px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,5vw,54px);line-height:1.06;letter-spacing:-0.03em}
+.hlead{margin:18px 0 0;max-width:780px;font-size:17px;line-height:1.7;color:#A8A5A0}
+.hlead b,.lead b,.intro b,.steps b{color:#ECEAE4;font-weight:600}
+.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+.role{margin:24px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.role li{background:#1A1A1A;border:1px solid #2A2A2A;border-radius:12px;padding:13px 16px;font-size:14.5px;color:#C9C6C0;display:flex;gap:10px;align-items:baseline}
+.role li::before{content:"✓";color:#F0753A;font-weight:700}
+.diagram{margin:28px 0 0}
+.dscroll{overflow-x:auto;background:#fff;border:1px solid #2A2A2A;border-radius:16px;padding:14px}
+.dscroll img{display:block;width:100%;min-width:900px;height:auto}
+.legend a{margin-left:auto;color:#A8A5A0}
+.legend i.kw{background:#c27c0e}
+.legend i.kn{background:#0f8f74}
+.steps{margin:22px 0 0;padding:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:12px;max-width:860px}
+.steps li{counter-increment:s;position:relative;padding:14px 18px 14px 58px;background:#1A1A1A;border:1px solid #2A2A2A;border-radius:12px;font-size:15px;line-height:1.6;color:#C9C6C0}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:13px;width:26px;height:26px;border-radius:50%;background:rgba(232,102,47,.15);color:#F0753A;font-family:'JetBrains Mono',monospace;font-size:13px;display:flex;align-items:center;justify-content:center}
+.list.big{font-size:15.5px;max-width:860px;gap:12px}
+.tbl{margin-top:22px;overflow-x:auto;max-width:860px}
+.tbl table{width:100%;border-collapse:collapse;font-size:14.5px}
+.tbl th{text-align:left;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#8E8B86;font-weight:500;padding:14px 20px;border-bottom:1px solid #2A2A2A}
+.tbl td{padding:13px 20px;border-top:1px solid #242424;color:#C9C6C0;line-height:1.5}
+.tbl td:first-child{color:#ECEAE4}
+.dbody{padding:0 22px 20px}
+.dbody pre{margin:14px 0 0;background:#141414;border:1px solid #262626;border-radius:10px;padding:14px 16px;overflow-x:auto;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.65;color:#D8D5CF;white-space:pre}
+.badge-green{background:rgba(76,195,138,.15);color:#4CC38A}
+@media (max-width:640px){.role{grid-template-columns:1fr}.legend a{margin-left:0}}
+section[id]{scroll-margin-top:84px}
+
+</style>
+</head>
+<body>
+<header style="border-bottom:1px solid #2A2A2A;position:sticky;top:0;z-index:20;background:rgba(18,18,18,.92);backdrop-filter:blur(8px)">
+<div class="wrap" style="padding-top:16px;padding-bottom:16px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between">
+<a class="logo notranslate" translate="no" href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ECEAE4">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+<rect x="1" y="1" width="38" height="38" rx="10" fill="#181818" stroke="#323232" stroke-width="1.5"></rect>
+<path d="M17.8 15.7A5.8 5.8 0 1 0 17.8 24.3" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" fill="none"></path>
+<path d="M20.6 25.8V14.2h3.6a3.2 3.2 0 0 1 0 6.4h-3.6" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+<circle cx="31.2" cy="25.4" r="2.1" fill="#E8662F"></circle>
+</svg>
+<span style="display: flex; flex-direction: column; line-height: 1.08">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">Claudio Perino</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8E8B86">PRODUCT &amp; BUSINESS ANALYSIS</span>
+</span>
+</a>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<a class="btn btn-ghost" href="index.html" data-t="back" style="padding:9px 16px">← Back to portfolio</a>
+<div class="lang-switch notranslate" translate="no" role="group" aria-label="Language">
+<button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+<button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<div data-block="en" lang="en">
+<section class="wrap" style="padding-top:64px;padding-bottom:40px">
+<p class="eyebrow rise">CASE STUDY · COPSA S.A. · MATERIALS PLANNING</p>
+<h1 class="rise d1 h1">A custom MRP for a production line the ERP couldn’t plan</h1>
+<p class="rise d1 hlead">COPSA ran outsourced (toll) manufacturing for a Tier-1 oil &amp; gas client. Every month the client emailed its orders: dates, products, quantities and delivery addresses. The line kept running out of inputs and missing deliveries. Management asked me to take over the area’s processes. I fixed the stock data first and then designed my own <b>MRP model</b>: as soon as the orders arrived, it showed exactly which inputs to request, how much, and which products each one affected.</p>
+<div class="metrics rise d2"><div><span class="mv">100% OTIF</span><span class="ml">deliveries on time and in full for the roughly year and a half the model was in use</span></div><div><span class="mv">0 stock-outs</span><span class="ml">once requirements were calculated at the start of each month</span></div><div><span class="mv">200+ SKUs</span><span class="ml">inputs and finished products, standardized in the material master</span></div><div><span class="mv">~100 t / month</span><span class="ml">of production planned for the client</span></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px"><a class="btn btn-ghost" href="#asis-en">AS-IS</a><a class="btn btn-ghost" href="#tobe-en">TO-BE</a><a class="btn btn-ghost" href="#model-en">How the model works</a></div>
+</section>
+<section class="wrap sec"><p class="eyebrow">01 · THE PROBLEM</p><h2 class="h2">Monthly orders with no way to calculate what they needed.</h2><div class="how-grid">
+<article class="card pad" data-track="m"><h3 class="h3">How it worked</h3><p class="intro">The client supplied the main inputs and COPSA produced, loaded the trucks and issued the delivery notes. The monthly email was the whole demand plan, but nothing turned it into material requirements:</p><ul class="list"><li>the ERP had <b>no MRP module</b>, so nothing exploded an order into its inputs;</li><li>the ERP’s stock <b>didn’t match the physical stock</b>, so even the starting point was unreliable;</li><li>inputs were requested from the client without an exact figure per input and per product.</li></ul></article>
+<article class="card pad" data-track="m"><h3 class="h3">What it cost</h3><ul class="list"><li><b>Stock-outs.</b> Production stopped when an input ran short partway through the month.</li><li><b>Missed deliveries.</b> Orders left late or incomplete, with the client waiting on them.</li><li><b>No basis to prioritize.</b> Nobody could tell the client in advance which orders were at risk or which input was holding them back.</li></ul></article>
+</div></section>
+<section class="wrap sec"><p class="eyebrow">02 · MY ROLE</p><h2 class="h2">From a stock count to a planning model.</h2><p class="lead">Management put me in charge of the area’s processes. Since the ERP had no MRP module, I designed and built my own planning model and ran it every month. I also left its logic structured so it could later be taken into an MRP module in the ERP.</p>
+<ul class="role"><li>Mapping the area’s end-to-end process</li><li>Full physical stock count</li><li>Audit of the stock movements in the ERP</li><li>Reconciling ERP and physical stock</li><li>Material master and product formulas (BOM)</li><li>Design and build of the MRP model</li><li>Monthly input requests for Production coordination</li><li>Model logic ready to be taken into the ERP</li></ul></section>
+<section class="wrap sec"><p class="eyebrow">03 · FIRST, THE DATA</p><h2 class="h2">No plan works on stock you can’t trust.</h2>
+<ol class="steps"><li>I mapped the whole process: from the client’s email to production, truck loading and the delivery note.</li><li>I ran a <b>full physical count</b> of every input and finished product.</li><li>I audited the stock movements recorded in the ERP to find where the differences came from.</li><li>I adjusted and normalized the stock so the ERP matched the physical count, and standardized <b>200+ SKUs</b>, inputs and finished products, in the material master.</li></ol></section>
+<section id="asis-en" class="wrap sec"><p class="eyebrow">04 · AS-IS</p><h2 class="h2">Inputs were estimated, and the gaps showed up in production.</h2>
+<figure class="diagram"><div class="dscroll"><img src="assets/mrp-as-is-en-v1.svg" alt="BPMN AS-IS diagram" width="1660" height="560" loading="lazy"></div></figure>
+<div class="legend"><span><i class="kw"></i>Where the process broke</span><a href="assets/mrp-as-is-en-v1.svg" target="_blank" rel="noopener">Open full size ↗</a></div>
+<p class="lead">Requirements were never calculated from the formulas and the real stock, so a missing input was only found when production needed it.</p></section>
+<section id="tobe-en" class="wrap sec"><p class="eyebrow">05 · TO-BE</p><h2 class="h2">Every order exploded by its formula as soon as it arrived.</h2>
+<figure class="diagram"><div class="dscroll"><img src="assets/mrp-to-be-en-v1.svg" alt="BPMN TO-BE diagram" width="2110" height="870" loading="lazy"></div></figure>
+<div class="legend"><span><i class="kn"></i>New steps added by the model</span><a href="assets/mrp-to-be-en-v1.svg" target="_blank" rel="noopener">Open full size ↗</a></div>
+<ol class="steps"><li>The month’s orders go into the model’s <b>kardex</b>, sorted by delivery date.</li><li>Each order is exploded by its product’s formula and netted against the stock. A <b>negative balance</b> is the exact quantity of that input to request.</li><li>I sent Production coordination a ready-to-email table with each input, the exact quantity, the quantity to request with a safety buffer, and the products it affected, so the client could decide which orders came first.</li><li>A second table listed the totals of COPSA’s own inputs needed for the client’s monthly production, which COPSA sold to the client.</li><li>The Laboratory released each production order only once its inputs were secured. Plant blended and filled IBC totes in order of delivery dates.</li></ol></section>
+<section id="model-en" class="wrap sec"><p class="eyebrow">06 · HOW THE MODEL WORKS</p><h2 class="h2">Four parts, one calculation.</h2><p class="lead">The model followed the logic of an MRP: a bill of materials per product, a starting stock, time-phased demand and net requirements.</p>
+<div class="card tbl"><table><thead><tr><th>Part</th><th>What it does</th></tr></thead><tbody><tr><td>Formulas</td><td>The bill of materials of each product: which inputs and how much of each.</td></tr><tr><td>Material master and starting stock</td><td>Every input with its stock after the count and the reconciliation.</td></tr><tr><td>Dynamic kardex</td><td>Places each order on its date, consumes inputs by formula and shows the balance over time. Below zero is the exact shortfall.</td></tr><tr><td>Output tables</td><td>The input request for the client (exact, with buffer, affected products) and the totals of COPSA’s own inputs for the month.</td></tr></tbody></table></div></section>
+<section class="wrap sec"><p class="eyebrow">07 · RULES</p><h2 class="h2">Business rules the model applied.</h2><ul class="list big"><li>Orders are consumed in date order: the earliest delivery uses the stock first.</li><li>Every requirement comes from the product formula, never from an estimate.</li><li>The request adds a safety buffer on top of the exact quantity.</li><li>Each missing input lists the products it affects, so priorities can be agreed with the client.</li><li>No production order is released without its inputs secured.</li><li>Orders of the same product are grouped into one campaign only when that doesn’t put a delivery date at risk.</li></ul></section>
+<section class="wrap sec"><p class="eyebrow">08 · RESULTS AND LESSONS</p><h2 class="h2">What changed, and what I would repeat.</h2><ul class="list big"><li><b>Capacity known in advance.</b> Production had exact figures as soon as the orders arrived at the start of the month, so we knew up front what could be delivered.</li><li><b>Fix the data before planning.</b> The count and the reconciliation came first; without them the model would have calculated on wrong stock.</li><li><b>Understand the logic before the tool.</b> With no MRP in the ERP, building one myself meant working out the explosion, the time phasing and the net requirements from scratch.</li><li><b>Give the client something to decide with.</b> Listing the products each input affected turned a shortage into a priority decision made ahead of time.</li></ul></section>
+<section class="wrap" style="padding-top:24px;padding-bottom:84px"><div class="contact-box"><div><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,3vw,34px);letter-spacing:-0.02em">Want to go through this model in detail?</h2><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:#FFE9DD;max-width:640px">I can walk through the stock reconciliation, the model’s logic and how it was used every month in an interview.</p></div><a class="btn btn-light" href="index.html#contact">Get in touch →</a></div></section>
+</div>
+<div data-block="es" lang="es" hidden>
+<section class="wrap" style="padding-top:64px;padding-bottom:40px">
+<p class="eyebrow rise">CASO DE ESTUDIO · COPSA S.A. · PLANIFICACIÓN DE MATERIALES</p>
+<h1 class="rise d1 h1">Un MRP a medida para una producción que el ERP no podía planificar</h1>
+<p class="rise d1 hlead">COPSA producía a fasón para un cliente Tier-1 de oil &amp; gas. Cada mes el cliente mandaba por mail sus pedidos: fechas, productos, cantidades y dirección de entrega. Había quiebres de stock e incumplimientos de entrega. Gerencia me pidió hacerme cargo de los procesos del sector. Primero ordené el stock y después diseñé un <b>modelo MRP</b> propio: apenas llegaban los pedidos, mostraba exactamente qué insumos pedir, cuánto, y a qué productos afectaba cada uno.</p>
+<div class="metrics rise d2"><div><span class="mv">100% OTIF</span><span class="ml">entregas en fecha y completas durante cerca de un año y medio de uso del modelo</span></div><div><span class="mv">0 quiebres</span><span class="ml">de stock desde que las necesidades se calculaban a principio de mes</span></div><div><span class="mv">+200 SKUs</span><span class="ml">entre insumos y productos terminados, estandarizados en el maestro de materiales</span></div><div><span class="mv">~100 t / mes</span><span class="ml">de producción planificada para el cliente</span></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:26px"><a class="btn btn-ghost" href="#asis-es">AS-IS</a><a class="btn btn-ghost" href="#tobe-es">TO-BE</a><a class="btn btn-ghost" href="#model-es">Cómo funciona el modelo</a></div>
+</section>
+<section class="wrap sec"><p class="eyebrow">01 · EL PROBLEMA</p><h2 class="h2">Pedidos mensuales sin forma de calcular qué necesitaban.</h2><div class="how-grid">
+<article class="card pad" data-track="m"><h3 class="h3">Cómo funcionaba</h3><p class="intro">El cliente aportaba los insumos principales y COPSA producía, cargaba los camiones y emitía los remitos. El mail mensual era todo el plan de demanda, pero nada lo convertía en necesidades de materiales:</p><ul class="list"><li>el ERP <b>no tenía módulo MRP</b>, así que nada explotaba un pedido en sus insumos;</li><li>el stock del ERP <b>no coincidía con el físico</b>, así que ni siquiera el punto de partida era confiable;</li><li>los insumos se le pedían al cliente sin una cifra exacta por insumo y por producto.</li></ul></article>
+<article class="card pad" data-track="m"><h3 class="h3">Lo que costaba</h3><ul class="list"><li><b>Quiebres de stock.</b> La producción se frenaba cuando faltaba un insumo a mitad de mes.</li><li><b>Incumplimientos de entrega.</b> Pedidos que salían tarde o incompletos, con el cliente esperándolos.</li><li><b>Sin base para priorizar.</b> Nadie podía avisarle al cliente de antemano qué pedidos estaban en riesgo ni qué insumo los frenaba.</li></ul></article>
+</div></section>
+<section class="wrap sec"><p class="eyebrow">02 · MI ROL</p><h2 class="h2">Del conteo de stock a un modelo de planificación.</h2><p class="lead">Gerencia me puso a cargo de los procesos del sector. Como el ERP no tenía módulo MRP, diseñé y construí un modelo de planificación propio y lo usé todos los meses. Además dejé su lógica estructurada para poder llevarla después a un módulo MRP del ERP.</p>
+<ul class="role"><li>Mapeo del proceso completo del sector</li><li>Conteo físico integral</li><li>Auditoría de los movimientos de stock en el ERP</li><li>Normalización del stock ERP contra el físico</li><li>Maestro de materiales y fórmulas de producto (BOM)</li><li>Diseño y construcción del modelo MRP</li><li>Pedido mensual de insumos para Coordinación de producción</li><li>Lógica del modelo lista para llevar al ERP</li></ul></section>
+<section class="wrap sec"><p class="eyebrow">03 · PRIMERO, LOS DATOS</p><h2 class="h2">Ningún plan funciona sobre un stock en el que no se puede confiar.</h2>
+<ol class="steps"><li>Mapeé todo el proceso: desde el mail del cliente hasta la producción, la carga del camión y el remito.</li><li>Hice un <b>conteo físico integral</b> de insumos y productos terminados.</li><li>Audité los movimientos de stock registrados en el ERP para encontrar de dónde venían las diferencias.</li><li>Ajusté y normalicé el stock para que el ERP coincidiera con el físico, y estandaricé <b>+200 SKUs</b> entre insumos y productos terminados en el maestro de materiales.</li></ol></section>
+<section id="asis-es" class="wrap sec"><p class="eyebrow">04 · AS-IS</p><h2 class="h2">Los insumos se estimaban y los faltantes aparecían en producción.</h2>
+<figure class="diagram"><div class="dscroll"><img src="assets/mrp-as-is-es-v1.svg" alt="Diagrama BPMN AS-IS" width="1660" height="560" loading="lazy"></div></figure>
+<div class="legend"><span><i class="kw"></i>Dónde se rompía el proceso</span><a href="assets/mrp-as-is-es-v1.svg" target="_blank" rel="noopener">Ver en tamaño completo ↗</a></div>
+<p class="lead">Las necesidades nunca se calculaban con las fórmulas y el stock real, así que un insumo faltante recién se descubría cuando producción lo necesitaba.</p></section>
+<section id="tobe-es" class="wrap sec"><p class="eyebrow">05 · TO-BE</p><h2 class="h2">Cada pedido explotado por su fórmula apenas llegaba.</h2>
+<figure class="diagram"><div class="dscroll"><img src="assets/mrp-to-be-es-v1.svg" alt="Diagrama BPMN TO-BE" width="2110" height="870" loading="lazy"></div></figure>
+<div class="legend"><span><i class="kn"></i>Pasos nuevos que agrega el modelo</span><a href="assets/mrp-to-be-es-v1.svg" target="_blank" rel="noopener">Ver en tamaño completo ↗</a></div>
+<ol class="steps"><li>Los pedidos del mes entran al <b>kardex</b> del modelo, ordenados por fecha de entrega.</li><li>Cada pedido se explota por la fórmula de su producto y se descuenta del stock. Un <b>saldo negativo</b> es la cantidad exacta de ese insumo a pedir.</li><li>Le mandaba a Coordinación de producción una tabla lista para enviar por mail con cada insumo, la cantidad exacta, la cantidad a pedir con colchón y los productos que afectaba, para que el cliente decidiera qué pedidos iban primero.</li><li>Una segunda tabla tenía los totales de los insumos propios de COPSA necesarios para la producción mensual del cliente, que COPSA le vendía.</li><li>Laboratorio liberaba cada orden de producción solo con sus insumos asegurados. Planta mezclaba y envasaba en IBC en el orden de las fechas de entrega.</li></ol></section>
+<section id="model-es" class="wrap sec"><p class="eyebrow">06 · CÓMO FUNCIONA EL MODELO</p><h2 class="h2">Cuatro partes, un solo cálculo.</h2><p class="lead">El modelo seguía la lógica de un MRP: lista de materiales por producto, stock inicial, demanda por fecha y necesidades netas.</p>
+<div class="card tbl"><table><thead><tr><th>Parte</th><th>Qué hace</th></tr></thead><tbody><tr><td>Fórmulas</td><td>La lista de materiales de cada producto: qué insumos lleva y cuánto de cada uno.</td></tr><tr><td>Maestro de materiales y stock inicial</td><td>Cada insumo con su stock después del conteo y la normalización.</td></tr><tr><td>Kardex dinámico</td><td>Ubica cada pedido en su fecha, consume insumos según la fórmula y muestra el saldo en el tiempo. Debajo de cero está el faltante exacto.</td></tr><tr><td>Tablas de salida</td><td>El pedido de insumos al cliente (exacto, con colchón y productos afectados) y los totales de insumos propios de COPSA para el mes.</td></tr></tbody></table></div></section>
+<section class="wrap sec"><p class="eyebrow">07 · REGLAS</p><h2 class="h2">Reglas de negocio que aplicaba el modelo.</h2><ul class="list big"><li>Los pedidos consumen en orden de fecha: la entrega más próxima usa el stock primero.</li><li>Toda necesidad sale de la fórmula del producto, nunca de una estimación.</li><li>El pedido suma un colchón de seguridad sobre la cantidad exacta.</li><li>Cada insumo faltante indica a qué productos afecta, para acordar prioridades con el cliente.</li><li>No se libera una orden de producción sin sus insumos asegurados.</li><li>Los pedidos de un mismo producto se agrupan en una campaña solo si eso no pone en riesgo una fecha de entrega.</li></ul></section>
+<section class="wrap sec"><p class="eyebrow">08 · RESULTADOS Y APRENDIZAJES</p><h2 class="h2">Qué cambió y qué repetiría.</h2><ul class="list big"><li><b>Capacidad conocida de antemano.</b> Producción tenía cifras exactas apenas llegaban los pedidos a principio de mes, así que se sabía desde el inicio qué se podía cumplir.</li><li><b>Ordenar el dato antes de planificar.</b> El conteo y la normalización fueron primero; sin ellos el modelo habría calculado sobre un stock equivocado.</li><li><b>Entender la lógica antes que la herramienta.</b> Sin MRP en el ERP, construirlo yo implicó resolver la explosión, la secuencia por fecha y las necesidades netas desde cero.</li><li><b>Darle al cliente con qué decidir.</b> Indicar los productos afectados por cada insumo convirtió un faltante en una decisión de prioridad tomada a tiempo.</li></ul></section>
+<section class="wrap" style="padding-top:24px;padding-bottom:84px"><div class="contact-box"><div><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,3vw,34px);letter-spacing:-0.02em">¿Querés que repasemos este modelo en detalle?</h2><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:#FFE9DD;max-width:640px">Lo puedo profundizar en una entrevista: la normalización del stock, la lógica del modelo y cómo se usaba cada mes.</p></div><a class="btn btn-light" href="index.html#contact">Contactame →</a></div></section>
+</div>
+</main>
+<footer style="border-top:1px solid #2A2A2A">
+<div class="wrap" style="padding-top:24px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:14px;color:#8E8B86">
+<span>© 2026 <span translate="no" class="notranslate">Claudio Perino</span></span>
+<a href="index.html" data-t="back" style="color:#A8A5A0;text-decoration:underline;text-underline-offset:3px">← Back to portfolio</a>
+</div>
+</footer>
+<script>
+(function(){
+  var T={en:{title:'Case study: a custom MRP for outsourced manufacturing · Claudio Perino',back:'← Back to portfolio'},es:{title:'Caso de estudio: un MRP a medida para producción a fasón · Claudio Perino',back:'← Volver al portfolio'}};
+  function applyLang(lang){
+    var l=(lang==='es')?'es':'en';
+    document.documentElement.lang=l; document.title=T[l].title;
+    document.querySelectorAll('[data-block]').forEach(function(b){ if(b.getAttribute('data-block')===l) b.removeAttribute('hidden'); else b.setAttribute('hidden',''); });
+    document.querySelectorAll('[data-t]').forEach(function(el){ el.textContent=T[l][el.getAttribute('data-t')]; });
+    document.querySelectorAll('.lang-btn').forEach(function(btn){ var a=btn.getAttribute('data-lang')===l; btn.classList.toggle('active',a); btn.setAttribute('aria-pressed',a?'true':'false'); });
+    try{localStorage.setItem('cp_lang',l);}catch(e){}
+  }
+  document.querySelectorAll('.lang-btn').forEach(function(btn){ btn.addEventListener('click',function(){applyLang(btn.getAttribute('data-lang'));}); });
+  var q=new URLSearchParams(location.search).get('lang');
+  if(q==='es'||q==='en') applyLang(q); else { var d='en'; try{ var s=localStorage.getItem('cp_lang'); if(s==='es'||s==='en') d=s; }catch(e){} applyLang(d); }
+  document.querySelectorAll('[data-track="m"]').forEach(function(el){
+    el.addEventListener('mousemove',function(e){ var r=el.getBoundingClientRect(); el.style.setProperty('--mx',Math.round(e.clientX-r.left)+'px'); el.style.setProperty('--my',Math.round(e.clientY-r.top)+'px'); });
+  });
+})();
+</script>
+</body>
+</html>

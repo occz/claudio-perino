@@ -10,7 +10,7 @@
 <meta property="og:description" content="From recurring stock-outs to 100% OTIF: a planning model that exploded each monthly order into exact input requirements.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://claudioperino.com/mrp.html">
-<meta name="theme-color" content="#1B1B1A">
+<meta name="theme-color" content="#2B2B2D">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,16 +18,16 @@
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#1B1B1A;color:#E4E1DA;font-family:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#2B2B2D;color:#E8E5DF;font-family:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 a:focus-visible,button:focus-visible{outline:2px solid #E38A5E;outline-offset:3px}
-.top{position:sticky;top:0;z-index:5;background:rgba(27,27,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2F2F2E}
+.top{position:sticky;top:0;z-index:5;background:rgba(43,43,45,.92);backdrop-filter:blur(8px);border-bottom:1px solid #444447}
 .top .in{max-width:900px;margin:0 auto;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
-.top a{color:#A8A5A0;text-decoration:none;transition:color .2s} .top a:hover{color:#E38A5E}
-.lang{display:inline-flex;align-items:center;gap:2px;background:#242423;border:1px solid #333332;border-radius:999px;padding:3px}
-.lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#8E8B86;padding:5px 10px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
-.lang-btn:hover{color:#E4E1DA}
-.lang-btn.active{background:#D9733F;color:#1B1B1A}
+.top a{color:#BEBBB5;text-decoration:none;transition:color .2s} .top a:hover{color:#E38A5E}
+.lang{display:inline-flex;align-items:center;gap:2px;background:#353537;border:1px solid #48484B;border-radius:999px;padding:3px}
+.lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#ABA8A2;padding:5px 10px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
+.lang-btn:hover{color:#E8E5DF}
+.lang-btn.active{background:#D9733F;color:#1C1C1C}
 .doc{max-width:900px;margin:0 auto;padding:56px 24px 96px}
 .meta{margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#E38A5E}
 h1{margin:10px 0 28px;font-family:'Space Grotesk',sans-serif;font-size:40px;line-height:1.15;font-weight:700;letter-spacing:-.02em;color:#ECEAE4}
@@ -36,30 +36,30 @@ h3{margin:24px 0 6px;font-size:18px;font-weight:600;color:#ECEAE4}
 p{margin:6px 0}
 b,strong{font-weight:600;color:#ECEAE4}
 ul,ol{margin:6px 0;padding-left:26px} li{margin:5px 0;padding-left:2px}
-li::marker{color:#8E8B86}
-.callout{display:flex;gap:12px;background:#242423;border:1px solid #2F2F2E;border-radius:12px;padding:18px 20px;margin:8px 0 16px}
+li::marker{color:#ABA8A2}
+.callout{display:flex;gap:12px;background:#353537;border:1px solid #444447;border-radius:12px;padding:18px 20px;margin:8px 0 16px}
 .callout .ic{font-size:20px;line-height:1.4}
 .callout ul{margin-top:6px}
-.lead{font-size:17px;color:#C9C6C0}
+.lead{font-size:17px;color:#D8D5CF}
 .link{font-weight:600;color:#E38A5E;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(227,138,94,.45)}
 .link:hover{text-decoration-color:#E38A5E}
 figure{margin:14px 0 6px}
-figure a{display:block;background:#EDEBE6;border:1px solid #2F2F2E;border-radius:12px;overflow:auto}
+figure a{display:block;background:#EDEBE6;border:1px solid #444447;border-radius:12px;overflow:auto}
 figure img{display:block;width:100%;min-width:760px;height:auto;filter:brightness(.93)}
-figcaption{color:#8E8B86;font-size:14px;margin-top:8px}
+figcaption{color:#ABA8A2;font-size:14px;margin-top:8px}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
-th,td{border:1px solid #2F2F2E;padding:9px 12px;text-align:left;vertical-align:top}
-th{background:#242423;font-weight:600;color:#ECEAE4}
+th,td{border:1px solid #444447;padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#353537;font-weight:600;color:#ECEAE4}
 details{margin:4px 0;border-radius:6px}
 summary{cursor:pointer;list-style:none;padding:5px 0;font-weight:500;color:#ECEAE4}
 summary:hover{color:#E38A5E}
 summary::-webkit-details-marker{display:none}
-summary::before{content:"▸";display:inline-block;width:20px;color:#8E8B86;transition:transform .15s}
+summary::before{content:"▸";display:inline-block;width:20px;color:#ABA8A2;transition:transform .15s}
 details[open]>summary::before{transform:rotate(90deg)}
 details .body{padding:4px 0 8px 20px}
-pre{background:#222221;border:1px solid #2F2F2E;border-radius:8px;padding:16px 18px;overflow-x:auto;font:13px/1.65 'JetBrains Mono',"SFMono-Regular",Menlo,Consolas,monospace;color:#D8D5CF;margin:10px 0}
-hr{border:0;border-top:1px solid #2F2F2E;margin:44px 0 20px}
-.foot{color:#A8A5A0;font-size:15px}
+pre{background:#323234;border:1px solid #444447;border-radius:8px;padding:16px 18px;overflow-x:auto;font:13px/1.65 'JetBrains Mono',"SFMono-Regular",Menlo,Consolas,monospace;color:#D8D5CF;margin:10px 0}
+hr{border:0;border-top:1px solid #444447;margin:44px 0 20px}
+.foot{color:#BEBBB5;font-size:15px}
 @media (max-width:640px){h1{font-size:30px}h2{font-size:22px}.doc{padding-top:36px}}
 </style>
 </head>

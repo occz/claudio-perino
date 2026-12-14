@@ -6,20 +6,20 @@
 <title>Side projects — Claudio Perino</title>
 <meta name="description" content="Browser game side projects built by Claudio Perino: The Chrononaut and StickTheGame.">
 <link rel="canonical" href="https://claudioperino.com/side-projects.html">
-<meta name="theme-color" content="#1B1B1A">
+<meta name="theme-color" content="#2B2B2D">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#1B1B1A;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#2B2B2D;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:#ECEAE4}
 a:hover{color:#E38A5E}
 a:focus-visible,button:focus-visible{outline:2px solid #E38A5E;outline-offset:3px}
 .wrap{max-width:1040px;margin:0 auto;padding-left:32px;padding-right:32px;width:100%}
 .eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#E38A5E;text-transform:uppercase}
-.card{position:relative;background:#222221;border:1px solid #2F2F2E;border-radius:20px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.card{position:relative;background:#323234;border:1px solid #444447;border-radius:20px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
 .card::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(217,115,63,.06),transparent 65%)}
 .card:hover{transform:translateY(-3px);border-color:rgba(217,115,63,.30) !important;box-shadow:0 20px 44px -30px rgba(217,115,63,.30)}
 .card:hover::before{opacity:1}
@@ -27,16 +27,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #E38A5E;outline-offset:3p
 .card:hover img{transform:scale(1.02)}
 .btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;border-radius:999px;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s}
 .btn:hover{transform:translateY(-2px);border-color:#D9733F !important;box-shadow:0 12px 28px -12px rgba(217,115,63,.35)}
-.btn-ghost{background:transparent;color:#ECEAE4;border:1px solid #3A3A3A;padding:10px 18px;font-size:14px}
+.btn-ghost{background:transparent;color:#ECEAE4;border:1px solid #505053;padding:10px 18px;font-size:14px}
 .logo svg{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .logo svg rect{transition:stroke .25s}
 .logo:hover svg{transform:translateY(-1px) scale(1.05)}
 .logo:hover svg rect{stroke:#D9733F}
-.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#222221;border:1px solid #333332;border-radius:999px;padding:3px}
-.lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#8E8B86;padding:6px 10px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#323234;border:1px solid #48484B;border-radius:999px;padding:3px}
+.lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#ABA8A2;padding:6px 10px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
 .lang-btn:hover{color:#ECEAE4}
-.lang-btn.active{background:#D9733F;color:#1B1B1A}
-.badge{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-block;background:#2A2A29;color:#C9C6C0}
+.lang-btn.active{background:#D9733F;color:#1C1C1C}
+.badge{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-block;background:#3B3B3D;color:#D8D5CF}
 .side-grid{margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .d1{animation-delay:.08s}
@@ -51,18 +51,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #E38A5E;outline-offset:3p
 </head>
 <body>
 
-<header style="border-bottom: 1px solid #2F2F2E">
+<header style="border-bottom: 1px solid #444447">
 <div class="wrap" style="padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between">
 <a class="logo notranslate" translate="no" href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ECEAE4">
 <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
-<rect x="1" y="1" width="38" height="38" rx="10" fill="#1F1F1E" stroke="#323232" stroke-width="1.5"></rect>
+<rect x="1" y="1" width="38" height="38" rx="10" fill="#2F2F31" stroke="#47474A" stroke-width="1.5"></rect>
 <path d="M17.8 15.7A5.8 5.8 0 1 0 17.8 24.3" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" fill="none"></path>
 <path d="M20.6 25.8V14.2h3.6a3.2 3.2 0 0 1 0 6.4h-3.6" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
 <circle cx="31.2" cy="25.4" r="2.1" fill="#D9733F"></circle>
 </svg>
 <span style="display: flex; flex-direction: column; line-height: 1.08">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">Claudio Perino</span>
-<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8E8B86">PRODUCT &amp; BUSINESS ANALYSIS</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #ABA8A2">PRODUCT &amp; BUSINESS ANALYSIS</span>
 </span>
 </a>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
@@ -78,35 +78,35 @@ a:focus-visible,button:focus-visible{outline:2px solid #E38A5E;outline-offset:3p
 <main class="wrap" style="padding-top: 64px; padding-bottom: 84px; flex: 1">
 <p class="eyebrow rise" data-i18n="eyebrow">SIDE PROJECTS</p>
 <h1 class="rise d1" data-i18n="h1" style="margin: 14px 0 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 52px); line-height: 1.06; letter-spacing: -0.03em">Built for curiosity.</h1>
-<p class="rise d1" data-i18n="lead" style="margin: 16px 0 0; max-width: 620px; font-size: 17px; line-height: 1.65; color: #A8A5A0">Outside of B2B ERP and product work, I built two browser games on the side to explore 3D rendering, real-time physics, and online multiplayer.</p>
+<p class="rise d1" data-i18n="lead" style="margin: 16px 0 0; max-width: 620px; font-size: 17px; line-height: 1.65; color: #BEBBB5">Outside of B2B ERP and product work, I built two browser games on the side to explore 3D rendering, real-time physics, and online multiplayer.</p>
 
 <div class="side-grid rise d2">
 <article class="card" data-track="m" style="display: flex; flex-direction: column">
-<img loading="lazy" src="assets/chrononaut-play.jpg" alt="The Chrononaut gameplay in the dinosaur era" style="width: 100%; height: 220px; object-fit: cover; display: block; border-bottom: 1px solid #2F2F2E">
+<img loading="lazy" src="assets/chrononaut-play.jpg" alt="The Chrononaut gameplay in the dinosaur era" style="width: 100%; height: 220px; object-fit: cover; display: block; border-bottom: 1px solid #444447">
 <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
 <span class="badge" data-i18n="chrono_b" style="align-self: flex-start">3D · BROWSER</span>
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px"><span translate="no" class="notranslate">The Chrononaut</span></h2>
-<p data-i18n="chrono_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">An action-adventure through 15 eras, from 66 million years ago to 2240.</p>
+<p data-i18n="chrono_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #BEBBB5">An action-adventure through 15 eras, from 66 million years ago to 2240.</p>
 <a class="btn btn-ghost" href="https://the-chrononaut.sandbox-simulator.workers.dev" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; align-self: flex-start">Play →</a>
 </div>
 </article>
 
 <article class="card" data-track="m" style="display: flex; flex-direction: column">
-<img loading="lazy" src="assets/stick-leagues.jpg" alt="StickTheGame league standings" style="width: 100%; height: 220px; object-fit: cover; object-position: center top; display: block; border-bottom: 1px solid #2F2F2E">
+<img loading="lazy" src="assets/stick-leagues.jpg" alt="StickTheGame league standings" style="width: 100%; height: 220px; object-fit: cover; object-position: center top; display: block; border-bottom: 1px solid #444447">
 <div style="padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 12px; flex-grow: 1">
 <span class="badge" style="align-self: flex-start">1V1 · PHYSICS · PVP</span>
 <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px"><span translate="no" class="notranslate">StickTheGame</span></h2>
-<p data-i18n="stick_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #A8A5A0">A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.</p>
+<p data-i18n="stick_desc" style="margin: 0; font-size: 15px; line-height: 1.6; color: #BEBBB5">A stick-physics duel with leagues, 80 AI rivals, ELO ratings, and online PvP.</p>
 <a class="btn btn-ghost" href="https://stick-the-game.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="play_cta" style="margin-top: auto; align-self: flex-start">Play →</a>
 </div>
 </article>
 </div>
 </main>
 
-<footer style="border-top: 1px solid #2F2F2E">
-<div class="wrap" style="padding-top: 24px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; font-size: 14px; color: #8E8B86">
+<footer style="border-top: 1px solid #444447">
+<div class="wrap" style="padding-top: 24px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; font-size: 14px; color: #ABA8A2">
 <span>© 2026 <span translate="no" class="notranslate">Claudio Perino</span></span>
-<a href="index.html" data-i18n="back_home" style="color: #A8A5A0; text-decoration: underline; text-underline-offset: 3px">← Back to portfolio</a>
+<a href="index.html" data-i18n="back_home" style="color: #BEBBB5; text-decoration: underline; text-underline-offset: 3px">← Back to portfolio</a>
 </div>
 </footer>
 

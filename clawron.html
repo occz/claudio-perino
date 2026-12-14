@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://claudioperino.com/clawron.html">
 <meta property="og:image" content="https://claudioperino.com/assets/clawron-erp.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#121212">
+<meta name="theme-color" content="#1B1B1A">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,17 +20,17 @@
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#121212;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:#ECEAE4} a:hover{color:#F0753A}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #F0753A;outline-offset:3px}
-code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;padding:1px 6px;border-radius:5px;color:#E8E5DF}
+body{margin:0;background:#1B1B1A;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:#ECEAE4} a:hover{color:#E38A5E}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #E38A5E;outline-offset:3px}
+code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#2A2A29;padding:1px 6px;border-radius:5px;color:#E8E5DF}
 .wrap{max-width:1120px;margin:0 auto;padding-left:32px;padding-right:32px;width:100%}
 .sec{padding-top:56px;padding-bottom:40px;border-top:1px solid #222}
-.eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#F0753A;text-transform:uppercase}
+.eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#E38A5E;text-transform:uppercase}
 .h2{margin:12px 0 0;max-width:820px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(26px,3.4vw,40px);line-height:1.1;letter-spacing:-.025em}
 .h3{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:21px;letter-spacing:-.015em}
 .lead{margin:14px 0 0;max-width:760px;font-size:16px;line-height:1.65;color:#A8A5A0}
-.card{position:relative;background:#1A1A1A;border:1px solid #2A2A2A;border-radius:18px;transition:border-color .3s,transform .3s}
+.card{position:relative;background:#222221;border:1px solid #2F2F2E;border-radius:18px;transition:border-color .3s,transform .3s}
 .card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(232,102,47,.08),transparent 65%)}
 .card:hover{border-color:rgba(232,102,47,.4)} .card:hover::before{opacity:1}
 .pad{padding:26px 28px}
@@ -43,33 +43,33 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 .flabel.ok{color:#4CC38A}
 .ftext{margin:0;font-size:14.5px;line-height:1.6;color:#C9C6C0} .ftext.muted{color:#8E8B86}
 .btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;border-radius:999px;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s;font-size:14px;padding:11px 18px}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px -12px rgba(232,102,47,.7)}
-.btn-primary{background:#E8662F;color:#121212;border:1px solid #E8662F} .btn-primary:hover{color:#121212}
-.btn-ghost{background:transparent;color:#ECEAE4;border:1px solid #3A3A3A} .btn-ghost:hover{border-color:#E8662F}
-.btn-light{background:#ECEAE4;color:#121212;border:1px solid #ECEAE4} .btn-light:hover{color:#121212}
-.badge{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-block;background:#242424;color:#C9C6C0;white-space:nowrap}
-.badge-orange{background:rgba(232,102,47,.15);color:#F0753A}
-.status{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;background:#1A1A1A;border:1px solid rgba(232,102,47,.4);border-left:4px solid #E8662F;border-radius:14px;padding:16px 22px;max-width:900px}
-.metrics{margin-top:22px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#2A2A2A;border:1px solid #2A2A2A;border-radius:16px;overflow:hidden}
-.metrics>div{background:#1A1A1A;padding:20px 20px}
-.mv{display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;color:#F0753A}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px -12px rgba(217,115,63,.35)}
+.btn-primary{background:#D9733F;color:#1B1B1A;border:1px solid #D9733F} .btn-primary:hover{color:#1B1B1A}
+.btn-ghost{background:transparent;color:#ECEAE4;border:1px solid #3A3A3A} .btn-ghost:hover{border-color:#D9733F}
+.btn-light{background:#ECEAE4;color:#1B1B1A;border:1px solid #ECEAE4} .btn-light:hover{color:#1B1B1A}
+.badge{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-block;background:#2A2A29;color:#C9C6C0;white-space:nowrap}
+.badge-orange{background:rgba(232,102,47,.15);color:#E38A5E}
+.status{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;background:#222221;border:1px solid rgba(232,102,47,.4);border-left:4px solid #D9733F;border-radius:14px;padding:16px 22px;max-width:900px}
+.metrics{margin-top:22px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#2F2F2E;border:1px solid #2F2F2E;border-radius:16px;overflow:hidden}
+.metrics>div{background:#222221;padding:20px 20px}
+.mv{display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;color:#E38A5E}
 .ml{display:block;margin-top:4px;font-size:13px;line-height:1.45;color:#A8A5A0}
 .legend{margin-top:20px;display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:#A8A5A0}
 .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
-.dgroup{margin-top:14px;background:#1A1A1A;border:1px solid #2A2A2A;border-radius:14px;overflow:hidden}
+.dgroup{margin-top:14px;background:#222221;border:1px solid #2F2F2E;border-radius:14px;overflow:hidden}
 .dgroup summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;padding:16px 22px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}
 .dgroup summary::-webkit-details-marker{display:none}
-.dgroup summary::after{content:"+";color:#F0753A;font-family:'JetBrains Mono',monospace;margin-left:8px}
+.dgroup summary::after{content:"+";color:#E38A5E;font-family:'JetBrains Mono',monospace;margin-left:8px}
 .dgroup[open] summary::after{content:"−"}
 .rng{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:12px;color:#8E8B86;font-weight:500;align-self:center}
 .dlist{list-style:none;margin:0;padding:0 22px 12px}
-.dlist li{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid #242424;font-size:14.5px;line-height:1.55;color:#C9C6C0}
-.dn{font-family:'JetBrains Mono',monospace;font-size:12px;color:#F0753A}
+.dlist li{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid #2A2A29;font-size:14.5px;line-height:1.55;color:#C9C6C0}
+.dn{font-family:'JetBrains Mono',monospace;font-size:12px;color:#E38A5E}
 .ds{font-family:'JetBrains Mono',monospace;font-size:11px;padding:3px 9px;border:1px solid;border-radius:999px;white-space:nowrap}
-.contact-box{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#C2501F,#E8662F);border-radius:22px;padding:34px 38px}
-.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#1A1A1A;border:1px solid #2E2E2E;border-radius:999px;padding:3px}
+.contact-box{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#C2501F,#D9733F);border-radius:22px;padding:34px 38px}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#222221;border:1px solid #333332;border-radius:999px;padding:3px}
 .lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#8E8B86;padding:6px 10px;border-radius:999px;cursor:pointer}
-.lang-btn.active{background:#E8662F;color:#121212}
+.lang-btn.active{background:#D9733F;color:#1B1B1A}
 .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both} .d1{animation-delay:.08s} .d2{animation-delay:.16s}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media (max-width:900px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.how-grid,.feat-grid{grid-template-columns:1fr}}
@@ -78,14 +78,14 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 </style>
 </head>
 <body>
-<header style="border-bottom:1px solid #2A2A2A;position:sticky;top:0;z-index:20;background:rgba(18,18,18,.92);backdrop-filter:blur(8px)">
+<header style="border-bottom:1px solid #2F2F2E;position:sticky;top:0;z-index:20;background:rgba(27,27,26,.92);backdrop-filter:blur(8px)">
 <div class="wrap" style="padding-top:16px;padding-bottom:16px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between">
 <a class="logo notranslate" translate="no" href="index.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ECEAE4">
 <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
-<rect x="1" y="1" width="38" height="38" rx="10" fill="#181818" stroke="#323232" stroke-width="1.5"></rect>
+<rect x="1" y="1" width="38" height="38" rx="10" fill="#1F1F1E" stroke="#323232" stroke-width="1.5"></rect>
 <path d="M17.8 15.7A5.8 5.8 0 1 0 17.8 24.3" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" fill="none"></path>
 <path d="M20.6 25.8V14.2h3.6a3.2 3.2 0 0 1 0 6.4h-3.6" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
-<circle cx="31.2" cy="25.4" r="2.1" fill="#E8662F"></circle>
+<circle cx="31.2" cy="25.4" r="2.1" fill="#D9733F"></circle>
 </svg>
 <span style="display: flex; flex-direction: column; line-height: 1.08">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">Claudio Perino</span>
@@ -140,7 +140,7 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <article class="card pad" data-track="m"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><h3 class="h3" style="font-size:20px">Integrations, B2B portal & migration</h3><span class="badge">CORE</span></div><p class="flabel ok">BUILT</p><p class="ftext">Versioned REST API (<code>/v1</code>) with schemas, permissions and <span translate="no" class="notranslate">Postman</span> collection; Edge Functions; event outbox ready for webhooks; external IDs; <span translate="no" class="notranslate">SOE</span> backup importer; read-only database functions for B2B customers.</p><p class="flabel">PENDING</p><p class="ftext muted">B2B wholesale portal (paused); outbound webhooks and public API; <span translate="no" class="notranslate">WooCommerce</span>/<span translate="no" class="notranslate">Shopify</span>/ERP adapters; generic migration engine with dry run and error report.</p></article>
 </div></section>
 <section id="decisions-en" class="wrap sec"><p class="eyebrow">03 · DECISION LOG</p><h2 class="h2">50 design decisions, in order, with their status.</h2><p class="lead">Each decision in the full document records what was decided, why and its status. Here is the condensed log.</p>
-<div class="legend"><span><i style="background:#4CC38A"></i>Done</span><span><i style="background:#F0753A"></i>Partial</span><span><i style="background:#F0B43A"></i>Confirmed</span><span><i style="background:#8E8B86"></i>Cancelled</span></div>
+<div class="legend"><span><i style="background:#4CC38A"></i>Done</span><span><i style="background:#E38A5E"></i>Partial</span><span><i style="background:#F0B43A"></i>Confirmed</span><span><i style="background:#8E8B86"></i>Cancelled</span></div>
 <details class="dgroup" open><summary><span>Base, security &amp; data</span><span class="rng">1–12</span></summary><ol class="dlist">
 <li><span class="dn">01</span><span class="dt">B2B portal customers never see internal data — separate identity and dedicated functions, verified by a test over the whole catalog</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 <li><span class="dn">02</span><span class="dt">Three stock levels: physical (never negative), available (minus reservations) and projected (MRP)</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
@@ -178,14 +178,14 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <li><span class="dn">28</span><span class="dt">Excel export alongside CSV</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 <li><span class="dn">29</span><span class="dt">Sample company with history for demos, testing and automated tests</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 <li><span class="dn">30</span><span class="dt">Customizable home per user</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
-<li><span class="dn">31</span><span class="dt">40+ native KPIs with traffic lights and visible formulas</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Partial</span></li>
+<li><span class="dn">31</span><span class="dt">40+ native KPIs with traffic lights and visible formulas</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Partial</span></li>
 <li><span class="dn">32</span><span class="dt">User × module permission matrix enforced in the database; nobody grants themselves permissions</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 <li><span class="dn">33</span><span class="dt">Interactive delivery-note preview — one component for screen and PDF</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>Routing, queries &amp; planning</span><span class="rng">34–37</span></summary><ol class="dlist">
 <li><span class="dn">34</span><span class="dt">Routing and load planning with global FEFO/FIFO and vehicle capacity</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 <li><span class="dn">35</span><span class="dt">Read-only Data Explorer behind database barriers — enabled only after attack tests and a security review</span><span class="ds" style="color:#F0B43A;border-color:#F0B43A55">Confirmed</span></li>
-<li><span class="dn">36</span><span class="dt">Gap-matrix review of Commercial, Costing and Finance against the reference</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Partial</span></li>
+<li><span class="dn">36</span><span class="dt">Gap-matrix review of Commercial, Costing and Finance against the reference</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Partial</span></li>
 <li><span class="dn">37</span><span class="dt">Planning based on CPIM, in five waves</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>NetSuite-style processes &amp; accounting</span><span class="rng">38–44</span></summary><ol class="dlist">
@@ -193,8 +193,8 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <li><span class="dn">39</span><span class="dt">Simple core with accounting as an optional module (“Transformer style”)</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 <li><span class="dn">40</span><span class="dt">Accounting starts with an opening entry from the activation-day balances</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 <li><span class="dn">41</span><span class="dt">With invoicing on, the sale is born in the invoice</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
-<li><span class="dn">42</span><span class="dt">Multi-currency starting with purchasing and treasury</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Partial</span></li>
-<li><span class="dn">43</span><span class="dt">Manual exchange rates first, automatic later</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Partial</span></li>
+<li><span class="dn">42</span><span class="dt">Multi-currency starting with purchasing and treasury</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Partial</span></li>
+<li><span class="dn">43</span><span class="dt">Manual exchange rates first, automatic later</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Partial</span></li>
 <li><span class="dn">44</span><span class="dt">Offline editing cancelled; CPIM becomes the next priority</span><span class="ds" style="color:#F0B43A;border-color:#F0B43A55">Confirmed</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>CPIM</span><span class="rng">45–49</span></summary><ol class="dlist">
@@ -205,7 +205,7 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <li><span class="dn">49</span><span class="dt">Shop floor, finite scheduling as a proposal a person applies, distribution, quality and continuous improvement</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Done</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>Cheques &amp; withholdings</span><span class="rng">50</span></summary><ol class="dlist">
-<li><span class="dn">50</span><span class="dt">Receipts with multiple values: cash, cheques and withholdings in the same document, following Odoo and Tango where NetSuite falls short</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Partial</span></li>
+<li><span class="dn">50</span><span class="dt">Receipts with multiple values: cash, cheques and withholdings in the same document, following Odoo and Tango where NetSuite falls short</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Partial</span></li>
 </ol></details>
 </section>
 <section class="wrap" style="padding-top:24px;padding-bottom:84px"><div class="contact-box"><div><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,3vw,34px);letter-spacing:-0.02em">Want to walk through any of these decisions?</h2><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:#FFE9DD;max-width:640px">I’m happy to go deeper in an interview: process mapping, data model, permissions, integrations or how I govern AI-driven delivery.</p></div><a class="btn btn-light" href="index.html#contact">Contact me →</a></div></section>
@@ -248,7 +248,7 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <article class="card pad" data-track="m"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><h3 class="h3" style="font-size:20px">Integraciones, portal B2B y migración</h3><span class="badge">NÚCLEO</span></div><p class="flabel ok">ESTÁ</p><p class="ftext">API REST versionada (<code>/v1</code>) con esquemas, permisos y colección de <span translate="no" class="notranslate">Postman</span>; Edge Functions; tabla de eventos lista para webhooks; IDs externos; importador de respaldos de <span translate="no" class="notranslate">SOE</span>; funciones de solo lectura para clientes B2B.</p><p class="flabel">FALTA</p><p class="ftext muted">Portal mayorista B2B (pausado); webhooks salientes y API pública; adaptadores para <span translate="no" class="notranslate">WooCommerce</span>, <span translate="no" class="notranslate">Shopify</span> y otros ERP; motor genérico de migración con modo de prueba e informe de errores.</p></article>
 </div></section>
 <section id="decisions-es" class="wrap sec"><p class="eyebrow">03 · REGISTRO DE DECISIONES</p><h2 class="h2">Las 50 decisiones de diseño, en orden, con su estado.</h2><p class="lead">En el documento completo cada decisión registra qué se decidió, por qué y su estado. Este es el registro resumido.</p>
-<div class="legend"><span><i style="background:#4CC38A"></i>Hecha</span><span><i style="background:#F0753A"></i>Parcial</span><span><i style="background:#F0B43A"></i>Confirmada</span><span><i style="background:#8E8B86"></i>Cancelada</span></div>
+<div class="legend"><span><i style="background:#4CC38A"></i>Hecha</span><span><i style="background:#E38A5E"></i>Parcial</span><span><i style="background:#F0B43A"></i>Confirmada</span><span><i style="background:#8E8B86"></i>Cancelada</span></div>
 <details class="dgroup" open><summary><span>Base, seguridad y datos</span><span class="rng">1–12</span></summary><ol class="dlist">
 <li><span class="dn">01</span><span class="dt">Los clientes del portal B2B no ven datos internos: identidad aparte y funciones propias, verificado por un test sobre todo el catálogo</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 <li><span class="dn">02</span><span class="dt">Tres niveles de stock: físico (nunca negativo), disponible (menos reservas) y proyectado (MRP)</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
@@ -286,14 +286,14 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <li><span class="dn">28</span><span class="dt">Exportar a Excel junto a CSV</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 <li><span class="dn">29</span><span class="dt">Empresa de ejemplo con historial para mostrar, probar y testear</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 <li><span class="dn">30</span><span class="dt">Vista personalizable por usuario</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
-<li><span class="dn">31</span><span class="dt">Más de 40 indicadores nativos con semáforo y fórmula visible</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Parcial</span></li>
+<li><span class="dn">31</span><span class="dt">Más de 40 indicadores nativos con semáforo y fórmula visible</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Parcial</span></li>
 <li><span class="dn">32</span><span class="dt">Matriz usuario × módulo exigida en la base; nadie puede darse permisos a sí mismo</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 <li><span class="dn">33</span><span class="dt">Vista previa interactiva del remito: un solo componente para pantalla y PDF</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>Ruteo, consultas y planificación</span><span class="rng">34–37</span></summary><ol class="dlist">
 <li><span class="dn">34</span><span class="dt">Ruteo y plan de carga con FEFO/FIFO global y capacidad del vehículo</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 <li><span class="dn">35</span><span class="dt">Data Explorer de solo lectura con barreras en la base: se enciende tras pruebas de ataque y revisión de seguridad</span><span class="ds" style="color:#F0B43A;border-color:#F0B43A55">Confirmada</span></li>
-<li><span class="dn">36</span><span class="dt">Revisión integral de Comercial, Costos y Finanzas con matriz de brechas</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Parcial</span></li>
+<li><span class="dn">36</span><span class="dt">Revisión integral de Comercial, Costos y Finanzas con matriz de brechas</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Parcial</span></li>
 <li><span class="dn">37</span><span class="dt">Planificación basada en CPIM, en cinco olas</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>Procesos al estilo NetSuite y contabilidad</span><span class="rng">38–44</span></summary><ol class="dlist">
@@ -301,8 +301,8 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <li><span class="dn">39</span><span class="dt">Núcleo simple y contabilidad como módulo opcional («estilo Transformer»)</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 <li><span class="dn">40</span><span class="dt">La contabilidad arranca con asiento de apertura desde los saldos del día de activación</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 <li><span class="dn">41</span><span class="dt">Con Facturación encendida, la venta nace en la factura</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
-<li><span class="dn">42</span><span class="dt">Varias monedas, empezando por compras y tesorería</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Parcial</span></li>
-<li><span class="dn">43</span><span class="dt">Cotizaciones a mano primero, automáticas después</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Parcial</span></li>
+<li><span class="dn">42</span><span class="dt">Varias monedas, empezando por compras y tesorería</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Parcial</span></li>
+<li><span class="dn">43</span><span class="dt">Cotizaciones a mano primero, automáticas después</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Parcial</span></li>
 <li><span class="dn">44</span><span class="dt">Se cancela la edición offline y CPIM pasa a ser la prioridad</span><span class="ds" style="color:#F0B43A;border-color:#F0B43A55">Confirmada</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>CPIM</span><span class="rng">45–49</span></summary><ol class="dlist">
@@ -313,13 +313,13 @@ code{font-family:'JetBrains Mono',monospace;font-size:.88em;background:#242424;p
 <li><span class="dn">49</span><span class="dt">Planta, programación finita como propuesta que aplica una persona, distribución, calidad y mejora continua</span><span class="ds" style="color:#4CC38A;border-color:#4CC38A55">Hecha</span></li>
 </ol></details>
 <details class="dgroup"><summary><span>Cheques y retenciones</span><span class="rng">50</span></summary><ol class="dlist">
-<li><span class="dn">50</span><span class="dt">El recibo con varios valores: dinero, cheques y retenciones en el mismo papel, siguiendo a Odoo y Tango donde NetSuite no alcanza</span><span class="ds" style="color:#F0753A;border-color:#F0753A55">Parcial</span></li>
+<li><span class="dn">50</span><span class="dt">El recibo con varios valores: dinero, cheques y retenciones en el mismo papel, siguiendo a Odoo y Tango donde NetSuite no alcanza</span><span class="ds" style="color:#E38A5E;border-color:#E38A5E55">Parcial</span></li>
 </ol></details>
 </section>
 <section class="wrap" style="padding-top:24px;padding-bottom:84px"><div class="contact-box"><div><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(24px,3vw,34px);letter-spacing:-0.02em">¿Querés que repasemos alguna de estas decisiones?</h2><p style="margin:10px 0 0;font-size:16px;line-height:1.6;color:#FFE9DD;max-width:640px">Lo puedo profundizar en una entrevista: relevamiento, modelo de datos, permisos, integraciones o cómo gobierno el desarrollo con IA.</p></div><a class="btn btn-light" href="index.html#contact">Contactame →</a></div></section>
 </div>
 </main>
-<footer style="border-top:1px solid #2A2A2A">
+<footer style="border-top:1px solid #2F2F2E">
 <div class="wrap" style="padding-top:24px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:14px;color:#8E8B86">
 <span>© 2026 <span translate="no" class="notranslate">Claudio Perino</span></span>
 <a href="index.html" data-t="back" style="color:#A8A5A0;text-decoration:underline;text-underline-offset:3px">← Back to portfolio</a>

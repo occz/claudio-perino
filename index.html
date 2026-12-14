@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://claudioperino.com/">
 <meta property="og:image" content="https://claudioperino.com/assets/clawron-erp.jpg">
-<meta name="theme-color" content="#121212">
+<meta name="theme-color" content="#1B1B1A">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,54 +19,54 @@
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#121212;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:#1B1B1A;color:#ECEAE4;font-family:'Inter',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:#ECEAE4}
-a:hover{color:#F0753A}
-a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3px}
+a:hover{color:#E38A5E}
+a:focus-visible,button:focus-visible{outline:2px solid #E38A5E;outline-offset:3px}
 [hidden]{display:none !important}
 
 .wrap{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
 .sec{padding-top:76px;padding-bottom:76px}
-.eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#F0753A;text-transform:uppercase}
+.eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.14em;color:#E38A5E;text-transform:uppercase}
 .h2{margin:12px 0 0;max-width:780px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.03em}
 .lead{margin:16px 0 0;max-width:660px;font-size:17px;line-height:1.65;color:#A8A5A0}
 
-.card{position:relative;background:#1A1A1A;border:1px solid #2A2A2A;border-radius:20px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
-.card::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(232,102,47,.10),transparent 65%)}
-.card:hover{transform:translateY(-6px);border-color:rgba(232,102,47,.45) !important;box-shadow:0 28px 60px -28px rgba(232,102,47,.45)}
+.card{position:relative;background:#222221;border:1px solid #2F2F2E;border-radius:20px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.card::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(217,115,63,.06),transparent 65%)}
+.card:hover{transform:translateY(-3px);border-color:rgba(217,115,63,.30) !important;box-shadow:0 20px 44px -30px rgba(217,115,63,.30)}
 .card:hover::before{opacity:1}
 .card img{transition:transform .7s cubic-bezier(.2,.7,.2,1);transform-origin:left top}
-.card:hover img{transform:scale(1.04)}
+.card:hover img{transform:scale(1.02)}
 
 .btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;border-radius:999px;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s}
-.btn:hover{transform:translateY(-2px);border-color:#E8662F !important;box-shadow:0 12px 28px -12px rgba(232,102,47,.7)}
-.btn-primary{background:#E8662F;color:#121212;border:1px solid #E8662F;padding:14px 24px}
-.btn-primary:hover{color:#121212;background:#F0753A}
-.btn-light{background:#ECEAE4;color:#121212;border:1px solid #ECEAE4;padding:12px 20px}
-.btn-light:hover{color:#121212}
+.btn:hover{transform:translateY(-2px);border-color:#D9733F !important;box-shadow:0 12px 28px -12px rgba(217,115,63,.35)}
+.btn-primary{background:#D9733F;color:#1B1B1A;border:1px solid #D9733F;padding:14px 24px}
+.btn-primary:hover{color:#1B1B1A;background:#E38A5E}
+.btn-light{background:#ECEAE4;color:#1B1B1A;border:1px solid #ECEAE4;padding:12px 20px}
+.btn-light:hover{color:#1B1B1A}
 .btn-ghost{background:transparent;color:#ECEAE4;border:1px solid #3A3A3A;padding:13px 22px}
 
-.tile{position:relative;background:#1A1A1A;padding:24px;text-decoration:none;display:block;transition:background-color .25s}
-.tile:hover{background:#202020 !important}
-.tile::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:#E8662F;transition:width .4s}
+.tile{position:relative;background:#222221;padding:24px;text-decoration:none;display:block;transition:background-color .25s}
+.tile:hover{background:#272726 !important}
+.tile::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:#D9733F;transition:width .4s}
 .tile:hover::before{width:100%}
 
 .chip{transition:border-color .2s,color .2s}
-.chip:hover{border-color:#E8662F !important;color:#F0753A}
+.chip:hover{border-color:#D9733F !important;color:#E38A5E}
 
 .nav{position:relative;text-decoration:none}
-.nav::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:100%;background:#E8662F;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:100%;background:#D9733F;transform:scaleX(0);transform-origin:left;transition:transform .25s}
 .nav:hover::after{transform:scaleX(1)}
 
 .logo svg{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .logo svg rect{transition:stroke .25s}
 .logo:hover svg{transform:translateY(-1px) scale(1.05)}
-.logo:hover svg rect{stroke:#E8662F}
+.logo:hover svg rect{stroke:#D9733F}
 
-.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#1A1A1A;border:1px solid #2E2E2E;border-radius:999px;padding:3px}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;background:#222221;border:1px solid #333332;border-radius:999px;padding:3px}
 .lang-btn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:0;background:transparent;color:#8E8B86;padding:6px 10px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
 .lang-btn:hover{color:#ECEAE4}
-.lang-btn.active{background:#E8662F;color:#121212}
+.lang-btn.active{background:#D9733F;color:#1B1B1A}
 
 .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .d1{animation-delay:.08s}
@@ -80,56 +80,56 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 .badge{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:999px;display:inline-block}
 .badge-orange{background:#2B1A12;color:#F29A6B}
 .badge-green{background:#13261B;color:#7FD3A0}
-.badge-muted{background:#242424;color:#C9C6C0}
+.badge-muted{background:#2A2A29;color:#C9C6C0}
 
 .hero-grid-3{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
-.tile-skill:hover{background:#1A1A1A !important}.tile-skill::before{display:none}
-.hero-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:64px;background:#2A2A2A;border:1px solid #2A2A2A;border-radius:16px;overflow:hidden}
+.tile-skill:hover{background:#222221 !important}.tile-skill::before{display:none}
+.hero-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:64px;background:#2F2F2E;border:1px solid #2F2F2E;border-radius:16px;overflow:hidden}
 .work-featured{margin-top:40px;display:flex;flex-wrap:wrap}
 .work-featured-body{flex:1 1 380px;padding:40px;display:flex;flex-direction:column;gap:16px;min-width:0}
-.work-featured-media{flex:1.35 1 440px;min-width:0;background:#1E1E1E;padding:32px 0 0 32px;display:flex}
-.work-featured-media img{width:100%;min-height:360px;object-fit:cover;object-position:left top;border-radius:12px 0 0 0;border:1px solid #2E2E2E;display:block}
+.work-featured-media{flex:1.35 1 440px;min-width:0;background:#242423;padding:32px 0 0 32px;display:flex}
+.work-featured-media img{width:100%;min-height:360px;object-fit:cover;object-position:left top;border-radius:12px 0 0 0;border:1px solid #333332;display:block}
 .work-grid{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .work-card-body{padding:28px 32px 32px;display:flex;flex-direction:column;gap:12px;flex-grow:1}
-.work-card-img{width:100%;height:250px;object-fit:cover;object-position:left top;display:block;border-bottom:1px solid #2A2A2A}
-.metrics-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#2A2A2A;border:1px solid #2A2A2A;border-radius:14px;overflow:hidden}
+.work-card-img{width:100%;height:250px;object-fit:cover;object-position:left top;display:block;border-bottom:1px solid #2F2F2E}
+.metrics-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#2F2F2E;border:1px solid #2F2F2E;border-radius:14px;overflow:hidden}
 .decisions-grid{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
 .case-split{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .timeline{margin-top:40px;position:relative;display:flex;flex-direction:column;gap:24px;padding-left:28px}
-.timeline::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;background:#2A2A2A}
+.timeline::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;background:#2F2F2E}
 .timeline-item{position:relative}
-.timeline-dot{position:absolute;left:-28px;top:28px;width:16px;height:16px;border-radius:999px;background:#121212;border:3px solid #E8662F}
+.timeline-dot{position:absolute;left:-28px;top:28px;width:16px;height:16px;border-radius:999px;background:#1B1B1A;border:3px solid #D9733F}
 .timeline-dot.muted{border-color:#55524D}
 .email-pill{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;border-radius:999px;padding:6px 6px 6px 20px;max-width:100%}
 .email-text{user-select:all;-webkit-user-select:all;cursor:text;font-family:'JetBrains Mono',monospace;font-size:15px;color:#ECEAE4;word-break:break-all}
-.contact-box{background:#C2410C;color:#FFFFFF;border-radius:24px;padding:52px 48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
-.about-box{background:#1A1A1A;border:1px solid #2A2A2A;border-radius:24px;padding:44px;display:flex;flex-direction:column;gap:24px}
+.contact-box{background:#A85430;color:#FFFFFF;border-radius:24px;padding:52px 48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.about-box{background:#222221;border:1px solid #2F2F2E;border-radius:24px;padding:44px;display:flex;flex-direction:column;gap:24px}
 
-.prole{margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#F0753A}
+.prole{margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#E38A5E}
 .pfacts{margin:0;display:flex;flex-direction:column;gap:10px}
 .pfacts>div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:baseline}
 .pfacts dt{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8E8B86}
 .pfacts dd{margin:0;font-size:15px;line-height:1.6;color:#C9C6C0}
 .exp-list{margin:18px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.65;color:#C9C6C0}
-.role-block{margin-top:24px;padding-top:20px;border-top:1px solid #2A2A2A}
+.role-block{margin-top:24px;padding-top:20px;border-top:1px solid #2F2F2E}
 .role-head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}
-.role-title{margin:0;font-size:17px;font-weight:600;color:#F0753A}
+.role-title{margin:0;font-size:17px;font-weight:600;color:#E38A5E}
 .role-years{font-family:'JetBrains Mono',monospace;font-size:12px;color:#A8A5A0}
-.step-tag{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:#F0753A}
+.step-tag{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:#E38A5E}
 .step-h3{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.01em}
 .step-p{margin:0;font-size:15px;line-height:1.6;color:#A8A5A0}
-.mini-eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:#F0753A}
-.bpmn-wrap{overflow-x:auto;background:#161616;border:1px solid #2A2A2A;border-radius:14px;padding:16px}
+.mini-eyebrow{margin:0;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;color:#E38A5E}
+.bpmn-wrap{overflow-x:auto;background:#1F1F1E;border:1px solid #2F2F2E;border-radius:14px;padding:16px}
 .bpmn-wrap svg{display:block;width:100%;min-width:940px;height:auto}
 .bpmn-hint{display:none;margin:0;font-size:13px;color:#8E8B86}
-.bpmn-text summary{cursor:pointer;font-weight:600;color:#F0753A;font-size:14px}
+.bpmn-text summary{cursor:pointer;font-weight:600;color:#E38A5E;font-size:14px}
 .bpmn-text ol{margin:14px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.6;color:#C9C6C0}
 .bpmn-text p{margin:12px 0 0;font-size:14px;line-height:1.6;color:#A8A5A0}
 .story-text{margin:0;font-size:17px;line-height:1.6;color:#ECEAE4}
-.story-text strong{color:#F0753A}
+.story-text strong{color:#E38A5E}
 .gwt{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.6;color:#C9C6C0}
 .gwt b{color:#ECEAE4}
-.story-scope{margin:0;padding-top:14px;border-top:1px solid #2A2A2A;font-size:14px;line-height:1.6;color:#8E8B86}
+.story-scope{margin:0;padding-top:14px;border-top:1px solid #2F2F2E;font-size:14px;line-height:1.6;color:#8E8B86}
 .story-scope strong{color:#A8A5A0}
 
 @media (max-width: 900px){
@@ -170,14 +170,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 </head>
 <body>
 
-<header style="border-bottom: 1px solid #2A2A2A">
+<header style="border-bottom: 1px solid #2F2F2E">
 <div class="wrap header-inner" style="padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between">
 <a class="logo notranslate" translate="no" href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ECEAE4">
 <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
-<rect x="1" y="1" width="38" height="38" rx="10" fill="#181818" stroke="#323232" stroke-width="1.5"></rect>
+<rect x="1" y="1" width="38" height="38" rx="10" fill="#1F1F1E" stroke="#323232" stroke-width="1.5"></rect>
 <path d="M17.8 15.7A5.8 5.8 0 1 0 17.8 24.3" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" fill="none"></path>
 <path d="M20.6 25.8V14.2h3.6a3.2 3.2 0 0 1 0 6.4h-3.6" stroke="#ECEAE4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
-<circle cx="31.2" cy="25.4" r="2.1" fill="#E8662F"></circle>
+<circle cx="31.2" cy="25.4" r="2.1" fill="#D9733F"></circle>
 </svg>
 <span style="display: flex; flex-direction: column; line-height: 1.08">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">Claudio Perino</span>
@@ -200,7 +200,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 
 <main>
 
-<section id="top" data-track="g" class="wrap hero-sec" style="padding-top: 88px; padding-bottom: 68px; background: radial-gradient(460px circle at var(--gx, 75%) var(--gy, 22%), rgba(232,102,47,0.12), transparent 65%)">
+<section id="top" data-track="g" class="wrap hero-sec" style="padding-top: 88px; padding-bottom: 68px; background: radial-gradient(460px circle at var(--gx, 75%) var(--gy, 22%), rgba(217,115,63,0.08), transparent 65%)">
 <p class="eyebrow rise"><span translate="no" class="notranslate">BUSINESS ANALYST &amp; PRODUCT OWNER (PSPO I)</span><span class="blink">_</span></p>
 <h1 class="rise d1" data-i18n="hero_h1" style="margin: 18px 0 0; max-width: 980px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4.6vw, 56px); line-height: 1.08; letter-spacing: -0.03em">I connect business and technology to turn operations into digital products.</h1>
 <p class="rise d2" data-i18n="hero_sub" style="margin: 20px 0 0; max-width: 780px; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.6; color: #A8A5A0">From discovery to go-live: I map critical processes, define business rules and use AI-assisted prototyping to validate solutions before committing to development.</p>
@@ -210,9 +210,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <a class="btn btn-ghost" href="#case-study" data-i18n="hero_cta_case">Read the case study</a>
 </div>
 <div class="hero-grid hero-grid-3 rise d4">
-<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #F0753A; display: block">Business Analysis</span><span data-i18n="focus_1" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">AS-IS/TO-BE mapping, business rules, ERP integrations and UAT.</span></div>
-<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #F0753A; display: block">Product Ownership</span><span data-i18n="focus_2" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">Discovery, phased roadmaps, user stories and value-based prioritization.</span></div>
-<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #F0753A; display: block">AI Product Building</span><span data-i18n="focus_3" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">Working prototypes, AI workflows (human-in-the-loop) and user validation.</span></div>
+<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #E38A5E; display: block">Business Analysis</span><span data-i18n="focus_1" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">AS-IS/TO-BE mapping, business rules, ERP integrations and UAT.</span></div>
+<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #E38A5E; display: block">Product Ownership</span><span data-i18n="focus_2" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">Discovery, phased roadmaps, user stories and value-based prioritization.</span></div>
+<div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #E38A5E; display: block">AI Product Building</span><span data-i18n="focus_3" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #A8A5A0">Working prototypes, AI workflows (human-in-the-loop) and user validation.</span></div>
 </div>
 </section>
 
@@ -228,9 +228,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between">
 <div>
 <h3 data-i18n="ind_org" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">Independent — Consulting &amp; B2B Digital Products</h3>
-<p data-i18n="ind_role" style="margin: 4px 0 0; font-size: 16px; font-weight: 500; color: #F0753A">Business Analyst &amp; Product Owner</p>
+<p data-i18n="ind_role" style="margin: 4px 0 0; font-size: 16px; font-weight: 500; color: #E38A5E">Business Analyst &amp; Product Owner</p>
 </div>
-<span data-i18n="ind_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #242424; padding: 5px 12px; border-radius: 999px">Oct 2026 – Present</span>
+<span data-i18n="ind_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #2A2A29; padding: 5px 12px; border-radius: 999px">Oct 2026 – Present</span>
 </div>
 <ul class="exp-list">
 <li data-i18n-html="ind_b1"><strong style="color: #ECEAE4">Client: insurance broker · Back-office automation (ongoing):</strong> Mapped the commission settlement process and designed a phased roadmap to replace the monthly manual Excel consolidation of PDFs from multiple insurers. Phase 1 (MVP): AI-powered extraction and breakdown with human validation; Phase 2: API integration with insurer portals.</li>
@@ -245,7 +245,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em"><span translate="no" class="notranslate">COPSA S.A.</span></h3>
 <p data-i18n="copsa_note" style="margin: 4px 0 0; font-size: 14px; color: #A8A5A0">Two roles at the same company, one after the other</p>
 </div>
-<span data-i18n="copsa_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #242424; padding: 5px 12px; border-radius: 999px">Oct 2019 – Sep 2026</span>
+<span data-i18n="copsa_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #2A2A29; padding: 5px 12px; border-radius: 999px">Oct 2019 – Sep 2026</span>
 </div>
 
 <div class="role-block">
@@ -254,12 +254,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <span class="role-years">2021 – 2026</span>
 </div>
 <ul class="exp-list">
-<li data-i18n-html="copsa_b1"><strong style="color: #ECEAE4">−80% time per transaction · Tax and legal ERP module:</strong> Owned the integration with the tax authority from discovery to go-live: AS-IS/TO-BE mapping, data mapping and UAT. Manual processing disappeared and compliance was secured on critical dispatches of 850,000 L (USD 1.2M). <a href="cot.html" style="color:#F0753A;font-weight:600">Case study →</a></li>
+<li data-i18n-html="copsa_b1"><strong style="color: #ECEAE4">−80% time per transaction · Tax and legal ERP module:</strong> Owned the integration with the tax authority from discovery to go-live: AS-IS/TO-BE mapping, data mapping and UAT. Manual processing disappeared and compliance was secured on critical dispatches of 850,000 L (USD 1.2M). <a href="cot.html" style="color:#E38A5E;font-weight:600">Case study →</a></li>
 <li data-i18n-html="copsa_b2"><strong style="color: #ECEAE4">3–4M kg/L a month · Transport settlement and cost ERP module:</strong> Defined requirements, business rules and edge cases to move manual records into the ERP, enabling automated carrier settlement and freight cost calculation for third-party and own fleet. Ran UAT and go-live validation.</li>
 <li data-i18n-html="copsa_b3"><strong style="color: #ECEAE4">Inventory governance:</strong> At management’s request, designed and implemented a dual-control and ERP contingency tool across three levels (15,000+ unit warehouse, 200+ outsourced-production SKUs and 2M+ L/month bulk), surfacing deviations of ~0.5% on purchases and over 1% on loads.</li>
-<li data-i18n-html="copsa_b4"><strong style="color: #ECEAE4">100% OTIF · Material planning (MRP):</strong> Designed from scratch a digital material planning model for a Tier-1 B2B account (~100 metric tons/month), standardizing 200+ SKUs. <a href="mrp.html" style="color:#F0753A;font-weight:600">Case study →</a></li>
+<li data-i18n-html="copsa_b4"><strong style="color: #ECEAE4">100% OTIF · Material planning (MRP):</strong> Designed from scratch a digital material planning model for a Tier-1 B2B account (~100 metric tons/month), standardizing 200+ SKUs. <a href="mrp.html" style="color:#E38A5E;font-weight:600">Case study →</a></li>
 </ul>
-<p data-i18n-html="copsa_domain" style="margin: 18px 0 0; padding-top: 16px; border-top: 1px solid #2A2A2A; font-size: 14px; line-height: 1.6; color: #8E8B86"><strong style="color: #A8A5A0">Stakeholder management and leadership:</strong> Coordinated requirements between Operations and 3PL providers, and led Logistics, Production and Planning on an interim basis (teams of 15+ people).</p>
+<p data-i18n-html="copsa_domain" style="margin: 18px 0 0; padding-top: 16px; border-top: 1px solid #2F2F2E; font-size: 14px; line-height: 1.6; color: #8E8B86"><strong style="color: #A8A5A0">Stakeholder management and leadership:</strong> Coordinated requirements between Operations and 3PL providers, and led Logistics, Production and Planning on an interim basis (teams of 15+ people).</p>
 </div>
 
 <div class="role-block">
@@ -277,7 +277,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <h3 data-i18n="teach_role" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">Computer Science &amp; Mathematics Teacher</h3>
 <p data-i18n-html="teach_org" style="margin: 4px 0 0; font-size: 15px; font-weight: 500; color: #A8A5A0"><span translate="no" class="notranslate">Plan FinEs</span> / Secondary School</p>
 </div>
-<span data-i18n="teach_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #242424; padding: 5px 12px; border-radius: 999px">Mar 2013 – Dec 2019</span>
+<span data-i18n="teach_dates" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #C9C6C0; background: #2A2A29; padding: 5px 12px; border-radius: 999px">Mar 2013 – Dec 2019</span>
 </div>
 <p data-i18n="teach_desc" style="margin: 16px 0 0; font-size: 15px; line-height: 1.65; color: #A8A5A0">Six years teaching Computer Science and Mathematics, sharpening how I break down complex logic, write clear specifications and align non-technical stakeholders during discovery and user rollouts.</p>
 </article>
@@ -306,12 +306,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <div><dt data-i18n="lbl_result">Result</dt><dd data-i18n="clawron_res">In development, no users yet. A simple core with optional modules each company switches on as it grows; most of them already run in the live preview. AI reads supplier documents and a person always approves them.</dd></div>
 </dl>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
-<li class="chip" data-i18n="c_mod_1" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Lot-level FEFO/FIFO inventory</li>
-<li class="chip" data-i18n="c_mod_2" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Purchasing</li>
-<li class="chip" data-i18n="c_mod_3" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">AI document capture</li>
-<li class="chip" data-i18n="c_mod_4" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Sales &amp; delivery notes</li>
-<li class="chip" data-i18n="c_mod_5" style="border: 1px solid #2A2A2A; padding: 6px 10px; border-radius: 8px">Production &amp; MRP</li>
-<li><button type="button" class="chip" id="mods-toggle" aria-controls="mods" aria-expanded="false" style="font: inherit; font-size: 13px; cursor: pointer; background: transparent; color: #F0753A; border: 1px dashed #F0753A; padding: 6px 10px; border-radius: 8px">+ 10 optional modules</button></li>
+<li class="chip" data-i18n="c_mod_1" style="border: 1px solid #2F2F2E; padding: 6px 10px; border-radius: 8px">Lot-level FEFO/FIFO inventory</li>
+<li class="chip" data-i18n="c_mod_2" style="border: 1px solid #2F2F2E; padding: 6px 10px; border-radius: 8px">Purchasing</li>
+<li class="chip" data-i18n="c_mod_3" style="border: 1px solid #2F2F2E; padding: 6px 10px; border-radius: 8px">AI document capture</li>
+<li class="chip" data-i18n="c_mod_4" style="border: 1px solid #2F2F2E; padding: 6px 10px; border-radius: 8px">Sales &amp; delivery notes</li>
+<li class="chip" data-i18n="c_mod_5" style="border: 1px solid #2F2F2E; padding: 6px 10px; border-radius: 8px">Production &amp; MRP</li>
+<li><button type="button" class="chip" id="mods-toggle" aria-controls="mods" aria-expanded="false" style="font: inherit; font-size: 13px; cursor: pointer; background: transparent; color: #E38A5E; border: 1px dashed #E38A5E; padding: 6px 10px; border-radius: 8px">+ 10 optional modules</button></li>
 </ul>
 <ul id="mods" hidden style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
 <li class="chip" data-i18n="c_opt_1" style="border: 1px dashed #3A3A3A; padding: 6px 10px; border-radius: 8px; color: #C9C6C0">Double-entry accounting</li>
@@ -327,7 +327,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 </ul>
 <div style="margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
 <a class="btn btn-light" href="https://clawron-erp.pages.dev" target="_blank" rel="noopener noreferrer" data-i18n="clawron_cta_preview">See live preview →</a>
-<a class="nav" href="#case-study" data-i18n="clawron_cta_case" style="font-size: 14px; font-weight: 600; color: #F0753A; margin-left: 4px">Read case study ↓</a>
+<a class="nav" href="#case-study" data-i18n="clawron_cta_case" style="font-size: 14px; font-weight: 600; color: #E38A5E; margin-left: 4px">Read case study ↓</a>
 </div>
 </div>
 <div class="work-featured-media">
@@ -418,7 +418,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <h2 class="h2" data-i18n-html="case_h2">How I run <span translate="no" class="notranslate">Clawron ERP</span> as a product, from discovery to acceptance.</h2>
 <p class="lead" data-i18n="case_lead">The product process behind my flagship project: the problem, discovery, requirements, prioritization, acceptance criteria and the decisions in between.</p>
 
-<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; background: #1A1A1A; border: 1px solid rgba(232,102,47,0.4); border-left: 4px solid #E8662F; border-radius: 14px; padding: 16px 22px">
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; background: #222221; border: 1px solid rgba(217,115,63,0.25); border-left: 4px solid #D9733F; border-radius: 14px; padding: 16px 22px">
 <span class="badge badge-orange" data-i18n="status_badge">HONEST STATUS</span>
 <p data-i18n-html="status_text" style="margin: 0; font-size: 15px; line-height: 1.55; color: #D8D5CF"><strong style="color: #ECEAE4">In development, no users yet.</strong> This case shows how I work as Product Owner, not market results.</p>
 </div>
@@ -473,10 +473,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <h3 data-i18n="bpmn_h3" class="step-h3" style="margin-top: 8px">A customer check, from receipt to deposit or rejection</h3>
 </div>
 <div class="bpmn-wrap" data-lang-only="en">
-<svg viewBox="0 0 1220 400" role="img" aria-labelledby="bpmn-en-t bpmn-en-d" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><title id="bpmn-en-t">BPMN process: a customer check, from receipt to deposit or rejection</title><desc id="bpmn-en-d">Three lanes: Customer, Treasury and Bank. The customer pays an invoice with a check. Treasury records the receipt and the check enters the portfolio. At a gateway the check is either endorsed in a supplier payment, ending as endorsed, or deposited in a bank, with a warning if it is before its payment date or more than 30 days after. The bank presents it for clearing. If it clears, funds are credited. If not, treasury marks it rejected with a reason and an automatic debit note to the customer for the check plus bank fees reopens the customer debt.</desc><defs><marker id="bpmn-arrow-en" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A8A5A0"/></marker></defs><rect x="0.75" y="0.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="0.75" width="118" height="108.5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="55.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Customer</tspan></text><rect x="0.75" y="110.75" width="1218.5" height="178.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="110.75" width="118" height="178.5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="200.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Treasury</tspan></text><rect x="0.75" y="290.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="290.75" width="118" height="108.5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="345.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Bank</tspan></text><circle cx="160" cy="55" r="14" fill="#1F1F1F" stroke="#7FD3A0" stroke-width="2"/><text x="160" y="88.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="160">Invoice due</tspan></text><rect x="200" y="27.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="47.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Pays the invoice</tspan><tspan x="275.0" dy="15">with a check</tspan></text><rect x="200" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Record the receipt</tspan><tspan x="275.0" dy="15">with its values</tspan><tspan x="275.0" dy="15">(cash and checks)</tspan></text><rect x="390" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="465.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="465.0">Check enters</tspan><tspan x="465.0" dy="15">the portfolio</tspan></text><polygon points="590,134 616,160 590,186 564,160" fill="#1F1F1F" stroke="#E2C27A" stroke-width="1.5"/><path d="M582 152L598 168M598 152L582 168" stroke="#E2C27A" stroke-width="2"/><text x="590" y="122.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="590">Deposit or endorse?</tspan></text><rect x="680" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Endorse it in a</tspan><tspan x="755.0" dy="15">supplier payment</tspan></text><circle cx="880" cy="160" r="14" fill="#1F1F1F" stroke="#F0753A" stroke-width="4"/><text x="880" y="192.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="880">Check endorsed</tspan></text><rect x="950" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Automatic debit note</tspan><tspan x="1025.0" dy="15">to the customer</tspan><tspan x="1025.0" dy="15">(check + bank fees)</tspan></text><circle cx="1160" cy="160" r="14" fill="#1F1F1F" stroke="#F0753A" stroke-width="4"/><text x="1160" y="193.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="1160">Customer debt</tspan><tspan x="1160" dy="14">reopened</tspan></text><rect x="680" y="217.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="230.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Deposit it in a bank</tspan><tspan x="755.0" dy="15">(warn if before pay</tspan><tspan x="755.0" dy="15">date or after 30 days)</tspan></text><rect x="950" y="217.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="237.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Mark the check</tspan><tspan x="1025.0" dy="15">rejected, with reason</tspan></text><rect x="680" y="317.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="337.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Present the check</tspan><tspan x="755.0" dy="15">for clearing</tspan></text><polygon points="890,319 916,345 890,371 864,345" fill="#1F1F1F" stroke="#E2C27A" stroke-width="1.5"/><path d="M882 337L898 353M898 337L882 353" stroke="#E2C27A" stroke-width="2"/><text x="862" y="312.0" text-anchor="end" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="862">Cleared?</tspan></text><circle cx="970" cy="345" r="14" fill="#1F1F1F" stroke="#F0753A" stroke-width="4"/><text x="970" y="378.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="970">Funds credited</tspan></text><path d="M174 55 L198 55" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M275 83 L275 130" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M350 160 L388 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M540 160 L562 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M616 160 L678 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="622" y="150" text-anchor="start" font-size="11.5" fill="#A8A5A0">Endorse</text><path d="M590 186 L590 245 L678 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="598" y="222" text-anchor="start" font-size="11.5" fill="#A8A5A0">Deposit</text><path d="M830 160 L864 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M755 273 L755 315" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M830 345 L862 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M916 345 L954 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="922" y="337" text-anchor="start" font-size="11.5" fill="#A8A5A0">Yes</text><path d="M890 319 L890 245 L948 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="898" y="296" text-anchor="start" font-size="11.5" fill="#A8A5A0">No</text><path d="M1025 217 L1025 190" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M1100 160 L1144 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/></svg>
+<svg viewBox="0 0 1220 400" role="img" aria-labelledby="bpmn-en-t bpmn-en-d" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><title id="bpmn-en-t">BPMN process: a customer check, from receipt to deposit or rejection</title><desc id="bpmn-en-d">Three lanes: Customer, Treasury and Bank. The customer pays an invoice with a check. Treasury records the receipt and the check enters the portfolio. At a gateway the check is either endorsed in a supplier payment, ending as endorsed, or deposited in a bank, with a warning if it is before its payment date or more than 30 days after. The bank presents it for clearing. If it clears, funds are credited. If not, treasury marks it rejected with a reason and an automatic debit note to the customer for the check plus bank fees reopens the customer debt.</desc><defs><marker id="bpmn-arrow-en" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A8A5A0"/></marker></defs><rect x="0.75" y="0.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="0.75" width="118" height="108.5" fill="#242423" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="55.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Customer</tspan></text><rect x="0.75" y="110.75" width="1218.5" height="178.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="110.75" width="118" height="178.5" fill="#242423" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="200.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Treasury</tspan></text><rect x="0.75" y="290.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="290.75" width="118" height="108.5" fill="#242423" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="345.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Bank</tspan></text><circle cx="160" cy="55" r="14" fill="#242423" stroke="#7FD3A0" stroke-width="2"/><text x="160" y="88.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="160">Invoice due</tspan></text><rect x="200" y="27.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="47.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Pays the invoice</tspan><tspan x="275.0" dy="15">with a check</tspan></text><rect x="200" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Record the receipt</tspan><tspan x="275.0" dy="15">with its values</tspan><tspan x="275.0" dy="15">(cash and checks)</tspan></text><rect x="390" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="465.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="465.0">Check enters</tspan><tspan x="465.0" dy="15">the portfolio</tspan></text><polygon points="590,134 616,160 590,186 564,160" fill="#242423" stroke="#E2C27A" stroke-width="1.5"/><path d="M582 152L598 168M598 152L582 168" stroke="#E2C27A" stroke-width="2"/><text x="590" y="122.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="590">Deposit or endorse?</tspan></text><rect x="680" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Endorse it in a</tspan><tspan x="755.0" dy="15">supplier payment</tspan></text><circle cx="880" cy="160" r="14" fill="#242423" stroke="#E38A5E" stroke-width="4"/><text x="880" y="192.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="880">Check endorsed</tspan></text><rect x="950" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Automatic debit note</tspan><tspan x="1025.0" dy="15">to the customer</tspan><tspan x="1025.0" dy="15">(check + bank fees)</tspan></text><circle cx="1160" cy="160" r="14" fill="#242423" stroke="#E38A5E" stroke-width="4"/><text x="1160" y="193.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="1160">Customer debt</tspan><tspan x="1160" dy="14">reopened</tspan></text><rect x="680" y="217.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="230.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Deposit it in a bank</tspan><tspan x="755.0" dy="15">(warn if before pay</tspan><tspan x="755.0" dy="15">date or after 30 days)</tspan></text><rect x="950" y="217.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="237.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Mark the check</tspan><tspan x="1025.0" dy="15">rejected, with reason</tspan></text><rect x="680" y="317.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="337.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Present the check</tspan><tspan x="755.0" dy="15">for clearing</tspan></text><polygon points="890,319 916,345 890,371 864,345" fill="#242423" stroke="#E2C27A" stroke-width="1.5"/><path d="M882 337L898 353M898 337L882 353" stroke="#E2C27A" stroke-width="2"/><text x="862" y="312.0" text-anchor="end" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="862">Cleared?</tspan></text><circle cx="970" cy="345" r="14" fill="#242423" stroke="#E38A5E" stroke-width="4"/><text x="970" y="378.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="970">Funds credited</tspan></text><path d="M174 55 L198 55" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M275 83 L275 130" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M350 160 L388 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M540 160 L562 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M616 160 L678 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="622" y="150" text-anchor="start" font-size="11.5" fill="#A8A5A0">Endorse</text><path d="M590 186 L590 245 L678 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="598" y="222" text-anchor="start" font-size="11.5" fill="#A8A5A0">Deposit</text><path d="M830 160 L864 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M755 273 L755 315" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M830 345 L862 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M916 345 L954 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="922" y="337" text-anchor="start" font-size="11.5" fill="#A8A5A0">Yes</text><path d="M890 319 L890 245 L948 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><text x="898" y="296" text-anchor="start" font-size="11.5" fill="#A8A5A0">No</text><path d="M1025 217 L1025 190" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/><path d="M1100 160 L1144 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-en)"/></svg>
 </div>
 <div class="bpmn-wrap" data-lang-only="es" hidden>
-<svg viewBox="0 0 1220 400" role="img" aria-labelledby="bpmn-es-t bpmn-es-d" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><title id="bpmn-es-t">Proceso BPMN: un cheque de cliente, del recibo al depósito o al rechazo</title><desc id="bpmn-es-d">Tres carriles: Cliente, Tesorería y Banco. El cliente paga una factura con un cheque. Tesorería registra el recibo y el cheque entra a la cartera. En una compuerta el cheque se endosa en un pago a proveedor, y termina endosado, o se deposita en un banco, con un aviso si es antes de su fecha de pago o pasaron más de 30 días. El banco lo presenta al cobro. Si se acredita, termina con los fondos en el banco. Si no, tesorería lo marca rechazado con motivo y una nota de débito automática al cliente por el cheque más los gastos reabre su deuda.</desc><defs><marker id="bpmn-arrow-es" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A8A5A0"/></marker></defs><rect x="0.75" y="0.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="0.75" width="118" height="108.5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="55.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Cliente</tspan></text><rect x="0.75" y="110.75" width="1218.5" height="178.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="110.75" width="118" height="178.5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="200.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Tesorería</tspan></text><rect x="0.75" y="290.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="290.75" width="118" height="108.5" fill="#1E1E1E" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="345.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Banco</tspan></text><circle cx="160" cy="55" r="14" fill="#1F1F1F" stroke="#7FD3A0" stroke-width="2"/><text x="160" y="88.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="160">Factura a cobrar</tspan></text><rect x="200" y="27.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="47.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Paga la factura</tspan><tspan x="275.0" dy="15">con un cheque</tspan></text><rect x="200" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Registrar el recibo</tspan><tspan x="275.0" dy="15">con sus valores</tspan><tspan x="275.0" dy="15">(dinero y cheques)</tspan></text><rect x="390" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="465.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="465.0">El cheque entra</tspan><tspan x="465.0" dy="15">a la cartera</tspan></text><polygon points="590,134 616,160 590,186 564,160" fill="#1F1F1F" stroke="#E2C27A" stroke-width="1.5"/><path d="M582 152L598 168M598 152L582 168" stroke="#E2C27A" stroke-width="2"/><text x="590" y="122.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="590">¿Depositar o endosar?</tspan></text><rect x="680" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Endosarlo en un</tspan><tspan x="755.0" dy="15">pago a proveedor</tspan></text><circle cx="880" cy="160" r="14" fill="#1F1F1F" stroke="#F0753A" stroke-width="4"/><text x="880" y="192.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="880">Cheque endosado</tspan></text><rect x="950" y="132.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Nota de débito</tspan><tspan x="1025.0" dy="15">automática al cliente</tspan><tspan x="1025.0" dy="15">(cheque + gastos)</tspan></text><circle cx="1160" cy="160" r="14" fill="#1F1F1F" stroke="#F0753A" stroke-width="4"/><text x="1160" y="193.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="1160">Deuda del cliente</tspan><tspan x="1160" dy="14">reabierta</tspan></text><rect x="680" y="217.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="230.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Depositarlo en banco</tspan><tspan x="755.0" dy="15">(aviso si es antes de</tspan><tspan x="755.0" dy="15">fecha o pasó 30 días)</tspan></text><rect x="950" y="217.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="237.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Marcar el cheque</tspan><tspan x="1025.0" dy="15">rechazado, con motivo</tspan></text><rect x="680" y="317.0" width="150" height="56" rx="10" fill="#1F1F1F" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="337.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Presentar el cheque</tspan><tspan x="755.0" dy="15">al cobro</tspan></text><polygon points="890,319 916,345 890,371 864,345" fill="#1F1F1F" stroke="#E2C27A" stroke-width="1.5"/><path d="M882 337L898 353M898 337L882 353" stroke="#E2C27A" stroke-width="2"/><text x="862" y="312.0" text-anchor="end" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="862">¿Se acredita?</tspan></text><circle cx="970" cy="345" r="14" fill="#1F1F1F" stroke="#F0753A" stroke-width="4"/><text x="970" y="378.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="970">Fondos acreditados</tspan></text><path d="M174 55 L198 55" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M275 83 L275 130" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M350 160 L388 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M540 160 L562 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M616 160 L678 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="622" y="150" text-anchor="start" font-size="11.5" fill="#A8A5A0">Endosar</text><path d="M590 186 L590 245 L678 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="598" y="222" text-anchor="start" font-size="11.5" fill="#A8A5A0">Depositar</text><path d="M830 160 L864 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M755 273 L755 315" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M830 345 L862 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M916 345 L954 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="922" y="337" text-anchor="start" font-size="11.5" fill="#A8A5A0">Sí</text><path d="M890 319 L890 245 L948 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="898" y="296" text-anchor="start" font-size="11.5" fill="#A8A5A0">No</text><path d="M1025 217 L1025 190" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M1100 160 L1144 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/></svg>
+<svg viewBox="0 0 1220 400" role="img" aria-labelledby="bpmn-es-t bpmn-es-d" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><title id="bpmn-es-t">Proceso BPMN: un cheque de cliente, del recibo al depósito o al rechazo</title><desc id="bpmn-es-d">Tres carriles: Cliente, Tesorería y Banco. El cliente paga una factura con un cheque. Tesorería registra el recibo y el cheque entra a la cartera. En una compuerta el cheque se endosa en un pago a proveedor, y termina endosado, o se deposita en un banco, con un aviso si es antes de su fecha de pago o pasaron más de 30 días. El banco lo presenta al cobro. Si se acredita, termina con los fondos en el banco. Si no, tesorería lo marca rechazado con motivo y una nota de débito automática al cliente por el cheque más los gastos reabre su deuda.</desc><defs><marker id="bpmn-arrow-es" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A8A5A0"/></marker></defs><rect x="0.75" y="0.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="0.75" width="118" height="108.5" fill="#242423" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="55.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Cliente</tspan></text><rect x="0.75" y="110.75" width="1218.5" height="178.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="110.75" width="118" height="178.5" fill="#242423" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="200.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Tesorería</tspan></text><rect x="0.75" y="290.75" width="1218.5" height="108.5" fill="none" stroke="#3A3A3A" stroke-width="1.5"/><rect x="0.75" y="290.75" width="118" height="108.5" fill="#242423" stroke="#3A3A3A" stroke-width="1.5"/><text x="60" y="345.0" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#ECEAE4" font-weight="600"><tspan x="60">Banco</tspan></text><circle cx="160" cy="55" r="14" fill="#242423" stroke="#7FD3A0" stroke-width="2"/><text x="160" y="88.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="160">Factura a cobrar</tspan></text><rect x="200" y="27.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="47.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Paga la factura</tspan><tspan x="275.0" dy="15">con un cheque</tspan></text><rect x="200" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="275.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="275.0">Registrar el recibo</tspan><tspan x="275.0" dy="15">con sus valores</tspan><tspan x="275.0" dy="15">(dinero y cheques)</tspan></text><rect x="390" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="465.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="465.0">El cheque entra</tspan><tspan x="465.0" dy="15">a la cartera</tspan></text><polygon points="590,134 616,160 590,186 564,160" fill="#242423" stroke="#E2C27A" stroke-width="1.5"/><path d="M582 152L598 168M598 152L582 168" stroke="#E2C27A" stroke-width="2"/><text x="590" y="122.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="590">¿Depositar o endosar?</tspan></text><rect x="680" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="152.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Endosarlo en un</tspan><tspan x="755.0" dy="15">pago a proveedor</tspan></text><circle cx="880" cy="160" r="14" fill="#242423" stroke="#E38A5E" stroke-width="4"/><text x="880" y="192.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="880">Cheque endosado</tspan></text><rect x="950" y="132.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="145.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Nota de débito</tspan><tspan x="1025.0" dy="15">automática al cliente</tspan><tspan x="1025.0" dy="15">(cheque + gastos)</tspan></text><circle cx="1160" cy="160" r="14" fill="#242423" stroke="#E38A5E" stroke-width="4"/><text x="1160" y="193.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="1160">Deuda del cliente</tspan><tspan x="1160" dy="14">reabierta</tspan></text><rect x="680" y="217.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="230.0" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Depositarlo en banco</tspan><tspan x="755.0" dy="15">(aviso si es antes de</tspan><tspan x="755.0" dy="15">fecha o pasó 30 días)</tspan></text><rect x="950" y="217.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="1025.0" y="237.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="1025.0">Marcar el cheque</tspan><tspan x="1025.0" dy="15">rechazado, con motivo</tspan></text><rect x="680" y="317.0" width="150" height="56" rx="10" fill="#242423" stroke="#8E8B86" stroke-width="1.5"/><text x="755.0" y="337.5" text-anchor="middle" dominant-baseline="middle" font-size="12.5" fill="#ECEAE4"><tspan x="755.0">Presentar el cheque</tspan><tspan x="755.0" dy="15">al cobro</tspan></text><polygon points="890,319 916,345 890,371 864,345" fill="#242423" stroke="#E2C27A" stroke-width="1.5"/><path d="M882 337L898 353M898 337L882 353" stroke="#E2C27A" stroke-width="2"/><text x="862" y="312.0" text-anchor="end" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="862">¿Se acredita?</tspan></text><circle cx="970" cy="345" r="14" fill="#242423" stroke="#E38A5E" stroke-width="4"/><text x="970" y="378.0" text-anchor="middle" dominant-baseline="middle" font-size="11.5" fill="#A8A5A0"><tspan x="970">Fondos acreditados</tspan></text><path d="M174 55 L198 55" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M275 83 L275 130" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M350 160 L388 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M540 160 L562 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M616 160 L678 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="622" y="150" text-anchor="start" font-size="11.5" fill="#A8A5A0">Endosar</text><path d="M590 186 L590 245 L678 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="598" y="222" text-anchor="start" font-size="11.5" fill="#A8A5A0">Depositar</text><path d="M830 160 L864 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M755 273 L755 315" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M830 345 L862 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M916 345 L954 345" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="922" y="337" text-anchor="start" font-size="11.5" fill="#A8A5A0">Sí</text><path d="M890 319 L890 245 L948 245" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><text x="898" y="296" text-anchor="start" font-size="11.5" fill="#A8A5A0">No</text><path d="M1025 217 L1025 190" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/><path d="M1100 160 L1144 160" fill="none" stroke="#A8A5A0" stroke-width="1.5" marker-end="url(#bpmn-arrow-es)"/></svg>
 </div>
 <p data-i18n="bpmn_hint" class="bpmn-hint">On small screens, scroll the diagram sideways.</p>
 <details class="bpmn-text">
@@ -526,32 +526,32 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <p class="eyebrow" data-i18n="about_eyebrow">04 · ABOUT, SKILLS &amp; EDUCATION</p>
 <div class="about-box" style="margin-top: 24px">
 <div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
-<div class="notranslate" translate="no" style="flex: none; width: 96px; height: 96px; border-radius: 20px; background: #141414; border: 1px solid #303030; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.04em; color: #ECEAE4">CP<span style="color: #E8662F">.</span></div>
+<div class="notranslate" translate="no" style="flex: none; width: 96px; height: 96px; border-radius: 20px; background: #1F1F1E; border: 1px solid #303030; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 34px; letter-spacing: -0.04em; color: #ECEAE4">CP<span style="color: #D9733F">.</span></div>
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
 <h2 data-i18n="about_h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(26px, 3.2vw, 36px); letter-spacing: -0.025em">A Business Analyst and Product Owner who knows both the operation and the spec.</h2>
 <p data-i18n="about_p" style="margin: 0; font-size: 16px; line-height: 1.65; color: #A8A5A0">I work where business reality meets software design. Supply chain is my subject-matter edge, and I bring it to Business Analyst, Product Owner and B2B ERP/SaaS teams. I speak fluently with operations leaders, map processes without losing edge cases, write testable user stories, prioritize by value, and use AI to prototype and validate solutions.</p>
 </div>
 </div>
 
-<div style="border-top: 1px solid #2A2A2A; padding-top: 24px">
-<p data-i18n="skills_eyebrow" style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">CORE SKILLS</p>
+<div style="border-top: 1px solid #2F2F2E; padding-top: 24px">
+<p data-i18n="skills_eyebrow" style="margin: 0 0 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #E38A5E">CORE SKILLS</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px">
-<li class="chip" data-i18n="sk_1" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Discovery &amp; gap analysis</li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">BPMN</span></li>
-<li class="chip" data-i18n-html="sk_3" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">User stories &amp; acceptance criteria</li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">UAT</span></li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">ERP: <span translate="no" class="notranslate">SAP S/4HANA MM / NetSuite / Nodum</span></li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">SQL</span> &amp; <span translate="no" class="notranslate">REST APIs</span></li>
-<li class="chip" data-i18n-html="sk_7" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Supply chain (<span translate="no" class="notranslate">APICS CPIM</span> framework)</li>
-<li class="chip" data-i18n="sk_10" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">Backlog &amp; value prioritization</li>
-<li class="chip" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">Jira</span> · <span translate="no" class="notranslate">Power BI</span> · <span translate="no" class="notranslate">Lucidchart</span></li>
-<li class="chip" data-i18n="sk_8" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">AI for prototyping &amp; validation</li>
-<li class="chip" data-i18n="sk_9" style="background: #242424; border: 1px solid #2E2E2E; padding: 8px 14px; border-radius: 8px">English B2</li>
+<li class="chip" data-i18n="sk_1" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px">Discovery &amp; gap analysis</li>
+<li class="chip" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">BPMN</span></li>
+<li class="chip" data-i18n-html="sk_3" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px">User stories &amp; acceptance criteria</li>
+<li class="chip" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">UAT</span></li>
+<li class="chip" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px">ERP: <span translate="no" class="notranslate">SAP S/4HANA MM / NetSuite / Nodum</span></li>
+<li class="chip" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">SQL</span> &amp; <span translate="no" class="notranslate">REST APIs</span></li>
+<li class="chip" data-i18n-html="sk_7" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px">Supply chain (<span translate="no" class="notranslate">APICS CPIM</span> framework)</li>
+<li class="chip" data-i18n="sk_10" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px">Backlog &amp; value prioritization</li>
+<li class="chip" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px"><span translate="no" class="notranslate">Jira</span> · <span translate="no" class="notranslate">Power BI</span> · <span translate="no" class="notranslate">Lucidchart</span></li>
+<li class="chip" data-i18n="sk_8" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px">AI for prototyping &amp; validation</li>
+<li class="chip" data-i18n="sk_9" style="background: #2A2A29; border: 1px solid #333332; padding: 8px 14px; border-radius: 8px">English B2</li>
 </ul>
 </div>
 
-<div style="border-top: 1px solid #2A2A2A; padding-top: 24px">
-<p data-i18n="edu_eyebrow" style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #F0753A">EDUCATION &amp; TRAINING</p>
+<div style="border-top: 1px solid #2F2F2E; padding-top: 24px">
+<p data-i18n="edu_eyebrow" style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #E38A5E">EDUCATION &amp; TRAINING</p>
 <p data-i18n-html="edu_text" style="margin: 0; font-size: 15px; line-height: 1.7; color: #C9C6C0">Systems Analyst — Higher Technical Degree · Professional Scrum Product Owner I (<span translate="no" class="notranslate">PSPO I</span>), <span translate="no" class="notranslate">Scrum.org</span> · <span translate="no" class="notranslate">SAP Learning</span>: End-to-End Business Processes &amp; Inventory Management in <span translate="no" class="notranslate">SAP Cloud ERP</span> · Strategic Leadership, <span translate="no" class="notranslate">UTN.BA</span> (60 h) · <span translate="no" class="notranslate">Postman</span> API Testing Path</p>
 </div>
 </div>
@@ -564,12 +564,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 <p data-i18n-html="contact_p" style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; color: #FFE9DD">Let’s talk. Send me an email directly or connect on <span translate="no" class="notranslate">LinkedIn</span>.</p>
 </div>
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 100%">
-<div class="email-pill" style="background: #121212; border: 1px solid #3A3A3A">
+<div class="email-pill" style="background: #1B1B1A; border: 1px solid #3A3A3A">
 <span class="email-text"><span translate="no" class="notranslate">cjp1344@gmail.com</span></span>
 <button type="button" class="btn btn-light" data-copy="cjp1344@gmail.com" data-i18n="copy_btn" style="font: inherit; font-weight: 600; font-size: 14px; padding: 9px 16px">Copy</button>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
-<a class="btn" href="https://www.linkedin.com/in/claudio-perino" target="_blank" rel="noopener noreferrer" style="background: rgba(18,18,18,0.22); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.45); padding: 10px 18px; font-size: 14px"><span translate="no" class="notranslate">LinkedIn</span> →</a>
+<a class="btn" href="https://www.linkedin.com/in/claudio-perino" target="_blank" rel="noopener noreferrer" style="background: rgba(27,27,26,0.22); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.45); padding: 10px 18px; font-size: 14px"><span translate="no" class="notranslate">LinkedIn</span> →</a>
 <a href="mailto:cjp1344@gmail.com" data-i18n="email_app" style="color: #FFE9DD; font-size: 14px; font-weight: 600">or open your email app →</a>
 </div>
 </div>
@@ -578,9 +578,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
 
 </main>
 
-<footer style="border-top: 1px solid #2A2A2A">
+<footer style="border-top: 1px solid #2F2F2E">
 <div class="wrap" style="padding-top: 48px; padding-bottom: 8px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: flex-end; justify-content: space-between">
-<p data-i18n-html="footer_tag" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.04em; color: #ECEAE4">Real needs to working software<span style="color: #E8662F">.</span></p>
+<p data-i18n-html="footer_tag" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.04em; color: #ECEAE4">Real needs to working software<span style="color: #D9733F">.</span></p>
 <a class="btn btn-ghost" href="#top" data-i18n="back_top" style="font-size: 14px; padding: 10px 18px">Back to top ↑</a>
 </div>
 <div class="wrap" style="padding-top: 26px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; font-size: 14px; color: #8E8B86">
@@ -621,10 +621,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   "copsa_note": "Two roles at the same company, one after the other",
   "copsa_dates": "Oct 2019 – Sep 2026",
   "copsa_role": "Business Operations Specialist & Business Analyst",
-  "copsa_b1": "<strong style=\"color: #ECEAE4\">−80% time per transaction · Tax and legal ERP module:</strong> Owned the integration with the tax authority from discovery to go-live: AS-IS/TO-BE mapping, data mapping and UAT. Manual processing disappeared and compliance was secured on critical dispatches of 850,000 L (USD 1.2M). <a href=\"cot.html\" style=\"color:#F0753A;font-weight:600\">Case study →</a>",
+  "copsa_b1": "<strong style=\"color: #ECEAE4\">−80% time per transaction · Tax and legal ERP module:</strong> Owned the integration with the tax authority from discovery to go-live: AS-IS/TO-BE mapping, data mapping and UAT. Manual processing disappeared and compliance was secured on critical dispatches of 850,000 L (USD 1.2M). <a href=\"cot.html\" style=\"color:#E38A5E;font-weight:600\">Case study →</a>",
   "copsa_b2": "<strong style=\"color: #ECEAE4\">3–4M kg/L a month · Transport settlement and cost ERP module:</strong> Defined requirements, business rules and edge cases to move manual records into the ERP, enabling automated carrier settlement and freight cost calculation for third-party and own fleet. Ran UAT and go-live validation.",
   "copsa_b3": "<strong style=\"color: #ECEAE4\">Inventory governance:</strong> At management’s request, designed and implemented a dual-control and ERP contingency tool across three levels (15,000+ unit warehouse, 200+ outsourced-production SKUs and 2M+ L/month bulk), surfacing deviations of ~0.5% on purchases and over 1% on loads.",
-  "copsa_b4": "<strong style=\"color: #ECEAE4\">100% OTIF · Material planning (MRP):</strong> Designed from scratch a digital material planning model for a Tier-1 B2B account (~100 metric tons/month), standardizing 200+ SKUs. <a href=\"mrp.html\" style=\"color:#F0753A;font-weight:600\">Case study →</a>",
+  "copsa_b4": "<strong style=\"color: #ECEAE4\">100% OTIF · Material planning (MRP):</strong> Designed from scratch a digital material planning model for a Tier-1 B2B account (~100 metric tons/month), standardizing 200+ SKUs. <a href=\"mrp.html\" style=\"color:#E38A5E;font-weight:600\">Case study →</a>",
   "copsa_domain": "<strong style=\"color: #A8A5A0\">Stakeholder management and leadership:</strong> Coordinated requirements between Operations and 3PL providers, and led Logistics, Production and Planning on an interim basis (teams of 15+ people).",
   "copsa_prev": "Operations Analyst",
   "teach_role": "Computer Science & Mathematics Teacher",
@@ -746,7 +746,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   "contact_p": "Let’s talk. Send me an email directly or connect on <span translate=\"no\" class=\"notranslate\">LinkedIn</span>.",
   "copy_btn": "Copy",
   "email_app": "or open your email app →",
-  "footer_tag": "Real needs to working software<span style=\"color: #E8662F\">.</span>",
+  "footer_tag": "Real needs to working software<span style=\"color: #D9733F\">.</span>",
   "back_top": "Back to top ↑",
   "footer_copy": "© 2026 <span translate=\"no\" class=\"notranslate\">Claudio Perino</span>",
   "footer_side": "Side projects (games) →",
@@ -781,10 +781,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   "copsa_note": "Dos puestos en la misma empresa, uno después del otro",
   "copsa_dates": "Oct 2019 – Sep 2026",
   "copsa_role": "Especialista de Operaciones y Analista Funcional",
-  "copsa_b1": "<strong style=\"color: #ECEAE4\">−80% de tiempo por transacción · Módulo ERP fiscal y legal:</strong> Tuve el ownership de la integración con la autoridad tributaria desde el discovery hasta el go-live: relevamiento AS-IS/TO-BE, mapeo de datos y UAT. Se eliminó la gestión manual y se aseguró el cumplimiento en despachos críticos de 850.000 L (USD 1,2M). <a href=\"cot.html\" style=\"color:#F0753A;font-weight:600\">Ver caso de estudio →</a>",
+  "copsa_b1": "<strong style=\"color: #ECEAE4\">−80% de tiempo por transacción · Módulo ERP fiscal y legal:</strong> Tuve el ownership de la integración con la autoridad tributaria desde el discovery hasta el go-live: relevamiento AS-IS/TO-BE, mapeo de datos y UAT. Se eliminó la gestión manual y se aseguró el cumplimiento en despachos críticos de 850.000 L (USD 1,2M). <a href=\"cot.html\" style=\"color:#E38A5E;font-weight:600\">Ver caso de estudio →</a>",
   "copsa_b2": "<strong style=\"color: #ECEAE4\">3–4M kg/L por mes · Módulo ERP de liquidación y costos de transporte:</strong> Definí requisitos, reglas de negocio y casos borde para pasar el registro manual al ERP, habilitando la liquidación automática a transportistas y el cálculo de costos de fletes de terceros y flota propia. Ejecuté el UAT y la validación del go-live.",
   "copsa_b3": "<strong style=\"color: #ECEAE4\">Gobernanza de inventario:</strong> A pedido de la gerencia, diseñé e implementé una herramienta de doble control y contingencia del ERP en tres niveles (depósito de +15.000 unidades, producción tercerizada de +200 SKUs y granel de +2M L/mes), que visibilizó desvíos de ~0,5% en compras y más de 1% en cargas.",
-  "copsa_b4": "<strong style=\"color: #ECEAE4\">100% OTIF · Planificación de materiales (MRP):</strong> Diseñé desde cero un modelo digital de planificación de materiales para una cuenta B2B Tier-1 (~100 toneladas/mes), estandarizando +200 SKUs. <a href=\"mrp.html\" style=\"color:#F0753A;font-weight:600\">Ver caso de estudio →</a>",
+  "copsa_b4": "<strong style=\"color: #ECEAE4\">100% OTIF · Planificación de materiales (MRP):</strong> Diseñé desde cero un modelo digital de planificación de materiales para una cuenta B2B Tier-1 (~100 toneladas/mes), estandarizando +200 SKUs. <a href=\"mrp.html\" style=\"color:#E38A5E;font-weight:600\">Ver caso de estudio →</a>",
   "copsa_domain": "<strong style=\"color: #A8A5A0\">Gestión de stakeholders y liderazgo:</strong> Coordiné requisitos entre Operaciones y proveedores 3PL, y lideré de forma interina Logística, Producción y Planificación (equipos de +15 personas).",
   "copsa_prev": "Analista de Operaciones",
   "teach_role": "Docente de Informática y Matemáticas",
@@ -906,7 +906,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #F0753A;outline-offset:3p
   "contact_p": "Hablemos. Escribime directo por email o conectemos en <span translate=\"no\" class=\"notranslate\">LinkedIn</span>.",
   "copy_btn": "Copiar",
   "email_app": "o abrí tu app de correo →",
-  "footer_tag": "Necesidades reales a software que funciona<span style=\"color: #E8662F\">.</span>",
+  "footer_tag": "Necesidades reales a software que funciona<span style=\"color: #D9733F\">.</span>",
   "back_top": "Volver arriba ↑",
   "footer_copy": "© 2026 <span translate=\"no\" class=\"notranslate\">Claudio Perino</span>",
   "footer_side": "Proyectos paralelos (juegos) →",

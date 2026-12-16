@@ -84,7 +84,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #A9501F;outline-offset:3p
 
 .hero-grid-3{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
 .tile-skill:hover{background:#F3F2EF !important}.tile-skill::before{display:none}
-.hero-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:64px;background:#D6D4CF;border:1px solid #D6D4CF;border-radius:16px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:32px;background:#D6D4CF;border:1px solid #D6D4CF;border-radius:16px;overflow:hidden}
+.hero-cases{margin-top:22px}
+.hero-cases-label{margin:0 0 10px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#A9501F}
+.hero-cases-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.hero-case-card{display:flex;flex-direction:column;gap:6px;padding:16px 20px;text-decoration:none;border-radius:16px;color:#1F1F1E}
+.hero-case-card:hover{color:#1F1F1E}
+.hero-case-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.hero-case-title{margin:2px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;line-height:1.25;letter-spacing:-.015em;color:#1F1F1E;transition:color .2s}
+.hero-case-card:hover .hero-case-title{color:#A9501F}
+.hero-case-desc{margin:0;font-size:14px;line-height:1.5;color:#4A4845}
+.hero-case-link{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#A9501F;white-space:nowrap;transition:transform .2s}
+.hero-case-card:hover .hero-case-link{transform:translateX(3px)}
 .work-featured{margin-top:40px;display:flex;flex-wrap:wrap}
 .work-featured-body{flex:1 1 380px;padding:40px;display:flex;flex-direction:column;gap:16px;min-width:0}
 .work-featured-media{flex:1.35 1 440px;min-width:0;background:#F6F5F3;padding:32px 0 0 32px;display:flex}
@@ -134,7 +145,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #A9501F;outline-offset:3p
 
 @media (max-width: 900px){
   .hero-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .work-grid,.case-split{grid-template-columns:1fr}
+  .hero-cases-grid,.work-grid,.case-split{grid-template-columns:1fr}
   .metrics-4{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
@@ -143,8 +154,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #A9501F;outline-offset:3p
   .sec{padding-top:52px;padding-bottom:52px}
   .header-inner{padding-top:16px !important;padding-bottom:16px !important;gap:14px 16px !important}
   .header-nav{gap:10px 16px !important;font-size:14px !important}
-  .hero-sec{padding-top:56px !important;padding-bottom:52px !important}
-  .hero-grid,.hero-grid-3{grid-template-columns:1fr !important;margin-top:44px}
+  .hero-sec{padding-top:36px !important;padding-bottom:48px !important}
+  .hero-cases{margin-top:22px}
+  .hero-case-card{padding:16px 18px}
+  .hero-grid,.hero-grid-3{grid-template-columns:1fr !important;margin-top:28px}
   .work-featured-body{padding:24px;flex-basis:100%}
   .work-featured-media{padding:20px 0 0 20px;flex-basis:100%}
   .work-featured-media img{min-height:220px}
@@ -200,14 +213,35 @@ a:focus-visible,button:focus-visible{outline:2px solid #A9501F;outline-offset:3p
 
 <main>
 
-<section id="top" data-track="g" class="wrap hero-sec" style="padding-top: 88px; padding-bottom: 68px; background: radial-gradient(460px circle at var(--gx, 75%) var(--gy, 22%), rgba(217,115,63,0.08), transparent 65%)">
+<section id="top" data-track="g" class="wrap hero-sec" style="padding-top: 36px; padding-bottom: 56px; background: radial-gradient(460px circle at var(--gx, 75%) var(--gy, 22%), rgba(217,115,63,0.08), transparent 65%)">
 <p class="eyebrow rise"><span translate="no" class="notranslate">BUSINESS ANALYST &amp; PRODUCT OWNER (PSPO I)</span><span class="blink">_</span></p>
-<h1 class="rise d1" data-i18n="hero_h1" style="margin: 18px 0 0; max-width: 980px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4.6vw, 56px); line-height: 1.08; letter-spacing: -0.03em">I connect business and technology to turn operations into digital products.</h1>
-<p class="rise d2" data-i18n="hero_sub" style="margin: 20px 0 0; max-width: 780px; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.6; color: #4A4845">From discovery to go-live: I map critical processes, define business rules and use AI-assisted prototyping to validate solutions before committing to development.</p>
-<p class="rise d2" data-i18n="hero_lead" style="margin: 20px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #5E5B57">Functional analysis · B2B SaaS, ERP &amp; Supply Chain</p>
-<div class="rise d3" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px">
+<h1 class="rise d1" data-i18n="hero_h1" style="margin: 12px 0 0; max-width: 980px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(32px, 4.6vw, 56px); line-height: 1.08; letter-spacing: -0.03em">I connect business and technology to turn operations into digital products.</h1>
+<p class="rise d2" data-i18n="hero_sub" style="margin: 14px 0 0; max-width: 780px; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.6; color: #4A4845">From discovery to go-live: I map critical processes, define business rules and use AI-assisted prototyping to validate solutions before committing to development.</p>
+<p class="rise d2" data-i18n="hero_lead" style="margin: 10px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #5E5B57">Functional analysis · B2B SaaS, ERP &amp; Supply Chain</p>
+<div class="rise d3" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px">
 <a class="btn btn-primary" href="#experience" data-i18n="hero_cta_exp">See my experience ↓</a>
-<a class="btn btn-ghost" href="#case-study" data-i18n="hero_cta_case">Read the case study</a>
+<a class="btn btn-ghost" href="#case-study" data-i18n="hero_cta_case">Clawron ERP case study ↓</a>
+</div>
+<div class="hero-cases rise d3">
+<p class="hero-cases-label" data-i18n="hero_cases_label">CASE STUDIES · REAL ERP &amp; OPERATIONS WORK</p>
+<div class="hero-cases-grid">
+<a class="card hero-case-card" data-track="m" href="cot.html">
+<div class="hero-case-top">
+<span class="badge badge-orange" data-i18n="hero_cot_badge">−80% TIME · ERP &amp; ARBA (COT)</span>
+<span class="hero-case-link" data-i18n="hero_case_cta">Read case study →</span>
+</div>
+<h2 class="hero-case-title" data-i18n="hero_cot_title">COT for manual delivery notes from the ERP</h2>
+<p class="hero-case-desc" data-i18n="hero_cot_desc">Virtual delivery note flow, BPMN AS-IS/TO-BE, user stories and phased rollout (5 → 1 min per COT).</p>
+</a>
+<a class="card hero-case-card" data-track="m" href="mrp.html">
+<div class="hero-case-top">
+<span class="badge badge-green" data-i18n="hero_mrp_badge">100% OTIF · CUSTOM MRP</span>
+<span class="hero-case-link" data-i18n="hero_case_cta">Read case study →</span>
+</div>
+<h2 class="hero-case-title" data-i18n="hero_mrp_title">Custom MRP for outsourced manufacturing</h2>
+<p class="hero-case-desc" data-i18n="hero_mrp_desc">Stock reconciliation, BOM explosion and net requirements for 200+ SKUs (~100 t/month, 0 stock-outs).</p>
+</a>
+</div>
 </div>
 <div class="hero-grid hero-grid-3 rise d4">
 <div class="tile tile-skill"><span translate="no" class="notranslate" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #A9501F; display: block">Business Analysis</span><span data-i18n="focus_1" style="display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; color: #4A4845">AS-IS/TO-BE mapping, business rules, ERP integrations and UAT.</span></div>
@@ -606,7 +640,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #A9501F;outline-offset:3p
   "hero_sub": "From discovery to go-live: I map critical processes, define business rules and use AI-assisted prototyping to validate solutions before committing to development.",
   "hero_lead": "Functional analysis · B2B SaaS, ERP & Supply Chain",
   "hero_cta_exp": "See my experience ↓",
-  "hero_cta_case": "Read the case study",
+  "hero_cta_case": "Clawron ERP case study ↓",
+  "hero_cases_label": "CASE STUDIES · REAL ERP & OPERATIONS WORK",
+  "hero_case_cta": "Read case study →",
+  "hero_cot_badge": "−80% TIME · ERP & ARBA (COT)",
+  "hero_cot_title": "COT for manual delivery notes from the ERP",
+  "hero_cot_desc": "Virtual delivery note flow, BPMN AS-IS/TO-BE, user stories and phased rollout (5 → 1 min per COT).",
+  "hero_mrp_badge": "100% OTIF · CUSTOM MRP",
+  "hero_mrp_title": "Custom MRP for outsourced manufacturing",
+  "hero_mrp_desc": "Stock reconciliation, BOM explosion and net requirements for 200+ SKUs (~100 t/month, 0 stock-outs).",
   "focus_1": "AS-IS/TO-BE mapping, business rules, ERP integrations and UAT.",
   "focus_2": "Discovery, phased roadmaps, user stories and value-based prioritization.",
   "focus_3": "Working prototypes, AI workflows (human-in-the-loop) and user validation.",
@@ -766,7 +808,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #A9501F;outline-offset:3p
   "hero_sub": "Del discovery al go-live: relevo procesos críticos, defino reglas de negocio y uso prototipado asistido por IA para validar soluciones antes de comprometer desarrollo.",
   "hero_lead": "Análisis funcional · SaaS B2B, ERP y Supply Chain",
   "hero_cta_exp": "Ver mi experiencia ↓",
-  "hero_cta_case": "Leer el caso de estudio",
+  "hero_cta_case": "Caso de estudio Clawron ↓",
+  "hero_cases_label": "CASOS DE ESTUDIO · ERP Y OPERACIONES REALES",
+  "hero_case_cta": "Ver caso de estudio →",
+  "hero_cot_badge": "−80% TIEMPO · ERP Y ARBA (COT)",
+  "hero_cot_title": "COT para remitos manuales desde el ERP",
+  "hero_cot_desc": "Remito virtual en el circuito estándar, BPMN AS-IS/TO-BE, historias de usuario y entrega por fases (5 → 1 min por COT).",
+  "hero_mrp_badge": "100% OTIF · MRP A MEDIDA",
+  "hero_mrp_title": "MRP a medida para producción a fasón",
+  "hero_mrp_desc": "Normalización de stock, explosión por fórmula y necesidades netas para +200 SKUs (~100 t/mes, 0 quiebres).",
   "focus_1": "Relevamiento AS-IS/TO-BE, reglas de negocio, integraciones ERP y UAT.",
   "focus_2": "Discovery, roadmaps por fases, historias de usuario y priorización por valor.",
   "focus_3": "Prototipos funcionales, flujos con IA (human-in-the-loop) y validación con usuarios.",

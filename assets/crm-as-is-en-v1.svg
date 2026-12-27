@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 -20 1720 540" width="1720" height="540" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker></defs>
+<rect x="80.0" y="-20.0" width="1720.0" height="540.0" fill="#ffffff"/>
+<rect x="100.0" y="0.0" width="1680.0" height="500.0" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="130.0" y1="0.0" x2="130.0" y2="500.0" stroke="#1f2933" stroke-width="1.5"/>
+<g transform="rotate(-90 115.0 250.0)"><text x="115.0" y="250.0" font-size="13" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">AS-IS · A prospect is a customer</text></g>
+<rect x="130.0" y="0.0" width="1650.0" height="170.0" fill="#f5f7fa" stroke="#1f2933" stroke-width="1"/>
+<line x1="160.0" y1="0.0" x2="160.0" y2="170.0" stroke="#1f2933" stroke-width="1"/>
+<g transform="rotate(-90 145.0 85.0)"><text x="145.0" y="85.0" font-size="12.5" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Salesperson</text></g>
+<rect x="130.0" y="170.0" width="1650.0" height="160.0" fill="#eef4fb" stroke="#1f2933" stroke-width="1"/>
+<line x1="160.0" y1="170.0" x2="160.0" y2="330.0" stroke="#1f2933" stroke-width="1"/>
+<g transform="rotate(-90 145.0 250.0)"><text x="145.0" y="250.0" font-size="12.5" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Winpronex</text></g>
+<rect x="130.0" y="330.0" width="1650.0" height="170.0" fill="#f3f0fa" stroke="#1f2933" stroke-width="1"/>
+<line x1="160.0" y1="330.0" x2="160.0" y2="500.0" stroke="#1f2933" stroke-width="1"/>
+<g transform="rotate(-90 145.0 415.0)"><text x="145.0" y="415.0" font-size="12.5" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Sales manager</text></g>
+<path d="M232.0,85.0 L260.0,85.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M400.0,85.0 L510.0,85.0 L510.0,210.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M580.0,250.0 L690.0,250.0 L690.0,125.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M760.0,85.0 L800.0,85.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M940.0,85.0 L1050.0,85.0 L1050.0,210.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1120.0,250.0 L1230.0,250.0 L1230.0,125.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1300.0,85.0 L1410.0,85.0 L1410.0,210.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1480.0,250.0 L1590.0,250.0 L1590.0,370.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1660.0,410.0 L1702.0,410.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<circle cx="214.0" cy="85.0" r="17.25" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<text x="214.0" y="118.0" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Someone asks</text>
+<text x="214.0" y="131.8" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">about a product</text>
+<rect x="260.0" y="45.0" width="140.0" height="80.0" rx="10" fill="#fff4dc" stroke="#c27c0e" stroke-width="2"/>
+<circle cx="272.0" cy="55.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M266.0,66.0 Q266.0,59.0 272.0,59.0 Q278.0,59.0 278.0,66.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="334.0" y="72.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Enter them as a</text>
+<text x="334.0" y="87.0" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">customer, flagged</text>
+<text x="334.0" y="101.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Prospect</text>
+<rect x="440.0" y="210.0" width="140.0" height="80.0" rx="10" fill="#fff4dc" stroke="#c27c0e" stroke-width="2"/>
+<line x1="453.0" y1="223.0" x2="460.5" y2="223.0" stroke="#1f2933" stroke-width="2.4"/><line x1="453.0" y1="223.0" x2="458.3" y2="228.3" stroke="#1f2933" stroke-width="2.4"/><line x1="453.0" y1="223.0" x2="453.0" y2="230.5" stroke="#1f2933" stroke-width="2.4"/><line x1="453.0" y1="223.0" x2="447.7" y2="228.3" stroke="#1f2933" stroke-width="2.4"/><line x1="453.0" y1="223.0" x2="445.5" y2="223.0" stroke="#1f2933" stroke-width="2.4"/><line x1="453.0" y1="223.0" x2="447.7" y2="217.7" stroke="#1f2933" stroke-width="2.4"/><line x1="453.0" y1="223.0" x2="453.0" y2="215.5" stroke="#1f2933" stroke-width="2.4"/><line x1="453.0" y1="223.0" x2="458.3" y2="217.7" stroke="#1f2933" stroke-width="2.4"/><circle cx="453.0" cy="223.0" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.1"/><circle cx="453.0" cy="223.0" r="2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="514.0" y="237.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Show them in</text>
+<text x="514.0" y="252.0" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">customer pickers</text>
+<text x="514.0" y="266.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">across the ERP</text>
+<rect x="620.0" y="45.0" width="140.0" height="80.0" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="632.0" cy="55.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M626.0,66.0 Q626.0,59.0 632.0,59.0 Q638.0,59.0 638.0,66.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="694.0" y="65.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Open the</text>
+<text x="694.0" y="79.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">opportunity with</text>
+<text x="694.0" y="94.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">amount, stage and</text>
+<text x="694.0" y="108.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">close date</text>
+<rect x="800.0" y="45.0" width="140.0" height="80.0" rx="10" fill="#fff4dc" stroke="#c27c0e" stroke-width="2"/>
+<circle cx="812.0" cy="55.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M806.0,66.0 Q806.0,59.0 812.0,59.0 Q818.0,59.0 818.0,66.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="874.0" y="72.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Follow up and</text>
+<text x="874.0" y="87.0" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">remember which</text>
+<text x="874.0" y="101.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">one stalled</text>
+<rect x="980.0" y="210.0" width="140.0" height="80.0" rx="10" fill="#fff4dc" stroke="#c27c0e" stroke-width="2"/>
+<line x1="993.0" y1="223.0" x2="1000.5" y2="223.0" stroke="#1f2933" stroke-width="2.4"/><line x1="993.0" y1="223.0" x2="998.3" y2="228.3" stroke="#1f2933" stroke-width="2.4"/><line x1="993.0" y1="223.0" x2="993.0" y2="230.5" stroke="#1f2933" stroke-width="2.4"/><line x1="993.0" y1="223.0" x2="987.7" y2="228.3" stroke="#1f2933" stroke-width="2.4"/><line x1="993.0" y1="223.0" x2="985.5" y2="223.0" stroke="#1f2933" stroke-width="2.4"/><line x1="993.0" y1="223.0" x2="987.7" y2="217.7" stroke="#1f2933" stroke-width="2.4"/><line x1="993.0" y1="223.0" x2="993.0" y2="215.5" stroke="#1f2933" stroke-width="2.4"/><line x1="993.0" y1="223.0" x2="998.3" y2="217.7" stroke="#1f2933" stroke-width="2.4"/><circle cx="993.0" cy="223.0" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.1"/><circle cx="993.0" cy="223.0" r="2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="1054.0" y="230.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Add up the</text>
+<text x="1054.0" y="244.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">weighted</text>
+<text x="1054.0" y="259.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">pipeline, with no</text>
+<text x="1054.0" y="273.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">month or target</text>
+<rect x="1160.0" y="45.0" width="140.0" height="80.0" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="1172.0" cy="55.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M1166.0,66.0 Q1166.0,59.0 1172.0,59.0 Q1178.0,59.0 1178.0,66.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="1234.0" y="72.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Build the quote</text>
+<text x="1234.0" y="87.0" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">from the</text>
+<text x="1234.0" y="101.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">opportunity</text>
+<rect x="1340.0" y="210.0" width="140.0" height="80.0" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="1353.0" y1="223.0" x2="1360.5" y2="223.0" stroke="#1f2933" stroke-width="2.4"/><line x1="1353.0" y1="223.0" x2="1358.3" y2="228.3" stroke="#1f2933" stroke-width="2.4"/><line x1="1353.0" y1="223.0" x2="1353.0" y2="230.5" stroke="#1f2933" stroke-width="2.4"/><line x1="1353.0" y1="223.0" x2="1347.7" y2="228.3" stroke="#1f2933" stroke-width="2.4"/><line x1="1353.0" y1="223.0" x2="1345.5" y2="223.0" stroke="#1f2933" stroke-width="2.4"/><line x1="1353.0" y1="223.0" x2="1347.7" y2="217.7" stroke="#1f2933" stroke-width="2.4"/><line x1="1353.0" y1="223.0" x2="1353.0" y2="215.5" stroke="#1f2933" stroke-width="2.4"/><line x1="1353.0" y1="223.0" x2="1358.3" y2="217.7" stroke="#1f2933" stroke-width="2.4"/><circle cx="1353.0" cy="223.0" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.1"/><circle cx="1353.0" cy="223.0" r="2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="1414.0" y="230.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Win it when the</text>
+<text x="1414.0" y="244.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">quote converts,</text>
+<text x="1414.0" y="259.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">or lose it with a</text>
+<text x="1414.0" y="273.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">reason</text>
+<rect x="1520.0" y="370.0" width="140.0" height="80.0" rx="10" fill="#fff4dc" stroke="#c27c0e" stroke-width="2"/>
+<circle cx="1532.0" cy="380.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M1526.0,391.0 Q1526.0,384.0 1532.0,384.0 Q1538.0,384.0 1538.0,391.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="1594.0" y="397.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Review won and</text>
+<text x="1594.0" y="412.0" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">lost, counted by</text>
+<text x="1594.0" y="426.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">current owner</text>
+<circle cx="1720.0" cy="410.0" r="16.25" fill="#ffffff" stroke="#1f2933" stroke-width="3.5"/>
+<text x="1720.0" y="443.0" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Results not</text>
+<text x="1720.0" y="456.8" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">compared with a</text>
+<text x="1720.0" y="470.5" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">target</text>
+</svg>

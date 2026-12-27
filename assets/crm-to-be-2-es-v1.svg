@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 -20 1810 520" width="1810" height="520" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" role="img">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker></defs>
+<rect x="80.0" y="-20.0" width="1810.0" height="520.0" fill="#ffffff"/>
+<rect x="100.0" y="0.0" width="1770.0" height="480.0" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="130.0" y1="0.0" x2="130.0" y2="480.0" stroke="#1f2933" stroke-width="1.5"/>
+<g transform="rotate(-90 115.0 240.0)"><text x="115.0" y="240.0" font-size="13" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">TO-BE 2 · De la oportunidad al resultado</text></g>
+<rect x="130.0" y="0.0" width="1740.0" height="150.0" fill="#f5f7fa" stroke="#1f2933" stroke-width="1"/>
+<line x1="160.0" y1="0.0" x2="160.0" y2="150.0" stroke="#1f2933" stroke-width="1"/>
+<g transform="rotate(-90 145.0 75.0)"><text x="145.0" y="75.0" font-size="12.5" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Vendedor</text></g>
+<rect x="130.0" y="150.0" width="1740.0" height="180.0" fill="#eef4fb" stroke="#1f2933" stroke-width="1"/>
+<line x1="160.0" y1="150.0" x2="160.0" y2="330.0" stroke="#1f2933" stroke-width="1"/>
+<g transform="rotate(-90 145.0 240.0)"><text x="145.0" y="240.0" font-size="12.5" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Winpronex</text></g>
+<rect x="130.0" y="330.0" width="1740.0" height="150.0" fill="#f3f0fa" stroke="#1f2933" stroke-width="1"/>
+<line x1="160.0" y1="330.0" x2="160.0" y2="480.0" stroke="#1f2933" stroke-width="1"/>
+<g transform="rotate(-90 145.0 405.0)"><text x="145.0" y="405.0" font-size="12.5" font-weight="600" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Encargado comercial</text></g>
+<path d="M232.0,240.0 L260.0,240.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M400.0,240.0 L440.0,240.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M465.0,215.0 L465.0,75.0 L530.0,75.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="459.0" y="201.0" font-size="11" font-weight="500" fill="#52606d" text-anchor="end" dominant-baseline="middle">Sí</text>
+<path d="M490.0,240.0 L780.0,240.0 L780.0,115.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="496.0" y="231.0" font-size="11" font-weight="500" fill="#52606d" text-anchor="start" dominant-baseline="middle">No</text>
+<path d="M670.0,75.0 L710.0,75.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M850.0,75.0 L960.0,75.0 L960.0,200.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1030.0,240.0 L1070.0,240.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1095.0,215.0 L1095.0,75.0 L1220.0,75.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="1089.0" y="201.0" font-size="11" font-weight="500" fill="#52606d" text-anchor="end" dominant-baseline="middle">No</text>
+<path d="M1120.0,240.0 L1220.0,240.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="1126.0" y="231.0" font-size="11" font-weight="500" fill="#52606d" text-anchor="start" dominant-baseline="middle">Sí</text>
+<path d="M1360.0,75.0 L1420.0,75.0 L1420.0,215.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1360.0,240.0 L1395.0,240.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1445.0,240.0 L1475.0,240.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1615.0,240.0 L1690.0,240.0 L1690.0,365.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1760.0,405.0 L1802.0,405.0" fill="none" stroke="#1f2933" stroke-width="1.4" marker-end="url(#arr)"/>
+<circle cx="214.0" cy="240.0" r="17.25" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<text x="214.0" y="273.0" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Oportunidad en</text>
+<text x="214.0" y="286.8" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">el embudo</text>
+<rect x="260.0" y="200.0" width="140.0" height="80.0" rx="10" fill="#e3f6f1" stroke="#0f8f74" stroke-width="2"/>
+<line x1="273.0" y1="213.0" x2="280.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="273.0" y1="213.0" x2="278.3" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="273.0" y1="213.0" x2="273.0" y2="220.5" stroke="#1f2933" stroke-width="2.4"/><line x1="273.0" y1="213.0" x2="267.7" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="273.0" y1="213.0" x2="265.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="273.0" y1="213.0" x2="267.7" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><line x1="273.0" y1="213.0" x2="273.0" y2="205.5" stroke="#1f2933" stroke-width="2.4"/><line x1="273.0" y1="213.0" x2="278.3" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><circle cx="273.0" cy="213.0" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.1"/><circle cx="273.0" cy="213.0" r="2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="334.0" y="227.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Revisar si está</text>
+<text x="334.0" y="242.0" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">parada o sin</text>
+<text x="334.0" y="256.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">próxima actividad</text>
+<path d="M465.0,215.0 L490.0,240.0 L465.0,265.0 L440.0,240.0 z" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<path d="M456.0,231.0 L474.0,249.0 M474.0,231.0 L456.0,249.0" stroke="#1f2933" stroke-width="3"/>
+<text x="477.0" y="211.0" font-size="11" font-weight="500" fill="#1f2933" text-anchor="start" dominant-baseline="middle">¿Tiene alerta?</text>
+<rect x="530.0" y="35.0" width="140.0" height="80.0" rx="10" fill="#e3f6f1" stroke="#0f8f74" stroke-width="2"/>
+<circle cx="542.0" cy="45.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M536.0,56.0 Q536.0,49.0 542.0,49.0 Q548.0,49.0 548.0,56.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="604.0" y="69.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Agendar la</text>
+<text x="604.0" y="84.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">próxima actividad</text>
+<rect x="710.0" y="35.0" width="140.0" height="80.0" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="722.0" cy="45.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M716.0,56.0 Q716.0,49.0 722.0,49.0 Q728.0,49.0 728.0,56.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="784.0" y="55.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Presupuestar y</text>
+<text x="784.0" y="69.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">mover la</text>
+<text x="784.0" y="84.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">oportunidad de</text>
+<text x="784.0" y="98.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">etapa</text>
+<rect x="890.0" y="200.0" width="140.0" height="80.0" rx="10" fill="#e3f6f1" stroke="#0f8f74" stroke-width="2"/>
+<line x1="903.0" y1="213.0" x2="910.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="903.0" y1="213.0" x2="908.3" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="903.0" y1="213.0" x2="903.0" y2="220.5" stroke="#1f2933" stroke-width="2.4"/><line x1="903.0" y1="213.0" x2="897.7" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="903.0" y1="213.0" x2="895.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="903.0" y1="213.0" x2="897.7" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><line x1="903.0" y1="213.0" x2="903.0" y2="205.5" stroke="#1f2933" stroke-width="2.4"/><line x1="903.0" y1="213.0" x2="908.3" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><circle cx="903.0" cy="213.0" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.1"/><circle cx="903.0" cy="213.0" r="2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="964.0" y="220.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Ubicarla en el</text>
+<text x="964.0" y="234.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">pronóstico por</text>
+<text x="964.0" y="249.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">mes, vendedor y</text>
+<text x="964.0" y="263.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">categoría</text>
+<path d="M1095.0,215.0 L1120.0,240.0 L1095.0,265.0 L1070.0,240.0 z" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<path d="M1086.0,231.0 L1104.0,249.0 M1104.0,231.0 L1086.0,249.0" stroke="#1f2933" stroke-width="3"/>
+<text x="1107.0" y="211.0" font-size="11" font-weight="500" fill="#1f2933" text-anchor="start" dominant-baseline="middle">¿Se vendió?</text>
+<rect x="1220.0" y="35.0" width="140.0" height="80.0" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<circle cx="1232.0" cy="45.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M1226.0,56.0 Q1226.0,49.0 1232.0,49.0 Q1238.0,49.0 1238.0,56.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="1294.0" y="69.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Marcarla perdida</text>
+<text x="1294.0" y="84.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">con un motivo</text>
+<rect x="1220.0" y="200.0" width="140.0" height="80.0" rx="10" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<line x1="1233.0" y1="213.0" x2="1240.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="1233.0" y1="213.0" x2="1238.3" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="1233.0" y1="213.0" x2="1233.0" y2="220.5" stroke="#1f2933" stroke-width="2.4"/><line x1="1233.0" y1="213.0" x2="1227.7" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="1233.0" y1="213.0" x2="1225.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="1233.0" y1="213.0" x2="1227.7" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><line x1="1233.0" y1="213.0" x2="1233.0" y2="205.5" stroke="#1f2933" stroke-width="2.4"/><line x1="1233.0" y1="213.0" x2="1238.3" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><circle cx="1233.0" cy="213.0" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.1"/><circle cx="1233.0" cy="213.0" r="2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="1294.0" y="220.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Cerrarla ganada,</text>
+<text x="1294.0" y="234.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">sola con el</text>
+<text x="1294.0" y="249.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">presupuesto o a</text>
+<text x="1294.0" y="263.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">mano</text>
+<path d="M1420.0,215.0 L1445.0,240.0 L1420.0,265.0 L1395.0,240.0 z" fill="#ffffff" stroke="#1f2933" stroke-width="1.5"/>
+<path d="M1411.0,231.0 L1429.0,249.0 M1429.0,231.0 L1411.0,249.0" stroke="#1f2933" stroke-width="3"/>
+<rect x="1475.0" y="200.0" width="140.0" height="80.0" rx="10" fill="#e3f6f1" stroke="#0f8f74" stroke-width="2"/>
+<line x1="1488.0" y1="213.0" x2="1495.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="1488.0" y1="213.0" x2="1493.3" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="1488.0" y1="213.0" x2="1488.0" y2="220.5" stroke="#1f2933" stroke-width="2.4"/><line x1="1488.0" y1="213.0" x2="1482.7" y2="218.3" stroke="#1f2933" stroke-width="2.4"/><line x1="1488.0" y1="213.0" x2="1480.5" y2="213.0" stroke="#1f2933" stroke-width="2.4"/><line x1="1488.0" y1="213.0" x2="1482.7" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><line x1="1488.0" y1="213.0" x2="1488.0" y2="205.5" stroke="#1f2933" stroke-width="2.4"/><line x1="1488.0" y1="213.0" x2="1493.3" y2="207.7" stroke="#1f2933" stroke-width="2.4"/><circle cx="1488.0" cy="213.0" r="5" fill="#ffffff" stroke="#1f2933" stroke-width="1.1"/><circle cx="1488.0" cy="213.0" r="2" fill="none" stroke="#1f2933" stroke-width="1"/>
+<text x="1549.0" y="227.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Guardar quién era</text>
+<text x="1549.0" y="242.0" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">el responsable al</text>
+<text x="1549.0" y="256.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">cerrar</text>
+<rect x="1620.0" y="365.0" width="140.0" height="80.0" rx="10" fill="#e3f6f1" stroke="#0f8f74" stroke-width="2"/>
+<circle cx="1632.0" cy="375.0" r="3.2" fill="none" stroke="#1f2933" stroke-width="1.1"/><path d="M1626.0,386.0 Q1626.0,379.0 1632.0,379.0 Q1638.0,379.0 1638.0,386.0 z" fill="none" stroke="#1f2933" stroke-width="1.1"/>
+<text x="1694.0" y="385.4" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Comparar lo</text>
+<text x="1694.0" y="399.8" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">cerrado con la</text>
+<text x="1694.0" y="414.2" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">meta de cada</text>
+<text x="1694.0" y="428.6" font-size="11.5" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">vendedor</text>
+<circle cx="1820.0" cy="405.0" r="16.25" fill="#ffffff" stroke="#1f2933" stroke-width="3.5"/>
+<text x="1820.0" y="438.0" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">Avance del mes</text>
+<text x="1820.0" y="451.8" font-size="11" font-weight="400" fill="#1f2933" text-anchor="middle" dominant-baseline="middle">a la vista</text>
+</svg>
